@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -116,6 +116,26 @@
       "category": "أجنبي"
     },
     {
+      "id": "wecima",
+      "name": "وي سيما",
+      "url": "https://wecima.video/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
+      "id": "cimanow",
+      "name": "سيما ناو",
+      "url": "https://cimanow.cc/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
       "id": "qeseh",
       "name": "قصة عشق",
       "url": "https://3iskk.xyz",
@@ -141,6 +161,16 @@
       "id": "laroza",
       "name": "لاروزا",
       "url": "https://laroza1.cfd",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
+      "id": "fajr-show",
+      "name": "فجر شو",
+      "url": "https://show.alfajertv.com/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
@@ -214,6 +244,36 @@
         "4z.l0w2y46.shop"
       ],
       "category": "أنمي"
+    },
+    {
+      "id": "okanime",
+      "name": "أوك أنمي",
+      "url": "https://okanime.tv/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي",
+      "adBlock": true
+    },
+    {
+      "id": "octanime",
+      "name": "أوكت أنمي",
+      "url": "https://octanime.net/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي",
+      "adBlock": true
+    },
+    {
+      "id": "animeslayer",
+      "name": "أنمي سلاير",
+      "url": "https://animeslayer.to/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي",
+      "adBlock": true
     },
     {
       "id": "yacine-tv",
