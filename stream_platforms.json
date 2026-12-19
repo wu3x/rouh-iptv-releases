@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -348,13 +348,23 @@
       "adBlock": true
     },
     {
-      "id": "aflam4you",
-      "name": "aflam4you",
-      "url": "https://channel.aflam4you.net/browse-watch-koora_live-tv-live-tv-1-date.html",
+      "id": "yallashoot",
+      "name": "يلا شوت",
+      "url": "https://www.yallashoot.video/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "livehd7kora",
+      "name": "الأسطورة",
+      "url": "https://livehd.bid/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [
-        "channel.aflam4you.net"
+        "livehd.bid"
       ],
       "category": "مباريات",
       "adBlock": true
@@ -367,30 +377,6 @@
       "alternates": [],
       "allowedDomains": [
         "goal.com"
-      ],
-      "category": "مباريات",
-      "adBlock": true
-    },
-    {
-      "id": "yalla-live",
-      "name": "يلا لايف",
-      "url": "https://yalla-live-tv.com",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "yalla-live-tv.com"
-      ],
-      "category": "مباريات",
-      "adBlock": true
-    },
-    {
-      "id": "livehd7kora",
-      "name": "livehd7kora",
-      "url": "https://livehd7kora.live/?user_timezone=Asia%2FRiyadh",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "livehd7kora.live"
       ],
       "category": "مباريات",
       "adBlock": true
