@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2026-11-25",
+  "version": 19,
+  "updatedAt": "2026-12-20",
   "platforms": [
     {
       "id": "platform-8",
@@ -9,7 +9,7 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أفلام ومسلسلات"
+      "category": "أجنبي"
     },
     {
       "id": "platform-6",
@@ -18,7 +18,47 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أفلام ومسلسلات"
+      "category": "أجنبي"
+    },
+    {
+      "id": "shahid4u",
+      "name": "شاهد فور يو",
+      "url": "https://shahid4u.bid",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
+      "id": "platform-5",
+      "name": "اكوام",
+      "url": "https://akwams.org/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي"
+    },
+    {
+      "id": "platform-3",
+      "name": "سيما كلوب",
+      "url": "https://cima-club.media/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي"
+    },
+    {
+      "id": "arabseed",
+      "name": "عرب سيد",
+      "url": "https://asdshow3.arabseed.show",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "arabseed.show"
+      ],
+      "category": "أجنبي",
+      "adBlock": true
     },
     {
       "id": "platform-1",
@@ -30,16 +70,38 @@
         "faselhd.cc",
         "faselhdx.buzz"
       ],
-      "category": "أفلام ومسلسلات"
+      "category": "أجنبي"
     },
     {
-      "id": "shahid4u",
-      "name": "شاهد فور يو",
-      "url": "https://shahid4u.bid",
+      "id": "platform-4",
+      "name": "موفيز لاند",
+      "url": "https://www.moviz.land",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "moviz.land"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "egybest",
+      "name": "ايجي بيست",
+      "url": "https://egybest.here",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "egybest.here"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "arablionz",
+      "name": "عرب ليون",
+      "url": "https://arablionz.live",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أفلام ومسلسلات",
+      "category": "أجنبي",
       "adBlock": true
     },
     {
@@ -51,36 +113,7 @@
       "allowedDomains": [
         "zx33.tuktuk-sa.online"
       ],
-      "category": "أفلام ومسلسلات"
-    },
-    {
-      "id": "platform-3",
-      "name": "سيما كلوب",
-      "url": "https://cima-club.media/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أفلام ومسلسلات"
-    },
-    {
-      "id": "platform-4",
-      "name": "موفيز لاند",
-      "url": "https://www.moviz.land",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "moviz.land"
-      ],
-      "category": "أفلام ومسلسلات"
-    },
-    {
-      "id": "platform-5",
-      "name": "اكوام",
-      "url": "https://akwams.org/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أفلام ومسلسلات"
+      "category": "أجنبي"
     },
     {
       "id": "qeseh",
@@ -91,7 +124,7 @@
       "allowedDomains": [
         "3iskk.xyz"
       ],
-      "category": "أفلام ومسلسلات"
+      "category": "تركي"
     },
     {
       "id": "qrmzi",
@@ -102,30 +135,7 @@
       "allowedDomains": [
         "krmzi-tv.com"
       ],
-      "category": "أفلام ومسلسلات"
-    },
-    {
-      "id": "egybest",
-      "name": "ايجي بيست",
-      "url": "https://egybest.here",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "egybest.here"
-      ],
-      "category": "أفلام ومسلسلات"
-    },
-    {
-      "id": "arabseed",
-      "name": "عرب سيد",
-      "url": "https://asdshow3.arabseed.show",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "arabseed.show"
-      ],
-      "category": "أفلام ومسلسلات",
-      "adBlock": true
+      "category": "تركي"
     },
     {
       "id": "laroza",
@@ -134,7 +144,7 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أفلام ومسلسلات",
+      "category": "تركي",
       "adBlock": true
     },
     {
@@ -146,18 +156,64 @@
       "allowedDomains": [
         "asia2tv.pw"
       ],
-      "category": "أفلام ومسلسلات",
+      "category": "آسيوي",
       "adBlock": true
     },
     {
-      "id": "arablionz",
-      "name": "عرب ليون",
-      "url": "https://arablionz.live",
+      "id": "asia-drama",
+      "name": "اسيا دراما",
+      "url": "https://astvdrama.net/home/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أفلام ومسلسلات",
-      "adBlock": true
+      "category": "آسيوي"
+    },
+    {
+      "id": "aradrama",
+      "name": "أورنج",
+      "url": "https://aradramatv.cc",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي"
+    },
+    {
+      "id": "animelek",
+      "name": "انمي ليك",
+      "url": "https://animelek.cc",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي"
+    },
+    {
+      "id": "snow-anime",
+      "name": "سنو انمي",
+      "url": "https://app.anime-ar.com",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي"
+    },
+    {
+      "id": "witanime",
+      "name": "وايت انمي",
+      "url": "https://witanime.site",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي"
+    },
+    {
+      "id": "anime4up",
+      "name": "انمي فور يو",
+      "url": "https://www.anime4up.bond",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "4z.l0w2y46.shop"
+      ],
+      "category": "أنمي"
     },
     {
       "id": "yacine-tv",
@@ -168,7 +224,7 @@
       "allowedDomains": [
         "yacine-tv.net"
       ],
-      "category": "مشاهدة المباريات",
+      "category": "مباريات",
       "adBlock": true
     },
     {
@@ -180,7 +236,7 @@
       "allowedDomains": [
         "channel.aflam4you.net"
       ],
-      "category": "مشاهدة المباريات",
+      "category": "مباريات",
       "adBlock": true
     },
     {
@@ -192,19 +248,7 @@
       "allowedDomains": [
         "goal.com"
       ],
-      "category": "مشاهدة المباريات",
-      "adBlock": true
-    },
-    {
-      "id": "livehd7kora",
-      "name": "livehd7kora",
-      "url": "https://livehd7kora.live/?user_timezone=Asia%2FRiyadh",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "livehd7kora.live"
-      ],
-      "category": "مشاهدة المباريات",
+      "category": "مباريات",
       "adBlock": true
     },
     {
@@ -216,7 +260,19 @@
       "allowedDomains": [
         "yalla-live-tv.com"
       ],
-      "category": "مشاهدة المباريات",
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "livehd7kora",
+      "name": "livehd7kora",
+      "url": "https://livehd7kora.live/?user_timezone=Asia%2FRiyadh",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "livehd7kora.live"
+      ],
+      "category": "مباريات",
       "adBlock": true
     }
   ]
