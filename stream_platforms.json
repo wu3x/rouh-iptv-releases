@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -116,9 +116,9 @@
       "category": "أجنبي"
     },
     {
-      "id": "wecima",
-      "name": "وي سيما",
-      "url": "https://wecima.video/",
+      "id": "cimanow",
+      "name": "سيما ناو",
+      "url": "https://cimanow.cc/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
@@ -126,9 +126,19 @@
       "adBlock": true
     },
     {
-      "id": "cimanow",
-      "name": "سيما ناو",
-      "url": "https://cimanow.cc/",
+      "id": "fushaar",
+      "name": "فشار",
+      "url": "https://www.fushaar.link/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
+      "id": "cima4u",
+      "name": "سيما فور يو",
+      "url": "https://cima4u.watch/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
@@ -178,6 +188,16 @@
       "adBlock": true
     },
     {
+      "id": "cimalight",
+      "name": "سيما لايت",
+      "url": "https://cimalight.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
       "id": "asia2tv",
       "name": "اسيا تو تي في",
       "url": "https://ww1.asia2tv.pw",
@@ -206,6 +226,36 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي"
+    },
+    {
+      "id": "drama-online",
+      "name": "دراما أون لاين",
+      "url": "https://drama-online.tv/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "kporama",
+      "name": "كيبوراما",
+      "url": "https://kporama.co/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "viki",
+      "name": "فيكي",
+      "url": "https://www.viki.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
     },
     {
       "id": "animelek",
@@ -256,9 +306,9 @@
       "adBlock": true
     },
     {
-      "id": "octanime",
-      "name": "أوكت أنمي",
-      "url": "https://octanime.net/",
+      "id": "animeslayer",
+      "name": "أنمي سلاير",
+      "url": "https://animeslayer.to/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
@@ -266,9 +316,19 @@
       "adBlock": true
     },
     {
-      "id": "animeslayer",
-      "name": "أنمي سلاير",
-      "url": "https://animeslayer.to/",
+      "id": "animerco",
+      "name": "انيمركو",
+      "url": "https://animerco.org/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي",
+      "adBlock": true
+    },
+    {
+      "id": "shahiid-anime",
+      "name": "شاهد أنمي",
+      "url": "https://shahiid-anime.net/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
