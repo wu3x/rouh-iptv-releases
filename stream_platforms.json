@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -273,6 +273,32 @@
         "livehd7kora.live"
       ],
       "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "update-notice-movies",
+      "name": "سوينا تحديث جديد، حدّث التطبيق",
+      "subtitle": "اضغط هنا لتحميل النسخة الجديدة",
+      "url": "https://wu3x.github.io/rouh-iptv-releases",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "wu3x.github.io"
+      ],
+      "category": "أفلام ومسلسلات",
+      "adBlock": true
+    },
+    {
+      "id": "update-notice-matches",
+      "name": "سوينا تحديث جديد، حدّث التطبيق",
+      "subtitle": "اضغط هنا لتحميل النسخة الجديدة",
+      "url": "https://wu3x.github.io/rouh-iptv-releases",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "wu3x.github.io"
+      ],
+      "category": "مشاهدة المباريات",
       "adBlock": true
     }
   ]
