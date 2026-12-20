@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -521,34 +521,6 @@
       ]
     },
     {
-      "id": "camel1-live",
-      "name": "الجمل لايف",
-      "url": "https://www.camel1.to/ar",
-      "enabled": true,
-      "alternates": [
-        "https://www.camel1.link"
-      ],
-      "allowedDomains": [
-        "accounts.google.com",
-        "www.google.com",
-        "appleid.apple.com",
-        "camel1.link",
-        "camel1.to",
-        "www.camel1.to",
-        "cameltv.live",
-        "img.cameltv.live"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "light",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready",
-        "Verify you are human"
-      ]
-    },
-    {
       "id": "livehd72-green",
       "name": "الاسطورة الاخضر",
       "url": "https://livehd72.world/",
@@ -600,50 +572,6 @@
       "adBlock": true,
       "adProfile": "banners",
       "useOwnPlayer": true
-    },
-    {
-      "id": "layan-sport",
-      "name": "ليان سبورت",
-      "url": "https://www.layan.click/live-scores/football/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "layan.click",
-        "www.layan.click",
-        "pics.layan.click",
-        "embedse.com",
-        "r2.thesportsdb.com"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "max",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready"
-      ]
-    },
-    {
-      "id": "wiflixes-sport",
-      "name": "فيلكس سبورت",
-      "url": "https://www.wiflixes.live/matchcenter/football/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "wiflixes.live",
-        "www.wiflixes.live",
-        "images.wiflixes.live",
-        "embedse.com",
-        "r2.thesportsdb.com"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "max",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready"
-      ]
     },
     {
       "id": "siiiirtv",
