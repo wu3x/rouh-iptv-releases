@@ -1,13 +1,14 @@
 {
-  "version": 53,
+  "version": 54,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
       "id": "platform-1",
       "name": "فاصل إعلاني",
-      "url": "https://www.faselhd.cc",
+      "url": "https://www.faselhd.cc/main",
       "enabled": true,
       "alternates": [
+        "https://www.faselhd.cc",
         "https://faselhdx.buzz/"
       ],
       "allowedDomains": [
@@ -158,11 +159,14 @@
     {
       "id": "arabseed",
       "name": "عرب سيد",
-      "url": "https://asdshow3.arabseed.show",
+      "url": "https://myseed.sbs/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://asdshow3.arabseed.show"
+      ],
       "allowedDomains": [
-        "arabseed.show"
+        "arabseed.show",
+        "myseed.sbs"
       ],
       "category": "أجنبي",
       "adBlock": true,
