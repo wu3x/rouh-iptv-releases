@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -629,7 +629,10 @@
       "category": "مباريات",
       "adBlock": true,
       "adProfile": "max",
-      "useOwnPlayer": true
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "Unlock more content"
+      ]
     },
     {
       "id": "fotlive",
