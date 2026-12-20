@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -66,7 +66,7 @@
     },
     {
       "id": "platform-5",
-      "name": "اكوام",
+      "name": "أكوام",
       "url": "https://akwams.org/",
       "enabled": true,
       "alternates": [],
@@ -76,7 +76,7 @@
     },
     {
       "id": "arjoani",
-      "name": "ارجوان",
+      "name": "أرجوان",
       "url": "https://www.arjoani.com/",
       "enabled": true,
       "alternates": [],
@@ -110,7 +110,7 @@
     },
     {
       "id": "egybest",
-      "name": "ايجي بيست",
+      "name": "إيجي بيست",
       "url": "https://egybest.here",
       "enabled": true,
       "alternates": [],
@@ -260,7 +260,7 @@
     },
     {
       "id": "layan",
-      "name": "ليان Layan",
+      "name": "ليان",
       "url": "https://layan.click",
       "enabled": true,
       "alternates": [],
@@ -273,7 +273,7 @@
     },
     {
       "id": "qamari",
-      "name": "Qamari قمري",
+      "name": "قمري",
       "url": "https://qamari.life",
       "enabled": true,
       "alternates": [],
@@ -286,7 +286,7 @@
     },
     {
       "id": "diziluma",
-      "name": "DiziLuma",
+      "name": "ديزي لوما",
       "url": "https://diziluma.com",
       "enabled": true,
       "alternates": [],
@@ -308,7 +308,7 @@
     },
     {
       "id": "asia2tv",
-      "name": "اسيا تو تي في",
+      "name": "آسيا تو تي في",
       "url": "https://ww1.asia2tv.pw",
       "enabled": true,
       "alternates": [],
@@ -342,7 +342,7 @@
     },
     {
       "id": "asia-drama",
-      "name": "اسيا دراما",
+      "name": "آسيا دراما",
       "url": "https://astvdrama.net/home/",
       "enabled": true,
       "alternates": [],
@@ -365,7 +365,7 @@
     },
     {
       "id": "lodynet-korea",
-      "name": "لودي-كوريا",
+      "name": "لودي كوريا",
       "url": "https://www.lodynet.life/made-in/korea/",
       "enabled": true,
       "alternates": [],
@@ -376,7 +376,7 @@
     },
     {
       "id": "asiashow",
-      "name": "AsiaShow",
+      "name": "آسيا شو",
       "url": "https://asiashow.net/",
       "enabled": true,
       "alternates": [],
@@ -387,7 +387,7 @@
     },
     {
       "id": "drama-fleex",
-      "name": "Drama Fleex",
+      "name": "دراما فليكس",
       "url": "https://fleex-drama.com/",
       "enabled": true,
       "alternates": [],
@@ -398,7 +398,7 @@
     },
     {
       "id": "amasian",
-      "name": "Amasian TV",
+      "name": "أمازيان تي في",
       "url": "https://amasian.tv/",
       "enabled": true,
       "alternates": [],
@@ -409,7 +409,7 @@
     },
     {
       "id": "ondemandkorea",
-      "name": "OnDemandKorea",
+      "name": "أون ديماند كوريا",
       "url": "https://www.ondemandkorea.com/",
       "enabled": true,
       "alternates": [],
@@ -420,7 +420,7 @@
     },
     {
       "id": "kbs-world",
-      "name": "KBS World",
+      "name": "كي بي إس وورلد",
       "url": "https://kbsworld.kbs.co.kr/",
       "enabled": true,
       "alternates": [],
@@ -433,7 +433,7 @@
     },
     {
       "id": "animelek",
-      "name": "انمي ليك",
+      "name": "أنمي ليك",
       "url": "https://animelek.tv/",
       "enabled": true,
       "alternates": [],
@@ -445,7 +445,7 @@
     },
     {
       "id": "witanime",
-      "name": "وايت انمي",
+      "name": "وايت أنمي",
       "url": "https://witanime.site",
       "enabled": true,
       "alternates": [],
@@ -454,7 +454,7 @@
     },
     {
       "id": "anime4up",
-      "name": "انمي فور يو",
+      "name": "أنمي فور يو",
       "url": "https://www.anime4up.bond",
       "enabled": true,
       "alternates": [],
@@ -466,7 +466,7 @@
     },
     {
       "id": "snow-anime",
-      "name": "سنو انمي",
+      "name": "سنو أنمي",
       "url": "https://app.anime-ar.com",
       "enabled": true,
       "alternates": [],
@@ -497,7 +497,7 @@
     },
     {
       "id": "animerco",
-      "name": "انيمركو",
+      "name": "أنيميركو",
       "url": "https://animerco.org/",
       "enabled": true,
       "alternates": [],
