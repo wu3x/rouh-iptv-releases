@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -590,26 +590,6 @@
         "تهانينا! تمت الموافقة على مكافأتك",
         "Download is ready",
         "تطبيق SIR TV أصبح الآن كورة بلس"
-      ]
-    },
-    {
-      "id": "tv96",
-      "name": "96سبورت",
-      "url": "https://www.tv96.today/Today-matches",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "tv96.today",
-        "www.tv96.today"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "light",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready",
-        "تم اكتشاف مانع إعلانات"
       ]
     },
     {
