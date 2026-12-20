@@ -1,68 +1,7 @@
 {
-  "version": 29,
+  "version": 30,
   "updatedAt": "2026-12-20",
   "platforms": [
-    {
-      "id": "platform-8",
-      "name": "توب سينما",
-      "url": "https://web6.topcinema.fan/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أجنبي",
-      "adProfile": "max",
-      "useOwnPlayer": true
-    },
-    {
-      "id": "platform-6",
-      "name": "سينمانا",
-      "url": "https://www.cinemana.site/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أجنبي",
-      "adProfile": "banners"
-    },
-    {
-      "id": "shahid4u",
-      "name": "شاهد فور يو",
-      "url": "https://shahid4u.bid",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أجنبي",
-      "adBlock": true
-    },
-    {
-      "id": "platform-5",
-      "name": "اكوام",
-      "url": "https://akwams.org/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أجنبي"
-    },
-    {
-      "id": "platform-3",
-      "name": "سيما كلوب",
-      "url": "https://cima-club.media/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أجنبي"
-    },
-    {
-      "id": "arabseed",
-      "name": "عرب سيد",
-      "url": "https://asdshow3.arabseed.show",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "arabseed.show"
-      ],
-      "category": "أجنبي",
-      "adBlock": true
-    },
     {
       "id": "platform-1",
       "name": "فاصل إعلاني",
@@ -77,6 +16,51 @@
       "adHideTexts": [
         "اشترك الآن في فاصل بلس"
       ]
+    },
+    {
+      "id": "platform-8",
+      "name": "توب سينما",
+      "url": "https://web6.topcinema.fan/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adProfile": "max",
+      "useOwnPlayer": true
+    },
+    {
+      "id": "platform-3",
+      "name": "سيما كلوب",
+      "url": "https://cima-club.media/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي"
+    },
+    {
+      "id": "arablionz",
+      "name": "عرب ليون",
+      "url": "https://arablionz.site/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "arablionz.site"
+      ],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
+      "id": "shahid4u",
+      "name": "شاهد فور يو",
+      "url": "https://shahid4u.estate/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "shahid4u.estate",
+        "shahid4u.bid"
+      ],
+      "category": "أجنبي",
+      "adBlock": true
     },
     {
       "id": "platform-4",
@@ -101,13 +85,42 @@
       "category": "أجنبي"
     },
     {
-      "id": "arablionz",
-      "name": "عرب ليون",
-      "url": "https://arablionz.site/",
+      "id": "platform-5",
+      "name": "اكوام",
+      "url": "https://akwams.org/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي"
+    },
+    {
+      "id": "fushaar",
+      "name": "فشار",
+      "url": "https://www.fushaar.link/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
+      "id": "platform-6",
+      "name": "سينمانا",
+      "url": "https://www.cinemana.site/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adProfile": "banners"
+    },
+    {
+      "id": "arabseed",
+      "name": "عرب سيد",
+      "url": "https://asdshow3.arabseed.show",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [
-        "arablionz.site"
+        "arabseed.show"
       ],
       "category": "أجنبي",
       "adBlock": true
@@ -129,16 +142,6 @@
       "id": "cimanow",
       "name": "سيما ناو",
       "url": "https://cimanow.cc/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أجنبي",
-      "adBlock": true
-    },
-    {
-      "id": "fushaar",
-      "name": "فشار",
-      "url": "https://www.fushaar.link/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
