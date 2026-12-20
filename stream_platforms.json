@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -210,16 +210,6 @@
       "adBlock": true
     },
     {
-      "id": "fajr-show",
-      "name": "فجر شو",
-      "url": "https://show.alfajertv.com/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "تركي",
-      "adBlock": true
-    },
-    {
       "id": "cimalight",
       "name": "سيما لايت",
       "url": "https://cimalight.co/",
@@ -234,9 +224,9 @@
       "adBlock": true
     },
     {
-      "id": "diziluma",
-      "name": "DiziLuma",
-      "url": "https://diziluma.com",
+      "id": "fajr-show",
+      "name": "فجر شو",
+      "url": "https://show.alfajertv.com/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
@@ -244,14 +234,12 @@
       "adBlock": true
     },
     {
-      "id": "qamari",
-      "name": "Qamari قمري",
-      "url": "https://qamari.life",
+      "id": "lodynet-turkey",
+      "name": "لودي نت",
+      "url": "https://www.lodynet.life/made-in/turkey/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [
-        "www.qamari.life"
-      ],
+      "allowedDomains": [],
       "category": "تركي",
       "adBlock": true
     },
@@ -268,9 +256,21 @@
       "adBlock": true
     },
     {
-      "id": "lodynet-turkey",
-      "name": "لودي نت",
-      "url": "https://www.lodynet.life/made-in/turkey/",
+      "id": "qamari",
+      "name": "Qamari قمري",
+      "url": "https://qamari.life",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "www.qamari.life"
+      ],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
+      "id": "diziluma",
+      "name": "DiziLuma",
+      "url": "https://diziluma.com",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
