@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -300,13 +300,14 @@
       "adBlock": true
     },
     {
-      "id": "asia-drama",
-      "name": "اسيا دراما",
-      "url": "https://astvdrama.net/home/",
+      "id": "drama-online",
+      "name": "دراما أون لاين",
+      "url": "https://drama-online.tv/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "آسيوي"
+      "category": "آسيوي",
+      "adBlock": true
     },
     {
       "id": "aradrama",
@@ -318,14 +319,13 @@
       "category": "آسيوي"
     },
     {
-      "id": "drama-online",
-      "name": "دراما أون لاين",
-      "url": "https://drama-online.tv/",
+      "id": "asia-drama",
+      "name": "اسيا دراما",
+      "url": "https://astvdrama.net/home/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "آسيوي",
-      "adBlock": true
+      "category": "آسيوي"
     },
     {
       "id": "viki",
