@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -15,7 +15,8 @@
       "category": "أجنبي",
       "adHideTexts": [
         "اشترك الآن في فاصل بلس"
-      ]
+      ],
+      "logoUrl": "https://static.faselhdcdn.com/wp-content/uploads/2022/06/cropped-icon-03-180x180.png"
     },
     {
       "id": "platform-8",
@@ -26,7 +27,8 @@
       "allowedDomains": [],
       "category": "أجنبي",
       "adProfile": "max",
-      "useOwnPlayer": true
+      "useOwnPlayer": true,
+      "logoUrl": "https://topcineema.co/wp-content/uploads/2023/05/cropped-icon-180x180.png"
     },
     {
       "id": "platform-3",
@@ -35,7 +37,8 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "logoUrl": "https://cimaaclub.net/faveicon.ico?v=40"
     },
     {
       "id": "tetrotv",
@@ -45,7 +48,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أجنبي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://tetrotv.watch/icons/apple-touch-180.png"
     },
     {
       "id": "arablionz",
@@ -57,7 +61,8 @@
         "arablionz.site"
       ],
       "category": "أجنبي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://arablionz.site/assets/images/favicon/apple-icon-180x180.png"
     },
     {
       "id": "platform-5",
@@ -66,7 +71,8 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/logo-white.svg"
     },
     {
       "id": "arjoani",
@@ -99,7 +105,8 @@
       "allowedDomains": [
         "moviz.land"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "logoUrl": "https://movizland.tv/wp-content/uploads/2026/08/cropped-Cawdwdwture-180x180.png"
     },
     {
       "id": "egybest",
@@ -110,7 +117,8 @@
       "allowedDomains": [
         "egybest.here"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "logoUrl": "https://ayjybist.net/faveicon.ico?v=44"
     },
     {
       "id": "fushaar",
@@ -120,7 +128,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أجنبي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://www.fushaar.link/icon/apple-touch-icon.png"
     },
     {
       "id": "platform-6",
@@ -142,7 +151,8 @@
         "arabseed.show"
       ],
       "category": "أجنبي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://asdshow4.arabseed.show/lgo222.png"
     },
     {
       "id": "platform-2",
@@ -186,7 +196,8 @@
       "allowedDomains": [
         "3iskk.xyz"
       ],
-      "category": "تركي"
+      "category": "تركي",
+      "logoUrl": "https://3iskk.xyz/wp-content/uploads/2026/04/3isk-favicon1.png"
     },
     {
       "id": "qrmzi",
@@ -197,7 +208,8 @@
       "allowedDomains": [
         "krmzi-tv.com"
       ],
-      "category": "تركي"
+      "category": "تركي",
+      "logoUrl": "https://krmzi-tv.com/wp-content/uploads/2026/04/krmzi.png"
     },
     {
       "id": "laroza",
@@ -207,7 +219,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "تركي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://laroza1.monster/uploads/custom-logo.png"
     },
     {
       "id": "cimalight",
@@ -241,7 +254,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "تركي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://www.lodynet.life/assets/logo/og.png"
     },
     {
       "id": "layan",
@@ -253,7 +267,8 @@
         "www.layan.click"
       ],
       "category": "تركي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://www.layan.click/assets/86b1f67f/727a8a50c3fe.png"
     },
     {
       "id": "qamari",
@@ -265,7 +280,8 @@
         "www.qamari.life"
       ],
       "category": "تركي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://www.qamari.life/assets/efa7a214/c820ee84d5fa.png"
     },
     {
       "id": "diziluma",
@@ -275,7 +291,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "تركي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://diziluma.com/api/og"
     },
     {
       "id": "kalmovis",
@@ -285,7 +302,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "تركي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://kalmovis.com/upload/kall.png"
     },
     {
       "id": "asia2tv",
@@ -297,7 +315,8 @@
         "asia2tv.pw"
       ],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://ww1.asia2tv.pw/wp-content/uploads/2021/01/logo-1.png"
     },
     {
       "id": "drama-online",
@@ -307,7 +326,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://cdn.drama-online.tv/apple-touch-icon.png?v=1797011885"
     },
     {
       "id": "aradrama",
@@ -316,7 +336,8 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "آسيوي"
+      "category": "آسيوي",
+      "logoUrl": "https://aradramatv.cc/wp-content/uploads/logo-v3.1.png"
     },
     {
       "id": "asia-drama",
@@ -338,7 +359,8 @@
         "www.google.com"
       ],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://1.viki.io/a/vwk8s-svelte/_app/immutable/assets/apple-touch-icon-192x192.DaKB6Rfm.png"
     },
     {
       "id": "lodynet-korea",
@@ -348,7 +370,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://www.lodynet.life/assets/logo/og.png"
     },
     {
       "id": "asiashow",
@@ -358,7 +381,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://asiashow.net/wp-content/uploads/2024/03/cropped-icon-180x180.png"
     },
     {
       "id": "drama-fleex",
@@ -368,7 +392,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://fleex-drama.com/apple-touch-icon.png"
     },
     {
       "id": "amasian",
@@ -378,7 +403,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://amasian.tv/apple-touch-icon.png"
     },
     {
       "id": "ondemandkorea",
@@ -388,7 +414,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://www.ondemandkorea.com/apple-touch-icon.png"
     },
     {
       "id": "kbs-world",
@@ -400,7 +427,8 @@
         "world.kbs.co.kr"
       ],
       "category": "آسيوي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://world.kbs.co.kr/service/common/images/kbsworldlogo_png.png"
     },
     {
       "id": "animelek",
@@ -432,7 +460,8 @@
       "allowedDomains": [
         "4z.l0w2y46.shop"
       ],
-      "category": "أنمي"
+      "category": "أنمي",
+      "logoUrl": "https://anime4up.bond/assets/anime4up-logo.png"
     },
     {
       "id": "snow-anime",
@@ -441,7 +470,8 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أنمي"
+      "category": "أنمي",
+      "logoUrl": "https://app.anime-ar.com/icons/icon-192.png"
     },
     {
       "id": "animeslayer",
@@ -451,7 +481,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أنمي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://animeslayer.to/assets/logo.jpg"
     },
     {
       "id": "okanime",
@@ -481,7 +512,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أنمي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://shahiid-anime.net/wp-content/uploads/cropped-iconfinder_letter_S_red_1553075-1-180x180.png"
     },
     {
       "id": "yacine-tv",
@@ -499,7 +531,8 @@
       "adHideTexts": [
         "تهانينا! تمت الموافقة على مكافأتك",
         "Download is ready"
-      ]
+      ],
+      "logoUrl": "https://yacine-tv.net/logo.webp"
     },
     {
       "id": "goal",
@@ -514,7 +547,8 @@
       "category": "مباريات",
       "adBlock": true,
       "adProfile": "banners",
-      "useOwnPlayer": true
+      "useOwnPlayer": true,
+      "logoUrl": "https://www.goal.com/assets/favicon/logo-180x180.png?v=1.1544.1"
     },
     {
       "id": "stream-genie-tv",
@@ -530,7 +564,8 @@
       "category": "مباريات",
       "adBlock": true,
       "adProfile": "light",
-      "useOwnPlayer": true
+      "useOwnPlayer": true,
+      "logoUrl": "https://www.stream-genie.com/og-image.png"
     },
     {
       "id": "update-notice-movies",
