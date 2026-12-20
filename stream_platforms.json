@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -72,7 +72,7 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أجنبي",
-      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/logo-white.svg"
+      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png"
     },
     {
       "id": "arjoani",
@@ -118,7 +118,7 @@
         "egybest.here"
       ],
       "category": "أجنبي",
-      "logoUrl": "https://ayjybist.net/faveicon.ico?v=44"
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ayjybist.net&sz=256"
     },
     {
       "id": "fushaar",
@@ -152,7 +152,7 @@
       ],
       "category": "أجنبي",
       "adBlock": true,
-      "logoUrl": "https://asdshow4.arabseed.show/lgo222.png"
+      "logoUrl": "https://asdshow3.arabseed.show/lgo222.png"
     },
     {
       "id": "platform-2",
@@ -244,7 +244,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "تركي",
-      "adBlock": true
+      "adBlock": true,
+      "logoUrl": "https://tv.alfajertv.com/app-icon-192.png"
     },
     {
       "id": "lodynet-turkey",
@@ -513,7 +514,7 @@
       "allowedDomains": [],
       "category": "أنمي",
       "adBlock": true,
-      "logoUrl": "https://shahiid-anime.net/wp-content/uploads/cropped-iconfinder_letter_S_red_1553075-1-180x180.png"
+      "logoUrl": "https://shahiid-anime.net/wp-content/uploads/cropped-iconfinder_letter_S_red_1553075-1-192x192.png"
     },
     {
       "id": "yacine-tv",
