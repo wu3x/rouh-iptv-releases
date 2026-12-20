@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -182,7 +182,9 @@
         "web1.tuktuk-sa.top",
         "sa1.tuktuk-sa.top"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "adProfile": "strong",
+      "useOwnPlayer": true
     },
     {
       "id": "cimanow",
