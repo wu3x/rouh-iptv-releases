@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -493,7 +493,13 @@
         "yacine-tv.net"
       ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "strong",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready"
+      ]
     },
     {
       "id": "yallashoot",
@@ -501,9 +507,18 @@
       "url": "https://www.yallashoot.video/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "yallashoot.video",
+        "www.yallashoot.video"
+      ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "strong",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready"
+      ]
     },
     {
       "id": "camel1-live",
@@ -517,10 +532,21 @@
         "accounts.google.com",
         "www.google.com",
         "appleid.apple.com",
-        "camel1.link"
+        "camel1.link",
+        "camel1.to",
+        "www.camel1.to",
+        "cameltv.live",
+        "img.cameltv.live"
       ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "light",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready",
+        "Verify you are human"
+      ]
     },
     {
       "id": "livehd72-green",
@@ -528,9 +554,17 @@
       "url": "https://livehd72.world/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "livehd72.world"
+      ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "strong",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready"
+      ]
     },
     {
       "id": "livehd7kora",
@@ -539,10 +573,18 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [
-        "livehd.bid"
+        "livehd.bid",
+        "livehd.boats",
+        "media.api-sports.io"
       ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "strong",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready"
+      ]
     },
     {
       "id": "goal",
@@ -551,10 +593,13 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [
-        "goal.com"
+        "goal.com",
+        "www.goal.com"
       ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "banners",
+      "useOwnPlayer": true
     },
     {
       "id": "layan-sport",
@@ -562,9 +607,21 @@
       "url": "https://www.layan.click/live-scores/football/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "layan.click",
+        "www.layan.click",
+        "pics.layan.click",
+        "embedse.com",
+        "r2.thesportsdb.com"
+      ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "max",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready"
+      ]
     },
     {
       "id": "wiflixes-sport",
@@ -572,9 +629,21 @@
       "url": "https://www.wiflixes.live/matchcenter/football/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "wiflixes.live",
+        "www.wiflixes.live",
+        "images.wiflixes.live",
+        "embedse.com",
+        "r2.thesportsdb.com"
+      ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "max",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready"
+      ]
     },
     {
       "id": "siiiirtv",
@@ -582,9 +651,18 @@
       "url": "https://siiiirtv.live",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "siiiirtv.live"
+      ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "banners",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready",
+        "تطبيق SIR TV أصبح الآن كورة بلس"
+      ]
     },
     {
       "id": "tv96",
@@ -592,9 +670,18 @@
       "url": "https://www.tv96.today/Today-matches",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "tv96.today",
+        "www.tv96.today"
+      ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "strong",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "تهانينا! تمت الموافقة على مكافأتك",
+        "Download is ready"
+      ]
     },
     {
       "id": "stream-genie-tv",
@@ -602,9 +689,15 @@
       "url": "https://www.stream-genie.com/tv.html",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "stream-genie.com",
+        "www.stream-genie.com",
+        "iptv-org.github.io"
+      ],
       "category": "مباريات",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "light",
+      "useOwnPlayer": true
     },
     {
       "id": "update-notice-movies",
