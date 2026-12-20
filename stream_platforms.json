@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -38,6 +38,16 @@
       "category": "أجنبي"
     },
     {
+      "id": "tetrotv",
+      "name": "تيترو",
+      "url": "https://tetrotv.watch/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
       "id": "arablionz",
       "name": "عرب ليون",
       "url": "https://arablionz.site/",
@@ -50,14 +60,13 @@
       "adBlock": true
     },
     {
-      "id": "tetrotv",
-      "name": "تيترو",
-      "url": "https://tetrotv.watch/",
+      "id": "platform-5",
+      "name": "اكوام",
+      "url": "https://akwams.org/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أجنبي",
-      "adBlock": true
+      "category": "أجنبي"
     },
     {
       "id": "arjoani",
@@ -101,15 +110,6 @@
       "allowedDomains": [
         "egybest.here"
       ],
-      "category": "أجنبي"
-    },
-    {
-      "id": "platform-5",
-      "name": "اكوام",
-      "url": "https://akwams.org/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
       "category": "أجنبي"
     },
     {
