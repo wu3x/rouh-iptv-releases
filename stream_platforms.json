@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -46,6 +46,26 @@
       "allowedDomains": [
         "arablionz.site"
       ],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
+      "id": "tetrotv",
+      "name": "تيترو",
+      "url": "https://tetrotv.watch/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true
+    },
+    {
+      "id": "arjoani",
+      "name": "ارجوان",
+      "url": "https://www.arjoani.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
       "category": "أجنبي",
       "adBlock": true
     },
@@ -214,6 +234,60 @@
       "adBlock": true
     },
     {
+      "id": "diziluma",
+      "name": "DiziLuma",
+      "url": "https://diziluma.com",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
+      "id": "qamari",
+      "name": "Qamari قمري",
+      "url": "https://qamari.life",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "www.qamari.life"
+      ],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
+      "id": "layan",
+      "name": "ليان Layan",
+      "url": "https://layan.click",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "www.layan.click"
+      ],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
+      "id": "lodynet-turkey",
+      "name": "لودي نت",
+      "url": "https://www.lodynet.life/made-in/turkey/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
+      "id": "kalmovis",
+      "name": "كالموفي",
+      "url": "https://kalmovis.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true
+    },
+    {
       "id": "asia2tv",
       "name": "اسيا تو تي في",
       "url": "https://ww1.asia2tv.pw",
@@ -262,6 +336,68 @@
       "allowedDomains": [
         "accounts.google.com",
         "www.google.com"
+      ],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "lodynet-korea",
+      "name": "لودي-كوريا",
+      "url": "https://www.lodynet.life/made-in/korea/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "asiashow",
+      "name": "AsiaShow",
+      "url": "https://asiashow.net/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "drama-fleex",
+      "name": "Drama Fleex",
+      "url": "https://fleex-drama.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "amasian",
+      "name": "Amasian TV",
+      "url": "https://amasian.tv/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "ondemandkorea",
+      "name": "OnDemandKorea",
+      "url": "https://www.ondemandkorea.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true
+    },
+    {
+      "id": "kbs-world",
+      "name": "KBS World",
+      "url": "https://kbsworld.kbs.co.kr/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "world.kbs.co.kr"
       ],
       "category": "آسيوي",
       "adBlock": true
@@ -389,6 +525,59 @@
       "alternates": [],
       "allowedDomains": [
         "goal.com"
+      ],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "lodynet-sport",
+      "name": "لودي سبورت",
+      "url": "https://www.lodynet.life/sport/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "layan-sport",
+      "name": "ليان سبورت",
+      "url": "https://www.layan.click/live-scores/football/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "lodynet-tv",
+      "name": "لودي قنوات مباشر",
+      "url": "https://www.lodynet.life/tv/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "wiflixes-sport",
+      "name": "فيلكس سبورت",
+      "url": "https://www.wiflixes.live/matchcenter/football/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "foxmov",
+      "name": "فوكس سبورت",
+      "url": "https://foxmov.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "accounts.google.com",
+        "www.google.com"
       ],
       "category": "مباريات",
       "adBlock": true
