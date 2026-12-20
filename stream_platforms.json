@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -502,63 +502,6 @@
       ]
     },
     {
-      "id": "yallashoot",
-      "name": "يلا شوت",
-      "url": "https://www.yallashoot.video/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "yallashoot.video",
-        "www.yallashoot.video"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "strong",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready"
-      ]
-    },
-    {
-      "id": "livehd72-green",
-      "name": "الاسطورة الاخضر",
-      "url": "https://livehd72.world/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "livehd72.world"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "strong",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready"
-      ]
-    },
-    {
-      "id": "livehd7kora",
-      "name": "الأسطورة",
-      "url": "https://livehd.bid/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "livehd.bid",
-        "livehd.boats",
-        "media.api-sports.io"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "strong",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready"
-      ]
-    },
-    {
       "id": "goal",
       "name": "قول - نتائج ومواعيد",
       "url": "https://www.goal.com/ar/مباريات-جارية-حاليًا",
@@ -572,25 +515,6 @@
       "adBlock": true,
       "adProfile": "banners",
       "useOwnPlayer": true
-    },
-    {
-      "id": "siiiirtv",
-      "name": "سير سبورت",
-      "url": "https://siiiirtv.live",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "siiiirtv.live"
-      ],
-      "category": "مباريات",
-      "adBlock": true,
-      "adProfile": "banners",
-      "useOwnPlayer": true,
-      "adHideTexts": [
-        "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready",
-        "تطبيق SIR TV أصبح الآن كورة بلس"
-      ]
     },
     {
       "id": "stream-genie-tv",
