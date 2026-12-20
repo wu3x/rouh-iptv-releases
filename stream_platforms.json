@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -10,7 +10,7 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أجنبي",
-      "adProfile": "strong"
+      "adProfile": "max"
     },
     {
       "id": "platform-6",
