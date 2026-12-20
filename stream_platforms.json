@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -20,7 +20,8 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "adProfile": "banners"
     },
     {
       "id": "shahid4u",
@@ -72,7 +73,10 @@
         "faselhd.cc",
         "faselhdx.buzz"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "adHideTexts": [
+        "اشترك الآن في فاصل بلس"
+      ]
     },
     {
       "id": "platform-4",
@@ -109,11 +113,13 @@
     {
       "id": "platform-2",
       "name": "تيك توك سينما",
-      "url": "https://zx33.tuktuk-sa.online",
+      "url": "https://tuktukcinema.top/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [
-        "zx33.tuktuk-sa.online"
+        "zx33.tuktuk-sa.online",
+        "tuktukcinema.top",
+        "web1.tuktuk-sa.top"
       ],
       "category": "أجنبي"
     },
