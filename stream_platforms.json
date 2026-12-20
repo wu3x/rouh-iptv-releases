@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -245,16 +245,6 @@
       "id": "drama-online",
       "name": "دراما أون لاين",
       "url": "https://drama-online.tv/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "آسيوي",
-      "adBlock": true
-    },
-    {
-      "id": "kporama",
-      "name": "كيبوراما",
-      "url": "https://kporama.co/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
