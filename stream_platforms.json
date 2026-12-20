@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -628,7 +628,8 @@
       "allowedDomains": [],
       "category": "مباريات",
       "adBlock": true,
-      "adProfile": "max"
+      "adProfile": "max",
+      "useOwnPlayer": true
     },
     {
       "id": "fotlive",
