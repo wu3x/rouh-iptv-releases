@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -415,15 +415,6 @@
       "category": "أنمي"
     },
     {
-      "id": "snow-anime",
-      "name": "سنو انمي",
-      "url": "https://app.anime-ar.com",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أنمي"
-    },
-    {
       "id": "witanime",
       "name": "وايت انمي",
       "url": "https://witanime.site",
@@ -444,9 +435,18 @@
       "category": "أنمي"
     },
     {
-      "id": "okanime",
-      "name": "أوك أنمي",
-      "url": "https://okanime.tv/",
+      "id": "snow-anime",
+      "name": "سنو انمي",
+      "url": "https://app.anime-ar.com",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي"
+    },
+    {
+      "id": "animeslayer",
+      "name": "أنمي سلاير",
+      "url": "https://animeslayer.to/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
@@ -454,9 +454,9 @@
       "adBlock": true
     },
     {
-      "id": "animeslayer",
-      "name": "أنمي سلاير",
-      "url": "https://animeslayer.to/",
+      "id": "okanime",
+      "name": "أوك أنمي",
+      "url": "https://okanime.tv/",
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
