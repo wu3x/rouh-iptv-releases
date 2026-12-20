@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -7,7 +7,9 @@
       "name": "فاصل إعلاني",
       "url": "https://www.faselhd.cc",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://faselhdx.buzz/"
+      ],
       "allowedDomains": [
         "faselhd.cc",
         "faselhdx.buzz"
@@ -23,7 +25,9 @@
       "name": "توب سينما",
       "url": "https://web6.topcinema.fan/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://topcineema.co/"
+      ],
       "allowedDomains": [],
       "category": "أجنبي",
       "adProfile": "max",
@@ -35,7 +39,9 @@
       "name": "سيما كلوب",
       "url": "https://cima-club.media/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://cimaaclub.net/"
+      ],
       "allowedDomains": [],
       "category": "أجنبي",
       "logoUrl": "https://cimaaclub.net/faveicon.ico?v=40"
@@ -69,7 +75,9 @@
       "name": "أكوام",
       "url": "https://akwams.org/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://akwams.my/"
+      ],
       "allowedDomains": [],
       "category": "أجنبي",
       "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png"
@@ -101,9 +109,12 @@
       "name": "موفيز لاند",
       "url": "https://www.moviz.land",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://movizland.tv/"
+      ],
       "allowedDomains": [
-        "moviz.land"
+        "moviz.land",
+        "movizland.tv"
       ],
       "category": "أجنبي",
       "logoUrl": "https://movizland.tv/wp-content/uploads/2026/08/cropped-Cawdwdwture-180x180.png"
@@ -113,9 +124,12 @@
       "name": "إيجي بيست",
       "url": "https://egybest.here",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://ayjybist.net/"
+      ],
       "allowedDomains": [
-        "egybest.here"
+        "egybest.here",
+        "ayjybist.net"
       ],
       "category": "أجنبي",
       "logoUrl": "https://www.google.com/s2/favicons?domain=ayjybist.net&sz=256"
