@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-12-20",
+  "source": "فاصل إعلاني — أحدث وأفضل هذا الشهر",
+  "movies": {
+    "جريمة": ["Killing Castro", "After the Silence", "Clayface"],
+    "أكشن": ["Spider-Man: Brand New Day", "Street Fighter", "Ramayana"],
+    "رومنسي": ["40 Dates and 40 Nights", "Strawberry Moon", "Drive: The Pretenders"],
+    "كوميدي": ["Sacramento", "Ministry of Love", "The Cat in the Hat"]
+  },
+  "series": {
+    "جريمة": ["Dexter: Resurrection", "Maestro", "Only Murders in the Building"],
+    "أكشن": ["The Institute", "Family Matters", "The Sacred Jewel"],
+    "رومنسي": ["Pride and Prejudice", "Good Partner", "Honey"],
+    "كوميدي": ["Only Murders in the Building", "Bad Monkey", "Pride and Prejudice"]
+  }
+}
