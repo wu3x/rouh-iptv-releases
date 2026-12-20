@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -183,7 +183,7 @@
         "sa1.tuktuk-sa.top"
       ],
       "category": "أجنبي",
-      "adProfile": "strong",
+      "adProfile": "max",
       "useOwnPlayer": true
     },
     {
