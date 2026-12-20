@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -10,7 +10,8 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أجنبي",
-      "adProfile": "max"
+      "adProfile": "max",
+      "useOwnPlayer": true
     },
     {
       "id": "platform-6",
