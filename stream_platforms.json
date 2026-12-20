@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -171,13 +171,16 @@
     {
       "id": "platform-2",
       "name": "تيك توك سينما",
-      "url": "https://tuktukcinema.top/",
+      "url": "https://sa1.tuktuk-sa.top/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://tuktukcinema.top/"
+      ],
       "allowedDomains": [
         "zx33.tuktuk-sa.online",
         "tuktukcinema.top",
-        "web1.tuktuk-sa.top"
+        "web1.tuktuk-sa.top",
+        "sa1.tuktuk-sa.top"
       ],
       "category": "أجنبي"
     },
