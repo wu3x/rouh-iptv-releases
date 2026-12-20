@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -506,6 +506,33 @@
       "adBlock": true
     },
     {
+      "id": "camel1-live",
+      "name": "الجمل لايف",
+      "url": "https://www.camel1.to/ar",
+      "enabled": true,
+      "alternates": [
+        "https://www.camel1.link"
+      ],
+      "allowedDomains": [
+        "accounts.google.com",
+        "www.google.com",
+        "appleid.apple.com",
+        "camel1.link"
+      ],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "livehd72-green",
+      "name": "الاسطورة الاخضر",
+      "url": "https://livehd72.world/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
       "id": "livehd7kora",
       "name": "الأسطورة",
       "url": "https://livehd.bid/",
@@ -579,6 +606,151 @@
         "accounts.google.com",
         "www.google.com"
       ],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "siiiirtv",
+      "name": "سير سبورت",
+      "url": "https://siiiirtv.live",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "hyzrsport",
+      "name": "هيزر سبورت",
+      "url": "https://hyzrsport.com/channel/bein-sports-live-بث-مباشر/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true,
+      "adProfile": "max"
+    },
+    {
+      "id": "fotlive",
+      "name": "فوت لايف",
+      "url": "https://fotlive.tv/ar",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "tv96",
+      "name": "96سبورت",
+      "url": "https://www.tv96.today/Today-matches",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "beinmattch",
+      "name": "بين ماتش",
+      "url": "https://beinmattch.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "kooraciity",
+      "name": "كوره سيتي",
+      "url": "https://kooraciity.net/matches-today-1/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "kooora-goal1",
+      "name": "كورة قول",
+      "url": "https://kooora-goal1.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "yalla-kooora",
+      "name": "يلا كورة",
+      "url": "https://yalla-kooora.net/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "yallakorahd.top"
+      ],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "yallashote",
+      "name": "يلا شوت2",
+      "url": "https://yallashote.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "livehd-live2",
+      "name": "الأسطورة لايف2",
+      "url": "https://livehd.bid/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "livehd.boats"
+      ],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "360kooora",
+      "name": "كورة 360",
+      "url": "https://www.360kooora.com/kooora/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "shiyar-live-sports",
+      "name": "Shiyar Live Sports",
+      "url": "https://livesport.shiyarjemo.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "huribatas-tv",
+      "name": "Huri Batas TV",
+      "url": "https://huribatas.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "مباريات",
+      "adBlock": true
+    },
+    {
+      "id": "stream-genie-tv",
+      "name": "قنوات التلفزيون",
+      "url": "https://www.stream-genie.com/tv.html",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
       "category": "مباريات",
       "adBlock": true
     },
