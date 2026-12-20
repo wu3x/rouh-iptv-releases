@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -604,11 +604,12 @@
       ],
       "category": "مباريات",
       "adBlock": true,
-      "adProfile": "strong",
+      "adProfile": "light",
       "useOwnPlayer": true,
       "adHideTexts": [
         "تهانينا! تمت الموافقة على مكافأتك",
-        "Download is ready"
+        "Download is ready",
+        "تم اكتشاف مانع إعلانات"
       ]
     },
     {
