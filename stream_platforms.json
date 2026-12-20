@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -103,10 +103,12 @@
     {
       "id": "arablionz",
       "name": "عرب ليون",
-      "url": "https://arablionz.live",
+      "url": "https://arablionz.site/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "arablionz.site"
+      ],
       "category": "أجنبي",
       "adBlock": true
     },
@@ -198,10 +200,14 @@
     {
       "id": "cimalight",
       "name": "سيما لايت",
-      "url": "https://cimalight.com/",
+      "url": "https://cimalight.co/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "cimalight.co",
+        "e.cimalight.co",
+        "r.cimalight.co"
+      ],
       "category": "تركي",
       "adBlock": true
     },
@@ -261,17 +267,23 @@
       "url": "https://www.viki.com/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "accounts.google.com",
+        "www.google.com"
+      ],
       "category": "آسيوي",
       "adBlock": true
     },
     {
       "id": "animelek",
       "name": "انمي ليك",
-      "url": "https://animelek.cc",
+      "url": "https://animelek.tv/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "animelek.tv",
+        "ww17.animelek.tv"
+      ],
       "category": "أنمي"
     },
     {
