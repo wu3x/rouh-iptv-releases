@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
@@ -52,15 +52,14 @@
     {
       "id": "shahid4u",
       "name": "شاهد فور يو",
-      "url": "https://shahid4u.estate/",
+      "url": "https://shahid4u.bid",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [
-        "shahid4u.estate",
-        "shahid4u.bid"
-      ],
+      "allowedDomains": [],
       "category": "أجنبي",
-      "adBlock": true
+      "adBlock": true,
+      "adProfile": "max",
+      "useOwnPlayer": true
     },
     {
       "id": "platform-4",
