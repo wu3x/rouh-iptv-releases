@@ -1,14 +1,13 @@
 {
-  "version": 55,
+  "version": 56,
   "updatedAt": "2026-12-20",
   "platforms": [
     {
       "id": "platform-1",
       "name": "فاصل إعلاني",
-      "url": "https://www.faselhd.cc/main",
+      "url": "https://www.faselhd.cc",
       "enabled": true,
       "alternates": [
-        "https://www.faselhd.cc",
         "https://faselhdx.buzz/"
       ],
       "allowedDomains": [
