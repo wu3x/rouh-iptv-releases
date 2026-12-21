@@ -1,6 +1,6 @@
 {
-  "version": 56,
-  "updatedAt": "2026-12-20",
+  "version": 57,
+  "updatedAt": "2026-12-21",
   "platforms": [
     {
       "id": "platform-1",
@@ -237,7 +237,10 @@
       "name": "لاروزا",
       "url": "https://laroza1.cfd",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://laroza1.asia",
+        "https://laroza1.hair"
+      ],
       "allowedDomains": [],
       "category": "تركي",
       "adBlock": true,
@@ -262,7 +265,9 @@
       "name": "فجر شو",
       "url": "https://show.alfajertv.com/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://alfajertv.com/"
+      ],
       "allowedDomains": [],
       "category": "تركي",
       "adBlock": true,
@@ -273,7 +278,10 @@
       "name": "لودي نت",
       "url": "https://www.lodynet.life/made-in/turkey/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://lodynet.top/",
+        "https://lodynet.bazplay.tv/"
+      ],
       "allowedDomains": [],
       "category": "تركي",
       "adBlock": true,
