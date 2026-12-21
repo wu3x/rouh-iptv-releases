@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -159,20 +159,21 @@
       "url": "https://www.cinemana.site/",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "cinemana.site",
+        "vaplayer.ru",
+        "2embed.cc",
+        "vidsrc.io",
+        "vidsrc.re",
+        "vidsrc.vip",
+        "vidlink.pro",
+        "multiembed.mov",
+        "anyembed.xyz",
+        "youtube.com"
+      ],
       "category": "أجنبي",
-      "adProfile": "banners",
-      "adHideTexts": [
-        "Watch Private Videos",
-        "تسريب أقوى فيديو خاص",
-        "Click & play in your browser",
-        "Play Passion Industry Now",
-        "Passion Industry",
-        "You have 10 minutes? Play this game now",
-        "Ready to play with me? Do it now!",
-        "Passion Industry: You WILL Get Crazy",
-        "This game is something really NEW"
-      ]
+      "adProfile": "strong",
+      "adHideTexts": []
     },
     {
       "id": "arabseed",
