@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -82,8 +82,11 @@
       "allowedDomains": [],
       "category": "أجنبي",
       "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png",
-      "adProfile": "strong",
-      "adHideTexts": []
+      "adHideTexts": [
+        "Watch Private Videos",
+        "Play Videos",
+        "Private content to watch"
+      ]
     },
     {
       "id": "arjoani",
