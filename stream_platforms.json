@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -233,6 +233,32 @@
       "logoUrl": "https://krmzi-tv.com/wp-content/uploads/2026/04/krmzi.png"
     },
     {
+      "id": "diziluma",
+      "name": "ديزي لوما",
+      "url": "https://diziluma.com",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true,
+      "adProfile": "max",
+      "useOwnPlayer": true,
+      "logoUrl": "https://diziluma.com/api/og"
+    },
+    {
+      "id": "qamari",
+      "name": "قمري",
+      "url": "https://qamari.life",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "www.qamari.life"
+      ],
+      "category": "تركي",
+      "adBlock": true,
+      "logoUrl": "https://www.qamari.life/assets/efa7a214/c820ee84d5fa.png"
+    },
+    {
       "id": "laroza",
       "name": "لاروزا",
       "url": "https://laroza1.cfd",
@@ -299,32 +325,6 @@
       "category": "تركي",
       "adBlock": true,
       "logoUrl": "https://www.layan.click/assets/86b1f67f/727a8a50c3fe.png"
-    },
-    {
-      "id": "qamari",
-      "name": "قمري",
-      "url": "https://qamari.life",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "www.qamari.life"
-      ],
-      "category": "تركي",
-      "adBlock": true,
-      "logoUrl": "https://www.qamari.life/assets/efa7a214/c820ee84d5fa.png"
-    },
-    {
-      "id": "diziluma",
-      "name": "ديزي لوما",
-      "url": "https://diziluma.com",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "تركي",
-      "adBlock": true,
-      "adProfile": "max",
-      "useOwnPlayer": true,
-      "logoUrl": "https://diziluma.com/api/og"
     },
     {
       "id": "kalmovis",
