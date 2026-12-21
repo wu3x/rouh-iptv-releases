@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -81,7 +81,13 @@
       ],
       "allowedDomains": [],
       "category": "أجنبي",
-      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png"
+      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png",
+      "adProfile": "max",
+      "adHideTexts": [
+        "Watch Private Videos",
+        "Play Videos",
+        "Private content to watch"
+      ]
     },
     {
       "id": "arjoani",
@@ -118,7 +124,8 @@
         "movizland.tv"
       ],
       "category": "أجنبي",
-      "logoUrl": "https://movizland.tv/wp-content/uploads/2026/08/cropped-Cawdwdwture-180x180.png"
+      "logoUrl": "https://movizland.tv/wp-content/uploads/2026/08/cropped-Cawdwdwture-180x180.png",
+      "adProfile": "max"
     },
     {
       "id": "egybest",
@@ -154,7 +161,11 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أجنبي",
-      "adProfile": "banners"
+      "adProfile": "max",
+      "adHideTexts": [
+        "Watch Private Videos",
+        "تسريب أقوى فيديو خاص"
+      ]
     },
     {
       "id": "arabseed",
@@ -348,7 +359,9 @@
       ],
       "category": "آسيوي",
       "adBlock": true,
-      "logoUrl": "https://ww1.asia2tv.pw/wp-content/uploads/2021/01/logo-1.png"
+      "logoUrl": "https://ww1.asia2tv.pw/wp-content/uploads/2021/01/logo-1.png",
+      "adProfile": "strong",
+      "useOwnPlayer": true
     },
     {
       "id": "drama-online",
@@ -369,7 +382,9 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "logoUrl": "https://aradramatv.cc/wp-content/uploads/logo-v3.1.png"
+      "logoUrl": "https://aradramatv.cc/wp-content/uploads/logo-v3.1.png",
+      "adProfile": "strong",
+      "useOwnPlayer": true
     },
     {
       "id": "asia-drama",
@@ -481,16 +496,23 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "أنمي"
+      "category": "أنمي",
+      "adProfile": "strong",
+      "useOwnPlayer": true
     },
     {
       "id": "anime4up",
-      "name": "أنمي فور يو",
-      "url": "https://www.anime4up.bond",
+      "name": "أنمي فور اب",
+      "url": "https://animee4up.com/",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://www.anime4up.bond"
+      ],
       "allowedDomains": [
-        "4z.l0w2y46.shop"
+        "4z.l0w2y46.shop",
+        "animee4up.com",
+        "anime4up.bond",
+        "www.anime4up.bond"
       ],
       "category": "أنمي",
       "logoUrl": "https://anime4up.bond/assets/anime4up-logo.png"
