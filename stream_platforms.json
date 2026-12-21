@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -23,12 +23,16 @@
     {
       "id": "platform-8",
       "name": "توب سينما",
-      "url": "https://web6.topcinema.fan/",
+      "url": "https://web.topcineema.com/",
       "enabled": true,
       "alternates": [
+        "https://web6.topcinema.fan/",
         "https://topcineema.co/"
       ],
-      "allowedDomains": [],
+      "allowedDomains": [
+        "topcineema.com",
+        "web.topcineema.com"
+      ],
       "category": "أجنبي",
       "adProfile": "max",
       "useOwnPlayer": true,
@@ -81,12 +85,7 @@
       ],
       "allowedDomains": [],
       "category": "أجنبي",
-      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png",
-      "adHideTexts": [
-        "Watch Private Videos",
-        "Play Videos",
-        "Private content to watch"
-      ]
+      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png"
     },
     {
       "id": "arjoani",
