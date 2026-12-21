@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -365,9 +365,7 @@
       ],
       "category": "آسيوي",
       "adBlock": true,
-      "logoUrl": "https://ww1.asia2tv.pw/wp-content/uploads/2021/01/logo-1.png",
-      "adProfile": "strong",
-      "useOwnPlayer": true
+      "logoUrl": "https://ww1.asia2tv.pw/wp-content/uploads/2021/01/logo-1.png"
     },
     {
       "id": "drama-online",
