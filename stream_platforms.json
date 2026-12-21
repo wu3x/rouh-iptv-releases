@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -161,10 +161,17 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "أجنبي",
-      "adProfile": "max",
+      "adProfile": "banners",
       "adHideTexts": [
         "Watch Private Videos",
-        "تسريب أقوى فيديو خاص"
+        "تسريب أقوى فيديو خاص",
+        "Click & play in your browser",
+        "Play Passion Industry Now",
+        "Passion Industry",
+        "You have 10 minutes? Play this game now",
+        "Ready to play with me? Do it now!",
+        "Passion Industry: You WILL Get Crazy",
+        "This game is something really NEW"
       ]
     },
     {
