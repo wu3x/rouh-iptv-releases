@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "updatedAt": "2026-12-21",
   "platforms": [
     {
@@ -259,20 +259,6 @@
       "logoUrl": "https://www.qamari.life/assets/efa7a214/c820ee84d5fa.png"
     },
     {
-      "id": "laroza",
-      "name": "لاروزا",
-      "url": "https://laroza1.cfd",
-      "enabled": true,
-      "alternates": [
-        "https://laroza1.asia",
-        "https://laroza1.hair"
-      ],
-      "allowedDomains": [],
-      "category": "تركي",
-      "adBlock": true,
-      "logoUrl": "https://laroza1.monster/uploads/custom-logo.png"
-    },
-    {
       "id": "cimalight",
       "name": "سيما لايت",
       "url": "https://cimalight.co/",
@@ -287,19 +273,6 @@
       "adBlock": true
     },
     {
-      "id": "fajr-show",
-      "name": "فجر شو",
-      "url": "https://show.alfajertv.com/",
-      "enabled": true,
-      "alternates": [
-        "https://alfajertv.com/"
-      ],
-      "allowedDomains": [],
-      "category": "تركي",
-      "adBlock": true,
-      "logoUrl": "https://tv.alfajertv.com/app-icon-192.png"
-    },
-    {
       "id": "lodynet-turkey",
       "name": "لودي نت",
       "url": "https://www.lodynet.life/made-in/turkey/",
@@ -312,6 +285,33 @@
       "category": "تركي",
       "adBlock": true,
       "logoUrl": "https://www.lodynet.life/assets/logo/og.png"
+    },
+    {
+      "id": "laroza",
+      "name": "لاروزا",
+      "url": "https://laroza1.cfd",
+      "enabled": true,
+      "alternates": [
+        "https://laroza1.asia",
+        "https://laroza1.hair"
+      ],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true,
+      "logoUrl": "https://laroza1.monster/uploads/custom-logo.png"
+    },
+    {
+      "id": "fajr-show",
+      "name": "فجر شو",
+      "url": "https://show.alfajertv.com/",
+      "enabled": true,
+      "alternates": [
+        "https://alfajertv.com/"
+      ],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true,
+      "logoUrl": "https://tv.alfajertv.com/app-icon-192.png"
     },
     {
       "id": "layan",
