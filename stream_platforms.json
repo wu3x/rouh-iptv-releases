@@ -1,6 +1,6 @@
 {
-  "version": 78,
-  "updatedAt": "2026-12-22",
+  "version": 79,
+  "updatedAt": "2026-12-23",
   "platforms": [
     {
       "id": "platform-1",
@@ -636,6 +636,28 @@
       "useOwnPlayer": true
     },
     {
+      "id": "viu",
+      "name": "فيو",
+      "url": "https://www.viu.com/ott/sa",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "viu.com"
+      ],
+      "category": "آسيوي"
+    },
+    {
+      "id": "hitv",
+      "name": "HITV",
+      "url": "https://hitvweb.org/ar/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "hitvweb.org"
+      ],
+      "category": "آسيوي"
+    },
+    {
       "id": "animelek",
       "name": "أنمي ليك",
       "url": "https://animelek.tv/",
@@ -815,6 +837,17 @@
       "adProfile": "light",
       "useOwnPlayer": true,
       "logoUrl": "https://www.stream-genie.com/og-image.png"
+    },
+    {
+      "id": "drama-live",
+      "name": "دراما لايف",
+      "url": "https://web.dramalive.cc",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "dramalive.cc"
+      ],
+      "category": "مباريات"
     },
     {
       "id": "update-notice-movies",
