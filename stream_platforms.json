@@ -1,5 +1,5 @@
 {
-  "version": 75,
+  "version": 76,
   "updatedAt": "2026-12-22",
   "platforms": [
     {
@@ -260,6 +260,75 @@
       "category": "أجنبي"
     },
     {
+      "id": "streamarabia",
+      "name": "ستريم عربي",
+      "url": "https://www.streamarabia.info/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "streamarabia.info",
+        "www.streamarabia.info"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "filcima",
+      "name": "في السيما",
+      "url": "https://filcima.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "filcima.com"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "ostora",
+      "name": "الاسطورة",
+      "url": "https://www.ostora.vip/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "ostora.vip",
+        "www.ostora.vip"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "movs4u",
+      "name": "فوفيرز 4 يو",
+      "url": "https://www.movs4u.info/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "movs4u.info",
+        "www.movs4u.info"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "moviztime",
+      "name": "وقت الافلام",
+      "url": "https://moviztime.one/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "moviztime.one"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "mayegy",
+      "name": "ماي ايجي",
+      "url": "https://mayegy.co/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "mayegy.co"
+      ],
+      "category": "أجنبي"
+    },
+    {
       "id": "qeseh",
       "name": "قصة عشق",
       "url": "https://3iskk.xyz",
@@ -387,6 +456,40 @@
       "category": "تركي",
       "adBlock": true,
       "logoUrl": "https://kalmovis.com/upload/kall.png"
+    },
+    {
+      "id": "shoofvod",
+      "name": "شوف فود",
+      "url": "https://shoofvod.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "shoofvod.com"
+      ],
+      "category": "تركي"
+    },
+    {
+      "id": "ahwaktv",
+      "name": "اهواك",
+      "url": "https://ahwaktv-official.cyou/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "ahwaktv-official.cyou"
+      ],
+      "category": "تركي"
+    },
+    {
+      "id": "toiall",
+      "name": "تويال",
+      "url": "https://series.toiall.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "series.toiall.com",
+        "toiall.com"
+      ],
+      "category": "تركي"
     },
     {
       "id": "asia2tv",
@@ -531,6 +634,17 @@
       ]
     },
     {
+      "id": "daramly",
+      "name": "دراملي",
+      "url": "https://daramly.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "daramly.com"
+      ],
+      "category": "آسيوي"
+    },
+    {
       "id": "animelek",
       "name": "أنمي ليك",
       "url": "https://animelek.tv/",
@@ -631,6 +745,30 @@
       "allowedDomains": [
         "animeiat.tv",
         "www.animeiat.tv"
+      ],
+      "category": "أنمي"
+    },
+    {
+      "id": "animenest",
+      "name": "انمي نست",
+      "url": "https://www.animenest.co",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "animenest.co",
+        "www.animenest.co"
+      ],
+      "category": "أنمي"
+    },
+    {
+      "id": "ph-movies",
+      "name": "PH Movies",
+      "url": "https://ph-movies5.blogspot.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "ph-movies5.blogspot.com",
+        "blogspot.com"
       ],
       "category": "أنمي"
     },
