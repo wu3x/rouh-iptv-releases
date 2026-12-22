@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "updatedAt": "2026-12-22",
   "platforms": [
     {
@@ -86,26 +86,6 @@
       "allowedDomains": [],
       "category": "أجنبي",
       "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png"
-    },
-    {
-      "id": "shahid-mbc",
-      "name": "شاهد MBC",
-      "url": "https://shahid.mbc.net/ar",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "shahid.mbc.net",
-        "mbc.net"
-      ],
-      "category": "أجنبي",
-      "adHideTexts": [
-        "لتصفح أسرع",
-        "نحن نهتم بخصوصيتك",
-        "حمّل الآن",
-        "حمّل التطبيق",
-        "تابع بسهولة على تطبيق",
-        "يرجى تحميل تطبيقنا"
-      ]
     },
     {
       "id": "arjoani",
