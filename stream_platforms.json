@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "updatedAt": "2026-12-22",
   "platforms": [
     {
@@ -246,7 +246,8 @@
         "w.ilooytv.xyz",
         "ilooytv.xyz"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "useOwnPlayer": true
     },
     {
       "id": "txcima",
@@ -269,7 +270,12 @@
         "streamarabia.info",
         "www.streamarabia.info"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "useOwnPlayer": true,
+      "adHideTexts": [
+        "لا ينبغي أن تتوقف الأفلام الرائعة",
+        "حمل التطبيق واستمتع بجودة"
+      ]
     },
     {
       "id": "filcima",
@@ -280,7 +286,8 @@
       "allowedDomains": [
         "filcima.com"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "useOwnPlayer": true
     },
     {
       "id": "ostora",
@@ -292,7 +299,8 @@
         "ostora.vip",
         "www.ostora.vip"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "useOwnPlayer": true
     },
     {
       "id": "movs4u",
@@ -477,7 +485,9 @@
       "allowedDomains": [
         "ahwaktv-official.cyou"
       ],
-      "category": "تركي"
+      "category": "تركي",
+      "useOwnPlayer": true,
+      "adProfile": "strong"
     },
     {
       "id": "toiall",
@@ -631,7 +641,8 @@
       "adHideTexts": [
         "افتح التطبيق",
         "استمرار في استخدام الويب"
-      ]
+      ],
+      "useOwnPlayer": true
     },
     {
       "id": "daramly",
@@ -642,7 +653,8 @@
       "allowedDomains": [
         "daramly.com"
       ],
-      "category": "آسيوي"
+      "category": "آسيوي",
+      "useOwnPlayer": true
     },
     {
       "id": "animelek",
@@ -770,7 +782,8 @@
         "ph-movies5.blogspot.com",
         "blogspot.com"
       ],
-      "category": "أنمي"
+      "category": "أنمي",
+      "useOwnPlayer": true
     },
     {
       "id": "yacine-tv",
