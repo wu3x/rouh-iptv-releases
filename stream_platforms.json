@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "updatedAt": "2026-12-22",
   "platforms": [
     {
@@ -97,7 +97,11 @@
         "shahid.mbc.net",
         "mbc.net"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "adHideTexts": [
+        "لتصفح أسرع",
+        "نحن نهتم بخصوصيتك"
+      ]
     },
     {
       "id": "arjoani",
@@ -233,7 +237,9 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [
-        "alooytv.com"
+        "alooytv.com",
+        "w.ilooytv.xyz",
+        "ilooytv.xyz"
       ],
       "category": "أجنبي"
     },
@@ -513,7 +519,11 @@
       "allowedDomains": [
         "wetv.vip"
       ],
-      "category": "آسيوي"
+      "category": "آسيوي",
+      "adHideTexts": [
+        "افتح التطبيق",
+        "استمرار في استخدام الويب"
+      ]
     },
     {
       "id": "animelek",
