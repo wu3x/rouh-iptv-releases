@@ -1,5 +1,5 @@
 {
-  "version": 69,
+  "version": 70,
   "updatedAt": "2026-12-22",
   "platforms": [
     {
@@ -204,6 +204,39 @@
       "adBlock": true
     },
     {
+      "id": "mycima",
+      "name": "ماي سيما",
+      "url": "https://my-cima.video/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "my-cima.video"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "alooytv",
+      "name": "الوي تي في",
+      "url": "https://alooytv.com",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "alooytv.com"
+      ],
+      "category": "أجنبي"
+    },
+    {
+      "id": "txcima",
+      "name": "تاكسي السيما",
+      "url": "https://txcima.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "txcima.com"
+      ],
+      "category": "أجنبي"
+    },
+    {
       "id": "qeseh",
       "name": "قصة عشق",
       "url": "https://3iskk.xyz",
@@ -333,6 +366,18 @@
       "logoUrl": "https://kalmovis.com/upload/kall.png"
     },
     {
+      "id": "shahid-mbc",
+      "name": "شاهد MBC",
+      "url": "https://shahid.mbc.net/ar",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "shahid.mbc.net",
+        "mbc.net"
+      ],
+      "category": "تركي"
+    },
+    {
       "id": "asia2tv",
       "name": "آسيا تو تي في",
       "url": "https://ww1.asia2tv.pw",
@@ -460,6 +505,17 @@
       "logoUrl": "https://world.kbs.co.kr/service/common/images/kbsworldlogo_png.png"
     },
     {
+      "id": "wetv",
+      "name": "WeTV",
+      "url": "https://wetv.vip/ar",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "wetv.vip"
+      ],
+      "category": "آسيوي"
+    },
+    {
       "id": "animelek",
       "name": "أنمي ليك",
       "url": "https://animelek.tv/",
@@ -550,6 +606,18 @@
       "category": "أنمي",
       "adBlock": true,
       "logoUrl": "https://shahiid-anime.net/wp-content/uploads/cropped-iconfinder_letter_S_red_1553075-1-192x192.png"
+    },
+    {
+      "id": "animeiat",
+      "name": "أنميات",
+      "url": "https://www.animeiat.tv/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "animeiat.tv",
+        "www.animeiat.tv"
+      ],
+      "category": "أنمي"
     },
     {
       "id": "yacine-tv",
