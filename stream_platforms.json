@@ -1,5 +1,5 @@
 {
-  "version": 79,
+  "version": 80,
   "updatedAt": "2026-12-23",
   "platforms": [
     {
@@ -843,9 +843,12 @@
       "name": "دراما لايف",
       "url": "https://web.dramalive.cc",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://web.dramalive.app"
+      ],
       "allowedDomains": [
-        "dramalive.cc"
+        "dramalive.cc",
+        "dramalive.app"
       ],
       "category": "مباريات"
     },
