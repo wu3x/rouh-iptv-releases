@@ -1,6 +1,6 @@
 {
-  "version": 81,
-  "updatedAt": "2026-12-23",
+  "version": 82,
+  "updatedAt": "2026-12-24",
   "platforms": [
     {
       "id": "platform-1",
@@ -823,7 +823,7 @@
     },
     {
       "id": "drama-live",
-      "name": "دراما لايف\"قنوات\"",
+      "name": "دراما لايف\"قنوات\" الكود: 232425",
       "url": "https://web.dramalive.cc",
       "enabled": true,
       "alternates": [
