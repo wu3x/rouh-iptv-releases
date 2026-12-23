@@ -84,8 +84,9 @@ summary{cursor:pointer;font-weight:650}
 .install-list ol{margin:0;padding-inline-start:20px;color:#d1cfc7;font-size:13px;line-height:1.85}
 .install-list li+li{margin-top:6px}
 .install-list li::marker{color:var(--gold)}
-.install-btn{position:absolute;top:24px;left:24px;padding:5px 13px;border:1px solid var(--line);border-radius:999px;background:#d8bd7a0d;color:var(--gold);font:inherit;font-size:12px;font-weight:650;cursor:pointer;transition:background .2s,border-color .2s}
+.install-btn{position:absolute;top:24px;left:24px;padding:5px 13px;border:1px solid var(--line);border-radius:999px;background:#d8bd7a0d;color:var(--gold);font:inherit;font-size:12px;font-weight:650;cursor:pointer;transition:background .2s,border-color .2s;animation:installGlow 2.4s ease-in-out infinite}
 .install-btn:hover{background:#d8bd7a1f;border-color:var(--gold)}
+@keyframes installGlow{0%,100%{box-shadow:0 0 0 0 #d8bd7a00;border-color:var(--line)}50%{box-shadow:0 0 14px 2px #d8bd7a55;border-color:#d8bd7acc}}
 dialog.ios-guide{width:min(560px,calc(100% - 32px));max-height:85vh;overflow:auto;padding:22px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,#1d1f1b,#141612);color:var(--text);box-shadow:0 24px 60px #000a}
 dialog.ios-guide::backdrop{background:#000a;backdrop-filter:blur(3px)}
 dialog.ios-guide h2{margin:0 0 4px;font-size:19px;color:var(--gold)}
@@ -168,6 +169,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:4px}
 </article>
 
 <article class="card reveal d3">
+<button class="install-btn" type="button" id="windowsGuideBtn">شرح التثبيت</button>
 <span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 4h9v9H2zm11 0h9v9h-9zM2 15h9v7H2zm11 0h9v7h-9z"/></svg></span>
 <h3 dir="ltr">Windows</h3>
 <div class="meta">نسخة تجريبية · EXE</div>
@@ -251,6 +253,17 @@ a:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:4px}
 </div>
 </dialog>
 
+<dialog class="ios-guide" id="windowsGuide" aria-label="شرح تثبيت الويندوز">
+<button class="close" type="button" id="windowsGuideClose" aria-label="إغلاق">✕</button>
+<h2>شرح تثبيت الويندوز</h2>
+<div class="install-list">
+<section><h3 style="direction:rtl">ثبّته خطوة بخطوة</h3><ol>
+<li>حمّل ملف التثبيت من زر التحميل فوق، ثم افتحه.</li>
+<li>إذا ظهر لك تحذير حماية ويندوز، اضغط «مزيد من المعلومات».</li>
+<li>بعدها اضغط «التشغيل على أي حال»، وأكمل التثبيت للنهاية.</li>
+</ol></section>
+</div>
+</dialog>
 
 <script>
 (()=>{ /* حركات الظهور */
@@ -300,6 +313,14 @@ d.addEventListener('click',e=>{const r=d.getBoundingClientRect();if(e.clientX<r.
 })();
 (()=>{ /* شرح تثبيت الأندرويد */
 const d=document.getElementById('androidGuide'),b=document.getElementById('androidGuideBtn'),c=document.getElementById('androidGuideClose');
+if(!d||!b)return;
+b.addEventListener('click',()=>{if(d.showModal)d.showModal();else d.setAttribute('open','')});
+c.addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()});
+})();
+
+(()=>{ /* شرح تثبيت الويندوز */
+const d=document.getElementById('windowsGuide'),b=document.getElementById('windowsGuideBtn'),c=document.getElementById('windowsGuideClose');
 if(!d||!b)return;
 b.addEventListener('click',()=>{if(d.showModal)d.showModal();else d.setAttribute('open','')});
 c.addEventListener('click',()=>d.close());
