@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20",
-  "source": "فاصل إعلاني — أحدث وأفضل هذا الشهر",
+  "updatedAt": "2026-12-24",
+  "source": "ترند هذا الأسبوع — أحدث الأفلام والمسلسلات",
   "movies": {
-    "جريمة": ["Killing Castro", "After the Silence", "Clayface"],
-    "أكشن": ["Spider-Man: Brand New Day", "Street Fighter", "Ramayana"],
-    "رومنسي": ["40 Dates and 40 Nights", "Strawberry Moon", "Drive: The Pretenders"],
-    "كوميدي": ["Sacramento", "Ministry of Love", "The Cat in the Hat"]
+    "جريمة": ["Paper Tiger", "The Only Living Pickpocket in New York", "Ray Gunn"],
+    "أكشن": ["Avengers: Doomsday", "Dune: Part Three", "The Hunger Games: Sunrise on the Reaping"],
+    "رومنسي": ["One Night Only", "In a Holidaze", "The Sun Never Sets"],
+    "كوميدي": ["Bad Day", "Focker In-Law", "The Cat in the Hat"]
   },
   "series": {
-    "جريمة": ["Dexter: Resurrection", "Maestro", "Only Murders in the Building"],
-    "أكشن": ["The Institute", "Family Matters", "The Sacred Jewel"],
-    "رومنسي": ["Pride and Prejudice", "Good Partner", "Honey"],
-    "كوميدي": ["Only Murders in the Building", "Bad Monkey", "Pride and Prejudice"]
+    "جريمة": ["The Murder of JonBenét Ramsey", "Dexter: Resurrection", "Frisco King"],
+    "أكشن": ["Reacher", "Blade Runner 2099", "Percy Jackson and the Olympians"],
+    "رومنسي": ["Pride and Prejudice", "Maxton Hall - The World Between Us", "Emily in Paris"],
+    "كوميدي": ["Only Murders in the Building", "Bad Monkey", "Georgie & Mandy's First Marriage"]
   }
 }
