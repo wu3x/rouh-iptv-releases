@@ -123,6 +123,9 @@
   .logo img{width:100%;height:100%;object-fit:contain}
   .arrows{display:flex;flex-direction:column;gap:4px;padding-block:8px;padding-inline-end:10px}
   .arrows button{min-height:36px;width:44px;padding:0}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end;margin-top:14px}
+  .opts button.on{background:rgba(95,201,138,.18);border-color:var(--ok);color:#b9e8cc}
+  .opts label{margin-top:0}
   .site-foot{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
 </style>
 </head>
@@ -601,7 +604,8 @@ function toItem(p){
   return {
     key: nextKey++, orig: p, name: p.name || "", url: p.url || "",
     alt1: alts[0] || "", alt2: alts[1] || "", moreAlts: alts.slice(2),
-    category: p.category || "", enabled: p.enabled !== false, open: false
+    category: p.category || "", enabled: p.enabled !== false, open: false,
+    player: p.useOwnPlayer === true, ad: p.adProfile || ""
   };
 }
 function fixUrl(v){
@@ -615,15 +619,20 @@ function validUrl(v){
 /* يرجّع بيانات الموقع بصيغة الملف، مع إبقاء كل الخانات الثانية مثل ما هي */
 function toPlatform(s){
   const out = JSON.parse(JSON.stringify(s.orig || {id: "site-" + Date.now().toString(36) + s.key, allowedDomains: []}));
-  out.name = s.name.trim();
-  out.url = fixUrl(s.url);
-  out.enabled = s.enabled;
-  out.alternates = [s.alt1, s.alt2].concat(s.moreAlts).map(fixUrl).filter(Boolean);
-  out.category = s.category;
+  /* ما نكتب إلا الخانة اللي تغيّرت فعلاً؛ الباقي يبقى مثل ما هو بالملف */
+  const was = s.orig ? toItem(s.orig) : null;
+  const changed = (...keys) => !was || keys.some(k => s[k] !== was[k]);
+  if (changed("name")) out.name = s.name.trim();
+  if (changed("url")) out.url = fixUrl(s.url);
+  if (changed("enabled")) out.enabled = s.enabled;
+  if (changed("alt1", "alt2")) out.alternates = [s.alt1, s.alt2].concat(s.moreAlts).map(fixUrl).filter(Boolean);
+  if (changed("category")) out.category = s.category;
+  if (changed("player")){ if (s.player) out.useOwnPlayer = true; else delete out.useOwnPlayer; }
+  if (changed("ad")){ if (s.ad) out.adProfile = s.ad; else delete out.adProfile; }
   /* إذا الموقع عنده نطاقات مسموحة، نضيف نطاقات الروابط الجديدة عشان التطبيق ما يمنعها */
   const before = s.orig ? [s.orig.url].concat(s.orig.alternates || []) : [];
   if (Array.isArray(out.allowedDomains) && out.allowedDomains.length){
-    [out.url].concat(out.alternates).forEach(u => {
+    [out.url].concat(out.alternates || []).forEach(u => {
       if (before.includes(u) || !validUrl(u)) return;
       const host = new URL(u).hostname;
       [host, host.replace(/^www\./, "")].forEach(h => { if (!out.allowedDomains.includes(h)) out.allowedDomains.push(h); });
@@ -635,7 +644,7 @@ function itemChanged(s){
   if (!s.orig) return true;
   return JSON.stringify(toItemData(s)) !== JSON.stringify(toItemData(toItem(s.orig)));
 }
-function toItemData(s){ return [s.name, s.url, s.alt1, s.alt2, s.category, s.enabled]; }
+function toItemData(s){ return [s.name, s.url, s.alt1, s.alt2, s.category, s.enabled, s.player, s.ad]; }
 function removedCount(){
   if (!sitesDoc) return 0;
   const kept = new Set(sites.map(s => s.orig));
@@ -748,7 +757,8 @@ function siteCard(s){
     n.textContent = (pos + 1) + ". " + (s.name || "موقع جديد");
     u.textContent = s.url || "—";
     const changed = itemChanged(s);
-    badge.textContent = !s.orig ? "جديد" : changed ? "ما انحفظ" : !s.enabled ? "مخفي" : "";
+    badge.textContent = !s.orig ? "جديد" : changed ? "ما انحفظ" : !s.enabled ? "مخفي"
+      : [s.player ? "▶" : "", s.ad === "strong" ? "قوي" : s.ad === "max" ? "أقصى" : ""].filter(Boolean).join(" ");
     badge.className = "badge" + (changed ? " warn" : "");
     badge.classList.toggle("hidden", !badge.textContent);
     card.classList.toggle("off", !s.enabled);
@@ -785,6 +795,20 @@ function siteCard(s){
   box.addEventListener("change", () => { s.enabled = box.checked; refresh(); updateBar(); });
   check.append(box, document.createTextNode("ظاهر بالتطبيق"));
   body.appendChild(check);
+
+  const opts = document.createElement("div"); opts.className = "opts";
+  const player = mkBtn("", () => { s.player = !s.player; paintPlayer(); refresh(); updateBar(); });
+  function paintPlayer(){
+    player.textContent = s.player ? "▶ المشغل: شغال" : "▶ المشغل: مطفي";
+    player.className = s.player ? "on" : "";
+    player.setAttribute("aria-pressed", String(s.player));
+  }
+  paintPlayer();
+  const levels = [["", "عادي"], ["strong", "قوي"], ["max", "أقصى"]];
+  /* أي قيمة ثانية موجودة بالملف (مثل banners) تبقى ضمن الخيارات */
+  if (s.ad && !levels.some(l => l[0] === s.ad)) levels.push([s.ad, s.ad === "banners" ? "البنرات (banners)" : s.ad]);
+  opts.append(selectField("حجب الإعلانات", s.ad, levels, v => { s.ad = v; refresh(); updateBar(); }), player);
+  body.appendChild(opts);
 
   const foot = document.createElement("div"); foot.className = "site-foot";
   const del = mkBtn("حذف الموقع", () => {
