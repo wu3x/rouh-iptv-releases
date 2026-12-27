@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -866,6 +866,15 @@
       "allowedDomains": [],
       "name": "حكاية حب",
       "url": "https://7ebtv.org/m1",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي"
+    },
+    {
+      "id": "site-my55d4c1691",
+      "allowedDomains": [],
+      "name": "عاشق تركي",
+      "url": "https://www.3eshk.site/?m=1",
       "enabled": true,
       "alternates": [],
       "category": "تركي"
