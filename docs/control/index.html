@@ -605,7 +605,8 @@ function toItem(p){
     key: nextKey++, orig: p, name: p.name || "", url: p.url || "",
     alt1: alts[0] || "", alt2: alts[1] || "", moreAlts: alts.slice(2),
     category: p.category || "", enabled: p.enabled !== false, open: false,
-    player: p.useOwnPlayer === true, ad: p.adProfile || ""
+    player: p.useOwnPlayer === true, ad: p.adProfile || "",
+    domains: (Array.isArray(p.allowedDomains) ? p.allowedDomains : []).join("\n")
   };
 }
 function fixUrl(v){
@@ -617,6 +618,13 @@ function validUrl(v){
   catch (e) { return false; }
 }
 /* يرجّع بيانات الموقع بصيغة الملف، مع إبقاء كل الخانات الثانية مثل ما هي */
+/* يقبل نطاق أو رابط كامل، وياخذ منه النطاق بس */
+function parseDomains(text){
+  const list = (text || "").split(/[\s,،]+/).filter(Boolean).map(v => {
+    try { return new URL(fixUrl(v)).hostname; } catch (e) { return v; }
+  });
+  return [...new Set(list)];
+}
 function toPlatform(s){
   const out = JSON.parse(JSON.stringify(s.orig || {id: "site-" + Date.now().toString(36) + s.key, allowedDomains: []}));
   /* ما نكتب إلا الخانة اللي تغيّرت فعلاً؛ الباقي يبقى مثل ما هو بالملف */
@@ -629,6 +637,15 @@ function toPlatform(s){
   if (changed("category")) out.category = s.category;
   if (changed("player")){ if (s.player) out.useOwnPlayer = true; else delete out.useOwnPlayer; }
   if (changed("ad")){ if (s.ad) out.adProfile = s.ad; else delete out.adProfile; }
+  if (changed("domains")){
+    const list = parseDomains(s.domains);
+    /* أول مرة تضيف نطاقات لموقع قائمته فاضية: نضيف نطاقات روابطه معها عشان ما ينحظر */
+    const had = s.orig && Array.isArray(s.orig.allowedDomains) && s.orig.allowedDomains.length;
+    if (list.length && !had) [out.url].concat(out.alternates || []).forEach(u => {
+      if (validUrl(u) && !list.includes(new URL(u).hostname)) list.push(new URL(u).hostname);
+    });
+    out.allowedDomains = list;
+  }
   /* إذا الموقع عنده نطاقات مسموحة، نضيف نطاقات الروابط الجديدة عشان التطبيق ما يمنعها */
   const before = s.orig ? [s.orig.url].concat(s.orig.alternates || []) : [];
   if (Array.isArray(out.allowedDomains) && out.allowedDomains.length){
@@ -644,7 +661,7 @@ function itemChanged(s){
   if (!s.orig) return true;
   return JSON.stringify(toItemData(s)) !== JSON.stringify(toItemData(toItem(s.orig)));
 }
-function toItemData(s){ return [s.name, s.url, s.alt1, s.alt2, s.category, s.enabled, s.player, s.ad]; }
+function toItemData(s){ return [s.name, s.url, s.alt1, s.alt2, s.category, s.enabled, s.player, s.ad, s.domains]; }
 function removedCount(){
   if (!sitesDoc) return 0;
   const kept = new Set(sites.map(s => s.orig));
@@ -790,6 +807,12 @@ function siteCard(s){
   tip.textContent = "الترتيب ينحفظ من زر الحفظ اللي آخر الصفحة.";
   body.appendChild(tip);
 
+  const domLab = document.createElement("label"); domLab.textContent = "النطاقات المسموحة (كل نطاق بسطر)";
+  const dom = document.createElement("textarea"); dom.value = s.domains; dom.dir = "ltr";
+  dom.style.textAlign = "left"; dom.placeholder = "example.com"; dom.autocapitalize = "off"; dom.spellcheck = false;
+  dom.addEventListener("input", () => { s.domains = dom.value; refresh(); updateBar(); });
+  domLab.appendChild(dom); body.appendChild(domLab);
+
   const check = document.createElement("label"); check.className = "check";
   const box = document.createElement("input"); box.type = "checkbox"; box.checked = s.enabled;
   box.addEventListener("change", () => { s.enabled = box.checked; refresh(); updateBar(); });
@@ -856,6 +879,7 @@ function checkSite(s){
   if (!s.name.trim()) return label + "اكتب اسم الموقع.";
   if (!s.url.trim()) return label + "اكتب الرابط.";
   if ([s.url, s.alt1, s.alt2].some(v => v.trim() && !validUrl(fixUrl(v)))) return label + "فيه رابط مو صحيح.";
+  if (parseDomains(s.domains).some(h => !/^[^\s\/:]+\.[^\s\/:]+$/.test(h))) return label + "فيه نطاق مو صحيح، اكتبه مثل example.com";
   if (!s.category) return label + "اختر القسم.";
   return null;
 }
