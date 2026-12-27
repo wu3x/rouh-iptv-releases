@@ -1,5 +1,5 @@
 {
-  "version": 106,
+  "version": 107,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -50,14 +50,12 @@
       "logoUrl": "https://tetrotv.watch/icons/apple-touch-180.png"
     },
     {
-      "id": "moviztime",
-      "name": "وقت الافلام",
-      "url": "https://moviztime.one/",
+      "id": "site-my5aewae4625",
+      "allowedDomains": [],
+      "name": "ايجي ديد",
+      "url": "https://egydeead.live",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [
-        "moviztime.one"
-      ],
       "category": "أجنبي"
     },
     {
@@ -73,6 +71,17 @@
       "logoUrl": "https://3iskk.xyz/wp-content/uploads/2026/04/3isk-favicon1.png"
     },
     {
+      "id": "moviztime",
+      "name": "وقت الافلام",
+      "url": "https://moviztime.one/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "moviztime.one"
+      ],
+      "category": "أجنبي"
+    },
+    {
       "id": "movs4u",
       "name": "فوفيرز 4 يو",
       "url": "https://www.movs4u.info/",
@@ -83,6 +92,16 @@
         "www.movs4u.info"
       ],
       "category": "أجنبي"
+    },
+    {
+      "id": "site-my5acrzb3172",
+      "allowedDomains": [],
+      "name": "وقت المسلسلات",
+      "url": "https://seriz-time.com",
+      "enabled": true,
+      "alternates": [],
+      "category": "أجنبي",
+      "adProfile": "strong"
     },
     {
       "id": "platform-5",
@@ -291,30 +310,6 @@
       "useOwnPlayer": true
     },
     {
-      "id": "ostora",
-      "name": "الاسطورة",
-      "url": "https://www.ostora.vip/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "ostora.vip",
-        "www.ostora.vip"
-      ],
-      "category": "أجنبي",
-      "useOwnPlayer": true
-    },
-    {
-      "id": "mayegy",
-      "name": "ماي ايجي",
-      "url": "https://mayegy.co/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "mayegy.co"
-      ],
-      "category": "أجنبي"
-    },
-    {
       "id": "qrmzi",
       "name": "قرمزي",
       "url": "https://krmzi-tv.com",
@@ -385,6 +380,16 @@
       "enabled": true,
       "alternates": [],
       "category": "تركي"
+    },
+    {
+      "id": "site-my5aa2qo2222",
+      "allowedDomains": [],
+      "name": "برستيج",
+      "url": "https://brstejj.forum/home04",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "adProfile": "strong"
     },
     {
       "id": "cimalight",
@@ -466,17 +471,6 @@
       "category": "تركي",
       "adBlock": true,
       "logoUrl": "https://www.layan.click/assets/86b1f67f/727a8a50c3fe.png"
-    },
-    {
-      "id": "kalmovis",
-      "name": "كالموفي",
-      "url": "https://kalmovis.com/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "تركي",
-      "adBlock": true,
-      "logoUrl": "https://kalmovis.com/upload/kall.png"
     },
     {
       "id": "asia2tv",
@@ -859,6 +853,17 @@
       "adBlock": true
     },
     {
+      "id": "kalmovis",
+      "name": "كالموفي",
+      "url": "https://kalmovis.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "تركي",
+      "adBlock": true,
+      "logoUrl": "https://kalmovis.com/upload/kall.png"
+    },
+    {
       "id": "shoofvod",
       "name": "شوف فود",
       "url": "https://shoofvod.com/",
@@ -895,32 +900,27 @@
       "category": "تركي"
     },
     {
-      "id": "site-my5aa2qo2222",
-      "allowedDomains": [],
-      "name": "برستيج",
-      "url": "https://brstejj.forum/home04",
+      "id": "ostora",
+      "name": "الاسطورة",
+      "url": "https://www.ostora.vip/",
       "enabled": true,
       "alternates": [],
-      "category": "تركي",
-      "adProfile": "strong"
-    },
-    {
-      "id": "site-my5acrzb3172",
-      "allowedDomains": [],
-      "name": "وقت المسلسلات",
-      "url": "https://seriz-time.com",
-      "enabled": true,
-      "alternates": [],
+      "allowedDomains": [
+        "ostora.vip",
+        "www.ostora.vip"
+      ],
       "category": "أجنبي",
-      "adProfile": "strong"
+      "useOwnPlayer": true
     },
     {
-      "id": "site-my5aewae4625",
-      "allowedDomains": [],
-      "name": "ايجي ديد",
-      "url": "https://egydeead.live",
+      "id": "mayegy",
+      "name": "ماي ايجي",
+      "url": "https://mayegy.co/",
       "enabled": true,
       "alternates": [],
+      "allowedDomains": [
+        "mayegy.co"
+      ],
       "category": "أجنبي"
     }
   ]
