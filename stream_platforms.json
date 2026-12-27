@@ -1,5 +1,5 @@
 {
-  "version": 104,
+  "version": 105,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -902,6 +902,16 @@
       "enabled": true,
       "alternates": [],
       "category": "تركي",
+      "adProfile": "strong"
+    },
+    {
+      "id": "site-my5acrzb3172",
+      "allowedDomains": [],
+      "name": "وقت المسلسلات",
+      "url": "https://seriz-time.com",
+      "enabled": true,
+      "alternates": [],
+      "category": "أجنبي",
       "adProfile": "strong"
     }
   ]
