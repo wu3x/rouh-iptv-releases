@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updatedAt": "2026-12-26",
+  "version": 85,
+  "updatedAt": "2026-12-27",
   "platforms": [
     {
       "id": "platform-1",
@@ -860,6 +860,15 @@
       ],
       "category": "مشاهدة المباريات",
       "adBlock": true
+    },
+    {
+      "id": "site-my54zztq410",
+      "allowedDomains": [],
+      "name": "حكاية حب",
+      "url": "https://7ebtv.org/m1",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي"
     }
   ]
 }
