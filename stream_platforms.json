@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -340,6 +340,17 @@
       "logoUrl": "https://krmzi-tv.com/wp-content/uploads/2026/04/krmzi.png"
     },
     {
+      "id": "site-my55d4c1691",
+      "allowedDomains": [],
+      "name": "عاشق تركي",
+      "url": "https://www.3eshk.site/?m=1",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "useOwnPlayer": true,
+      "adProfile": "max"
+    },
+    {
       "id": "diziluma",
       "name": "ديزي لوما",
       "url": "https://diziluma.com",
@@ -467,18 +478,6 @@
       "category": "تركي",
       "useOwnPlayer": true,
       "adProfile": "strong"
-    },
-    {
-      "id": "toiall",
-      "name": "تويال",
-      "url": "https://series.toiall.com/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "series.toiall.com",
-        "toiall.com"
-      ],
-      "category": "تركي"
     },
     {
       "id": "asia2tv",
@@ -862,6 +861,18 @@
       "adBlock": true
     },
     {
+      "id": "toiall",
+      "name": "تويال",
+      "url": "https://series.toiall.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "series.toiall.com",
+        "toiall.com"
+      ],
+      "category": "تركي"
+    },
+    {
       "id": "site-my54zztq410",
       "allowedDomains": [],
       "name": "حكاية حب",
@@ -869,17 +880,6 @@
       "enabled": true,
       "alternates": [],
       "category": "تركي"
-    },
-    {
-      "id": "site-my55d4c1691",
-      "allowedDomains": [],
-      "name": "عاشق تركي",
-      "url": "https://www.3eshk.site/?m=1",
-      "enabled": true,
-      "alternates": [],
-      "category": "تركي",
-      "useOwnPlayer": true,
-      "adProfile": "max"
     }
   ]
 }
