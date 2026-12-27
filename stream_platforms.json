@@ -1,5 +1,5 @@
 {
-  "version": 96,
+  "version": 97,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -61,21 +61,16 @@
       "category": "أجنبي"
     },
     {
-      "id": "alooytv",
-      "name": "الوي تي في",
-      "url": "https://alooytv.com",
+      "id": "qeseh",
+      "name": "قصة عشق",
+      "url": "https://3iskk.xyz",
       "enabled": true,
-      "alternates": [
-        "https://al.alooytv18.xyz"
-      ],
+      "alternates": [],
       "allowedDomains": [
-        "alooytv.com",
-        "w.ilooytv.xyz",
-        "ilooytv.xyz",
-        "al.alooytv18.xyz"
+        "3iskk.xyz"
       ],
       "category": "تركي",
-      "adProfile": "strong"
+      "logoUrl": "https://3iskk.xyz/wp-content/uploads/2026/04/3isk-favicon1.png"
     },
     {
       "id": "movs4u",
@@ -319,18 +314,6 @@
       "category": "أجنبي"
     },
     {
-      "id": "qeseh",
-      "name": "قصة عشق",
-      "url": "https://3iskk.xyz",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "3iskk.xyz"
-      ],
-      "category": "تركي",
-      "logoUrl": "https://3iskk.xyz/wp-content/uploads/2026/04/3isk-favicon1.png"
-    },
-    {
       "id": "qrmzi",
       "name": "قرمزي",
       "url": "https://krmzi-tv.com",
@@ -341,6 +324,23 @@
       ],
       "category": "تركي",
       "logoUrl": "https://krmzi-tv.com/wp-content/uploads/2026/04/krmzi.png"
+    },
+    {
+      "id": "alooytv",
+      "name": "الوي تي في",
+      "url": "https://alooytv.com",
+      "enabled": true,
+      "alternates": [
+        "https://al.alooytv18.xyz"
+      ],
+      "allowedDomains": [
+        "alooytv.com",
+        "w.ilooytv.xyz",
+        "ilooytv.xyz",
+        "al.alooytv18.xyz"
+      ],
+      "category": "تركي",
+      "adProfile": "strong"
     },
     {
       "id": "site-my55d4c1691",
