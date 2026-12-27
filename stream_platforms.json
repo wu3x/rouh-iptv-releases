@@ -1,5 +1,5 @@
 {
-  "version": 97,
+  "version": 98,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -112,10 +112,10 @@
     {
       "id": "platform-5",
       "name": "أكوام",
-      "url": "https://akwams.my/one",
+      "url": "https://akwams.one",
       "enabled": true,
       "alternates": [
-        "https://akwams.org/",
+        "https://akwams.my/one",
         "https://akwams.my/"
       ],
       "allowedDomains": [],
