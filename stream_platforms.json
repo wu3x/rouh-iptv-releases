@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -877,7 +877,9 @@
       "url": "https://www.3eshk.site/?m=1",
       "enabled": true,
       "alternates": [],
-      "category": "تركي"
+      "category": "تركي",
+      "useOwnPlayer": true,
+      "adProfile": "max"
     }
   ]
 }
