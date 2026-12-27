@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -69,10 +69,10 @@
       "allowedDomains": [
         "alooytv.com",
         "w.ilooytv.xyz",
-        "ilooytv.xyz"
+        "ilooytv.xyz",
+        "al.alooytv18.xyz"
       ],
-      "category": "أجنبي",
-      "useOwnPlayer": true
+      "category": "أجنبي"
     },
     {
       "id": "movs4u",
