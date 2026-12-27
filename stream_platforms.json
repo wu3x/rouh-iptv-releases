@@ -1,5 +1,5 @@
 {
-  "version": 107,
+  "version": 108,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -370,7 +370,8 @@
       "enabled": true,
       "alternates": [],
       "category": "تركي",
-      "adProfile": "strong"
+      "adProfile": "max",
+      "useOwnPlayer": true
     },
     {
       "id": "site-my54zztq410",
