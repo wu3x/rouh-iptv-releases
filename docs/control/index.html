@@ -114,6 +114,15 @@
   input[type=search]{width:100%;background:#0e0e14;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px;font-size:16px;font-family:inherit;outline:none}
   .check{display:flex;gap:8px;align-items:center;color:var(--text);font-size:14px}
   .check input{width:20px;height:20px;accent-color:var(--gold)}
+  .chips{display:flex;gap:8px;overflow-x:auto;margin:14px 0 4px;padding-bottom:4px}
+  .chips button{flex:0 0 auto;border-radius:16px;white-space:nowrap}
+  .chips button.on{background:var(--gold2);color:#241b02;border-color:transparent}
+  .site-row{display:flex;align-items:center}
+  .site-row .site-head{flex:1;min-width:0;padding:12px}
+  .logo{width:44px;height:44px;flex:0 0 auto;border-radius:12px;background:#333a4d;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:20px}
+  .logo img{width:100%;height:100%;object-fit:contain}
+  .arrows{display:flex;flex-direction:column;gap:4px;padding-block:8px;padding-inline-end:10px}
+  .arrows button{min-height:36px;width:44px;padding:0}
   .site-foot{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
 </style>
 </head>
@@ -200,8 +209,7 @@
         <button type="button" id="addSiteBtn" class="gold" style="width:100%">+ إضافة موقع</button>
         <label for="siteSearch">بحث</label>
         <input type="search" id="siteSearch" placeholder="اسم الموقع أو الرابط">
-        <label for="catFilter">القسم</label>
-        <select id="catFilter"></select>
+        <div class="chips" id="chips"></div>
         <div class="count" id="siteCount"></div>
       </section>
       <div id="sites"></div>
@@ -633,7 +641,24 @@ function removedCount(){
   const kept = new Set(sites.map(s => s.orig));
   return sitesDoc.platforms.filter(p => !kept.has(p)).length;
 }
-function sitesDirty(){ return !!sitesDoc && (removedCount() > 0 || sites.some(itemChanged)); }
+function orderChanged(){
+  const now = sites.filter(s => s.orig).map(s => s.orig), kept = new Set(now);
+  return sitesDoc.platforms.filter(p => kept.has(p)).some((p, i) => p !== now[i]);
+}
+function sitesDirty(){ return !!sitesDoc && (removedCount() > 0 || sites.some(itemChanged) || orderChanged()); }
+
+/* ينقل الموقع لمكان جديد داخل قسمه، بدون ما تتحرك مواقع الأقسام الثانية */
+function moveInCategory(s, to){
+  const slots = [];
+  sites.forEach((x, i) => { if (x.category === s.category) slots.push(i); });
+  const list = slots.map(i => sites[i]), from = list.indexOf(s);
+  if (to < 0 || to >= list.length || to === from) return;
+  list.splice(from, 1); list.splice(to, 0, s);
+  slots.forEach((slot, i) => { sites[slot] = list[i]; });
+  renderSites();
+  const card = [...$("sites").children].find(c => c.dataset.key === String(s.key));
+  if (card) card.scrollIntoView({block: "center"});
+}
 
 function updateBar(){
   const annDirty = snapshot() !== loadedSnapshot, sDirty = sitesDirty();
@@ -654,22 +679,40 @@ function setTab(t){
   hideStatus(); updateBar();
 }
 function categories(){
-  const list = sites.map(s => s.category).filter(Boolean);
+  /* ترتيب الأقسام ثابت حسب الملف المحفوظ */
+  const list = (sitesDoc ? sitesDoc.platforms.map(p => p.category) : []).concat(sites.map(s => s.category)).filter(c => c && sites.some(s => s.category === c));
   return [...new Set(list)];
 }
-function fillCatFilter(){
-  const sel = $("catFilter"), cur = sel.value;
-  sel.innerHTML = "";
-  [["", "كل الأقسام"]].concat(categories().map(c => [c, c])).forEach(([v, t]) => sel.add(new Option(t, v)));
-  sel.value = categories().includes(cur) ? cur : "";
+let curCat = "";
+const NOTICE = "__notice";
+/* أقسام إشعارات التحديث ما تطلع كأقسام بالتطبيق، فنجمعها بزر واحد */
+function chipOf(cat){
+  const list = sites.filter(x => x.category === cat);
+  return list.length && list.every(x => x.orig && String(x.orig.id).startsWith("update-notice")) ? NOTICE : cat;
+}
+function renderChips(){
+  const ids = [...new Set(categories().map(chipOf))];
+  if (!ids.includes(curCat)) curCat = ids[0] || "";
+  const box = $("chips"), x = box.scrollLeft;
+  box.innerHTML = "";
+  ids.forEach(c => {
+    const btn = mkBtn(c === NOTICE ? "إشعار التحديث" : c, () => { curCat = c; $("siteSearch").value = ""; renderSites(); });
+    if (c === curCat) btn.className = "on";
+    box.appendChild(btn);
+  });
+  box.scrollLeft = x;
 }
 function renderSites(){
-  fillCatFilter();
-  const q = $("siteSearch").value.trim().toLowerCase(), cat = $("catFilter").value;
-  const fresh = sites.filter(s => !s.orig).reverse();
-  const shown = fresh.concat(sites.filter(s => s.orig &&
-    (!cat || s.category === cat) &&
-    (!q || (s.name + " " + s.url + " " + s.alt1 + " " + s.alt2).toLowerCase().includes(q))));
+  renderChips();
+  const q = $("siteSearch").value.trim().toLowerCase();
+  /* البحث يشمل كل الأقسام */
+  const match = s => q ? (s.name + " " + s.url + " " + s.alt1 + " " + s.alt2).toLowerCase().includes(q)
+    : chipOf(s.category) === curCat;
+  /* مجمّعة حسب القسم وبنفس ترتيبها؛ الموقع الجديد يطلع فوق إلى أن ينحفظ أو يترتب */
+  const top = sites.filter(s => !s.orig && !s.placed);
+  const cats = categories();
+  const shown = top.concat(sites.filter(s => !top.includes(s) && match(s))
+    .sort((a, b) => cats.indexOf(a.category) - cats.indexOf(b.category)));
   const box = $("sites");
   box.innerHTML = "";
   shown.forEach(s => box.appendChild(siteCard(s)));
@@ -680,23 +723,32 @@ function renderSites(){
 }
 function siteCard(s){
   const card = document.createElement("div"); card.className = "card site";
+  card.dataset.key = s.key;
+  const peers = sites.filter(x => x.category === s.category), pos = peers.indexOf(s);
   const head = document.createElement("button"); head.type = "button"; head.className = "site-head";
   const info = document.createElement("div"); info.className = "info";
   const n = document.createElement("div"); n.className = "n";
   const u = document.createElement("div"); u.className = "u";
   info.append(n, u);
   const badge = document.createElement("span");
-  head.append(info, badge);
+  const logo = document.createElement("div"); logo.className = "logo";
+  const letter = () => { logo.textContent = (s.name.trim() || "؟")[0]; };
+  const src = s.orig && s.orig.logoUrl;
+  if (src){
+    const img = document.createElement("img"); img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+    img.addEventListener("error", letter); img.src = src; logo.appendChild(img);
+  } else letter();
+  head.append(logo, info, badge);
   const body = document.createElement("div"); body.className = "site-body" + (s.open ? "" : " hidden");
   head.addEventListener("click", () => { s.open = !s.open; body.classList.toggle("hidden", !s.open); });
 
   const saveOne = mkBtn("حفظ", () => saveSites(s));
   saveOne.className = "gold";
   function refresh(){
-    n.textContent = s.name || "موقع جديد";
+    n.textContent = (pos + 1) + ". " + (s.name || "موقع جديد");
     u.textContent = s.url || "—";
     const changed = itemChanged(s);
-    badge.textContent = !s.orig ? "جديد" : changed ? "ما انحفظ" : !s.enabled ? "مخفي" : s.category;
+    badge.textContent = !s.orig ? "جديد" : changed ? "ما انحفظ" : !s.enabled ? "مخفي" : "";
     badge.className = "badge" + (changed ? " warn" : "");
     badge.classList.toggle("hidden", !badge.textContent);
     card.classList.toggle("off", !s.enabled);
@@ -720,7 +772,13 @@ function siteCard(s){
     body.appendChild(p);
   }
   body.appendChild(selectField("القسم", s.category, categories().map(c => [c, c]),
-    v => { s.category = v; refresh(); updateBar(); }));
+    v => { s.category = v; curCat = chipOf(v); renderSites(); }));
+
+  body.appendChild(selectField("رقم الترتيب في القسم", String(pos), peers.map((x, i) => [String(i), String(i + 1)]),
+    v => { s.placed = true; moveInCategory(s, Number(v)); }));
+  const tip = document.createElement("div"); tip.className = "count";
+  tip.textContent = "الترتيب ينحفظ من زر الحفظ اللي آخر الصفحة.";
+  body.appendChild(tip);
 
   const check = document.createElement("label"); check.className = "check";
   const box = document.createElement("input"); box.type = "checkbox"; box.checked = s.enabled;
@@ -736,7 +794,15 @@ function siteCard(s){
   del.className = "danger";
   foot.append(del, saveOne);
   body.appendChild(foot);
-  card.append(head, body);
+  const row = document.createElement("div"); row.className = "site-row";
+  const arrows = document.createElement("div"); arrows.className = "arrows";
+  const up = mkBtn("↑", () => { s.placed = true; moveInCategory(s, pos - 1); });
+  const down = mkBtn("↓", () => { s.placed = true; moveInCategory(s, pos + 1); });
+  up.disabled = pos === 0; down.disabled = pos === peers.length - 1;
+  up.setAttribute("aria-label", "رفع"); down.setAttribute("aria-label", "تنزيل");
+  arrows.append(up, down);
+  row.append(head, arrows);
+  card.append(row, body);
   refresh();
   return card;
 }
@@ -833,11 +899,10 @@ async function saveSites(one){
 $("tabAnn").addEventListener("click", () => setTab("ann"));
 $("tabSites").addEventListener("click", () => setTab("sites"));
 $("siteSearch").addEventListener("input", renderSites);
-$("catFilter").addEventListener("change", renderSites);
 $("addSiteBtn").addEventListener("click", () => {
   const s = toItem({});
-  s.orig = null; s.open = true; s.category = $("catFilter").value || categories()[0] || "";
-  sites.push(s); renderSites();
+  s.orig = null; s.open = true; s.category = categories().find(c => chipOf(c) === curCat && curCat !== NOTICE) || categories()[0] || "";
+  curCat = chipOf(s.category); $("siteSearch").value = ""; sites.push(s); renderSites();
   const inp = document.querySelector("#sites input");
   if (inp) inp.focus();
 });
