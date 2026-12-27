@@ -1,5 +1,5 @@
 {
-  "version": 99,
+  "version": 100,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -85,17 +85,18 @@
       "category": "أجنبي"
     },
     {
-      "id": "arablionz",
-      "name": "عرب ليون",
-      "url": "https://arablionz.site/",
+      "id": "platform-5",
+      "name": "أكوام",
+      "url": "https://akwams.one",
       "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "arablionz.site"
+      "alternates": [
+        "https://akwams.my/one",
+        "https://akwams.my/"
       ],
+      "allowedDomains": [],
       "category": "أجنبي",
-      "adBlock": true,
-      "logoUrl": "https://arablionz.site/assets/images/favicon/apple-icon-180x180.png"
+      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png",
+      "adProfile": "max"
     },
     {
       "id": "platform-3",
@@ -110,18 +111,17 @@
       "logoUrl": "https://cimaaclub.net/faveicon.ico?v=40"
     },
     {
-      "id": "platform-5",
-      "name": "أكوام",
-      "url": "https://akwams.one",
+      "id": "arablionz",
+      "name": "عرب ليون",
+      "url": "https://arablionz.site/",
       "enabled": true,
-      "alternates": [
-        "https://akwams.my/one",
-        "https://akwams.my/"
+      "alternates": [],
+      "allowedDomains": [
+        "arablionz.site"
       ],
-      "allowedDomains": [],
       "category": "أجنبي",
-      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png",
-      "adProfile": "max"
+      "adBlock": true,
+      "logoUrl": "https://arablionz.site/assets/images/favicon/apple-icon-180x180.png"
     },
     {
       "id": "arjoani",
