@@ -1,5 +1,5 @@
 {
-  "version": 100,
+  "version": 101,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -363,7 +363,7 @@
       "allowedDomains": [],
       "category": "تركي",
       "adBlock": true,
-      "adProfile": "max",
+      "adProfile": "strong",
       "useOwnPlayer": true,
       "logoUrl": "https://diziluma.com/api/og"
     },
