@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 94,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -75,7 +75,8 @@
         "al.alooytv18.xyz"
       ],
       "category": "أجنبي",
-      "adProfile": "strong"
+      "adProfile": "strong",
+      "useOwnPlayer": true
     },
     {
       "id": "movs4u",
