@@ -1,5 +1,5 @@
 {
-  "version": 95,
+  "version": 96,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -63,10 +63,10 @@
     {
       "id": "alooytv",
       "name": "الوي تي في",
-      "url": "https://al.alooytv18.xyz",
+      "url": "https://alooytv.com",
       "enabled": true,
       "alternates": [
-        "https://alooytv.com"
+        "https://al.alooytv18.xyz"
       ],
       "allowedDomains": [
         "alooytv.com",
@@ -74,7 +74,7 @@
         "ilooytv.xyz",
         "al.alooytv18.xyz"
       ],
-      "category": "أجنبي",
+      "category": "تركي",
       "adProfile": "strong"
     },
     {
