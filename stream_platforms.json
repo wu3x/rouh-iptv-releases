@@ -1,5 +1,5 @@
 {
-  "version": 90,
+  "version": 91,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -39,18 +39,6 @@
       "logoUrl": "https://topcineema.co/wp-content/uploads/2023/05/cropped-icon-180x180.png"
     },
     {
-      "id": "platform-3",
-      "name": "سيما كلوب",
-      "url": "https://cima-club.media/",
-      "enabled": true,
-      "alternates": [
-        "https://cimaaclub.net/"
-      ],
-      "allowedDomains": [],
-      "category": "أجنبي",
-      "logoUrl": "https://cimaaclub.net/faveicon.ico?v=40"
-    },
-    {
       "id": "tetrotv",
       "name": "تيترو",
       "url": "https://tetrotv.watch/",
@@ -71,6 +59,20 @@
         "moviztime.one"
       ],
       "category": "أجنبي"
+    },
+    {
+      "id": "alooytv",
+      "name": "الوي تي في",
+      "url": "https://alooytv.com",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "alooytv.com",
+        "w.ilooytv.xyz",
+        "ilooytv.xyz"
+      ],
+      "category": "أجنبي",
+      "useOwnPlayer": true
     },
     {
       "id": "movs4u",
@@ -96,6 +98,18 @@
       "category": "أجنبي",
       "adBlock": true,
       "logoUrl": "https://arablionz.site/assets/images/favicon/apple-icon-180x180.png"
+    },
+    {
+      "id": "platform-3",
+      "name": "سيما كلوب",
+      "url": "https://cima-club.media/",
+      "enabled": true,
+      "alternates": [
+        "https://cimaaclub.net/"
+      ],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "logoUrl": "https://cimaaclub.net/faveicon.ico?v=40"
     },
     {
       "id": "platform-5",
@@ -238,20 +252,6 @@
       "category": "أجنبي"
     },
     {
-      "id": "alooytv",
-      "name": "الوي تي في",
-      "url": "https://alooytv.com",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "alooytv.com",
-        "w.ilooytv.xyz",
-        "ilooytv.xyz"
-      ],
-      "category": "أجنبي",
-      "useOwnPlayer": true
-    },
-    {
       "id": "txcima",
       "name": "تاكسي السيما",
       "url": "https://txcima.com/",
@@ -266,7 +266,7 @@
       "id": "streamarabia",
       "name": "ستريم عربي",
       "url": "https://www.streamarabia.info/",
-      "enabled": true,
+      "enabled": false,
       "alternates": [],
       "allowedDomains": [
         "streamarabia.info",
@@ -507,9 +507,18 @@
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
-      "logoUrl": "https://aradramatv.cc/wp-content/uploads/logo-v3.1.png",
-      "adProfile": "strong",
-      "useOwnPlayer": true
+      "logoUrl": "https://aradramatv.cc/wp-content/uploads/logo-v3.1.png"
+    },
+    {
+      "id": "asiashow",
+      "name": "آسيا شو",
+      "url": "https://asiashow.net/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "آسيوي",
+      "adBlock": true,
+      "logoUrl": "https://asiashow.net/wp-content/uploads/2024/03/cropped-icon-180x180.png"
     },
     {
       "id": "asia-drama",
@@ -518,7 +527,8 @@
       "enabled": true,
       "alternates": [],
       "allowedDomains": [],
-      "category": "آسيوي"
+      "category": "آسيوي",
+      "adProfile": "strong"
     },
     {
       "id": "viki",
@@ -546,21 +556,10 @@
       "logoUrl": "https://www.lodynet.life/assets/logo/og.png"
     },
     {
-      "id": "asiashow",
-      "name": "آسيا شو",
-      "url": "https://asiashow.net/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "آسيوي",
-      "adBlock": true,
-      "logoUrl": "https://asiashow.net/wp-content/uploads/2024/03/cropped-icon-180x180.png"
-    },
-    {
       "id": "drama-fleex",
       "name": "دراما فليكس",
       "url": "https://fleex-drama.com/",
-      "enabled": true,
+      "enabled": false,
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
@@ -571,7 +570,7 @@
       "id": "amasian",
       "name": "أمازيان تي في",
       "url": "https://amasian.tv/",
-      "enabled": true,
+      "enabled": false,
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
@@ -582,7 +581,7 @@
       "id": "ondemandkorea",
       "name": "أون ديماند كوريا",
       "url": "https://www.ondemandkorea.com/",
-      "enabled": true,
+      "enabled": false,
       "alternates": [],
       "allowedDomains": [],
       "category": "آسيوي",
@@ -593,7 +592,7 @@
       "id": "kbs-world",
       "name": "كي بي إس وورلد",
       "url": "https://kbsworld.kbs.co.kr/",
-      "enabled": true,
+      "enabled": false,
       "alternates": [],
       "allowedDomains": [
         "world.kbs.co.kr"
@@ -606,7 +605,7 @@
       "id": "wetv",
       "name": "WeTV",
       "url": "https://wetv.vip/ar",
-      "enabled": true,
+      "enabled": false,
       "alternates": [],
       "allowedDomains": [
         "wetv.vip"
@@ -639,7 +638,9 @@
       "allowedDomains": [
         "viu.com"
       ],
-      "category": "آسيوي"
+      "category": "آسيوي",
+      "useOwnPlayer": true,
+      "adProfile": "max"
     },
     {
       "id": "hitv",
@@ -651,46 +652,6 @@
         "hitvweb.org"
       ],
       "category": "آسيوي"
-    },
-    {
-      "id": "animelek",
-      "name": "أنمي ليك",
-      "url": "https://animelek.tv/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "animelek.tv",
-        "ww17.animelek.tv"
-      ],
-      "category": "أنمي"
-    },
-    {
-      "id": "witanime",
-      "name": "وايت أنمي",
-      "url": "https://witanime.site",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [],
-      "category": "أنمي",
-      "adProfile": "strong",
-      "useOwnPlayer": true
-    },
-    {
-      "id": "anime4up",
-      "name": "أنمي فور اب",
-      "url": "https://animee4up.com/",
-      "enabled": true,
-      "alternates": [
-        "https://www.anime4up.bond"
-      ],
-      "allowedDomains": [
-        "4z.l0w2y46.shop",
-        "animee4up.com",
-        "anime4up.bond",
-        "www.anime4up.bond"
-      ],
-      "category": "أنمي",
-      "logoUrl": "https://anime4up.bond/assets/anime4up-logo.png"
     },
     {
       "id": "snow-anime",
@@ -712,6 +673,56 @@
       "category": "أنمي",
       "adBlock": true,
       "logoUrl": "https://animeslayer.to/assets/logo.jpg"
+    },
+    {
+      "id": "animenest",
+      "name": "انمي نست",
+      "url": "https://www.animenest.co",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "animenest.co",
+        "www.animenest.co"
+      ],
+      "category": "أنمي"
+    },
+    {
+      "id": "animelek",
+      "name": "أنمي ليك",
+      "url": "https://animelek.tv/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "animelek.tv",
+        "ww17.animelek.tv"
+      ],
+      "category": "أنمي"
+    },
+    {
+      "id": "witanime",
+      "name": "وايت أنمي",
+      "url": "https://witanime.site",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أنمي"
+    },
+    {
+      "id": "anime4up",
+      "name": "أنمي فور اب",
+      "url": "https://animee4up.com/",
+      "enabled": true,
+      "alternates": [
+        "https://www.anime4up.bond"
+      ],
+      "allowedDomains": [
+        "4z.l0w2y46.shop",
+        "animee4up.com",
+        "anime4up.bond",
+        "www.anime4up.bond"
+      ],
+      "category": "أنمي",
+      "logoUrl": "https://anime4up.bond/assets/anime4up-logo.png"
     },
     {
       "id": "okanime",
@@ -753,18 +764,6 @@
       "allowedDomains": [
         "animeiat.tv",
         "www.animeiat.tv"
-      ],
-      "category": "أنمي"
-    },
-    {
-      "id": "animenest",
-      "name": "انمي نست",
-      "url": "https://www.animenest.co",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "animenest.co",
-        "www.animenest.co"
       ],
       "category": "أنمي"
     },
