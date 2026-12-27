@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>مركز تحكم روح</title>
+<style>
+  :root{
+    --bg:#0b0b0f; --card:#15151d; --card2:#1c1c27; --line:#2a2a38;
+    --gold:#d4af37; --gold2:#f0d47a; --text:#f4f1e8; --muted:#a7a29a;
+    --danger:#e0655f; --ok:#5fc98a; --radius:18px;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html{color-scheme:dark}
+  body{
+    margin:0; background:radial-gradient(900px 500px at 50% -10%, #241d0d 0%, var(--bg) 55%);
+    color:var(--text); font-family:-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    min-height:100vh; padding:20px 16px 110px;
+  }
+  .wrap{max-width:640px;margin:0 auto}
+  header{text-align:center;padding:14px 0 20px}
+  header .mark{font-size:34px;color:var(--gold);line-height:1}
+  header h1{margin:8px 0 4px;font-size:26px;font-weight:800}
+  header p{margin:0;color:var(--muted);font-size:14px}
+  .card{
+    background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px;margin-bottom:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  .card h2{margin:0 0 6px;font-size:18px}
+  .hint{color:var(--muted);font-size:13px;line-height:1.7;margin:0 0 12px}
+  label{display:block;font-size:13px;color:var(--muted);margin:12px 0 6px}
+  input[type=text],input[type=password],textarea,select{
+    width:100%;background:#0e0e14;border:1px solid var(--line);color:var(--text);
+    border-radius:12px;padding:12px;font-size:16px;font-family:inherit;outline:none;
+  }
+  textarea{min-height:76px;resize:vertical;line-height:1.7}
+  input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+  button{
+    font-family:inherit;font-size:15px;font-weight:700;border-radius:12px;
+    border:1px solid var(--line);background:#22222f;color:var(--text);
+    padding:12px 16px;cursor:pointer;min-height:48px;
+  }
+  button:active{transform:scale(.98)}
+  button:disabled{opacity:.45;cursor:default;transform:none}
+  .gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241b02;border:none}
+  .danger{color:var(--danger)}
+  .row{display:flex;gap:10px;align-items:center}
+  .row>*{flex:1}
+  .switch-row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .switch-row .t{font-size:17px;font-weight:800}
+  .switch-row .s{color:var(--muted);font-size:13px;margin-top:3px;line-height:1.6}
+  .switch{position:relative;width:62px;height:36px;flex:0 0 auto}
+  .switch input{opacity:0;width:100%;height:100%;position:absolute;margin:0;cursor:pointer;z-index:2}
+  .track{position:absolute;inset:0;background:#33333f;border-radius:999px;transition:.2s}
+  .track::after{content:"";position:absolute;top:4px;inset-inline-start:4px;width:28px;height:28px;border-radius:50%;background:#cfccc4;transition:.2s}
+  .switch input:checked + .track{background:var(--gold)}
+  .switch input:checked + .track::after{transform:translateX(-26px);background:#241b02}
+  .msg{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px;background:rgba(255,255,255,.02)}
+  .msg-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+  .msg-head b{color:var(--gold2)}
+  .icon-btns{display:flex;gap:6px}
+  .icon-btns button{min-height:40px;padding:8px 12px;font-size:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .color-row{display:flex;gap:8px;align-items:stretch}
+  .color-row input[type=color]{width:52px;flex:0 0 auto;border:1px solid var(--line);background:#0e0e14;border-radius:12px;padding:4px;cursor:pointer}
+  .color-row input[type=text]{direction:ltr;text-align:left}
+  .count{font-size:12px;color:var(--muted);margin-top:5px}
+  .count.warn{color:#e8b34b}
+  .preview-wrap{margin-top:14px}
+  .preview-label{font-size:12px;color:var(--muted);margin-bottom:6px}
+  .preview{
+    padding:12px 16px;text-align:center;line-height:1.7;white-space:pre-wrap;word-break:break-word;
+    border:1px solid rgba(212,175,55,.45);background:rgba(212,175,55,.13);color:#f5e7c1;
+  }
+  .status{
+    display:none;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.7;margin-bottom:16px;
+    border:1px solid var(--line);background:#14141c;
+  }
+  .status.show{display:block}
+  .status.err{border-color:rgba(224,101,95,.6);color:#f3b3ae}
+  .status.ok{border-color:rgba(95,201,138,.55);color:#b9e8cc}
+  .savebar{
+    position:fixed;inset-inline:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(11,11,15,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line);
+  }
+  .savebar .inner{max-width:640px;margin:0 auto;display:flex;gap:10px;align-items:center}
+  .savebar .state{flex:1;font-size:13px;color:var(--muted)}
+  .savebar .state.dirty{color:#e8b34b}
+  .savebar button{min-width:130px}
+  .top-actions{display:flex;gap:8px;justify-content:center;margin-bottom:16px}
+  .top-actions button{min-height:42px;padding:9px 14px;font-size:14px}
+  details{margin-top:12px;color:var(--muted);font-size:13px;line-height:1.9}
+  summary{cursor:pointer;color:var(--gold2);font-weight:700}
+  code{direction:ltr;display:inline-block;background:#0e0e14;border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-size:12px}
+  .hidden{display:none!important}
+  .spinner{display:inline-block;width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-3px;margin-inline-end:7px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">✦</div>
+    <h1>مركز تحكم روح</h1>
+    <p>التنبيهات وإشعار الصيانة</p>
+  </header>
+
+  <div id="status" class="status" role="status"></div>
+
+  <!-- تسجيل الدخول -->
+  <section id="loginCard" class="card hidden">
+    <h2>الدخول بمفتاحك</h2>
+    <p class="hint">الصق مفتاح GitHub الخاص فيك مرة وحدة. المفتاح ينحفظ بجهازك بس، وما يطلع لأي مكان غير GitHub وقت الحفظ.</p>
+    <label for="tokenInput">المفتاح</label>
+    <input id="tokenInput" type="password" autocomplete="off" placeholder="github_pat_..." dir="ltr" style="text-align:left">
+    <div style="height:12px"></div>
+    <button id="loginBtn" class="gold" style="width:100%">دخول</button>
+    <details>
+      <summary>كيف أسوّي مفتاح؟</summary>
+      من حسابك في GitHub روح للإعدادات ثم إعدادات المطوّر، وسوِّ مفتاح جديد من نوع
+      <code>Fine-grained token</code>
+      واختر مستودعاً واحداً بس:
+      <code>rouh-iptv-releases</code>
+      واعطه صلاحية
+      <code>Contents: Read and write</code>
+      ثم انسخ المفتاح والصقه هنا. لا تشاركه مع أحد.
+    </details>
+  </section>
+
+  <!-- المحتوى -->
+  <main id="main" class="hidden">
+    <div class="top-actions">
+      <button id="reloadBtn">إعادة تحميل</button>
+      <button id="logoutBtn" class="danger">خروج ومسح المفتاح</button>
+    </div>
+
+    <section class="card">
+      <div class="switch-row">
+        <div>
+          <div class="t">التنبيهات</div>
+          <div class="s">إذا قفلتها ما تظهر أي رسالة بالمستخدمين.</div>
+        </div>
+        <label class="switch" aria-label="تشغيل التنبيهات">
+          <input type="checkbox" id="activeToggle"><span class="track"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>الرسائل</h2>
+      <p class="hint">إذا فيه أكثر من رسالة، تتبدّل بينها بالتطبيق. اللون والحجم والشكل اختياري، وتركها على الافتراضي يعني شكل التطبيق المعتاد.</p>
+      <div id="messages"></div>
+      <button id="addBtn" style="width:100%">+ إضافة رسالة</button>
+    </section>
+
+    <section class="card">
+      <div class="switch-row">
+        <div>
+          <div class="t">إشعار الصيانة</div>
+          <div class="s">يظهر بمكان إشعار التحديث. شغّله بس وقت الصيانة.</div>
+        </div>
+        <label class="switch" aria-label="تشغيل إشعار الصيانة">
+          <input type="checkbox" id="maintToggle"><span class="track"></span>
+        </label>
+      </div>
+      <label for="maintText">نص إشعار الصيانة</label>
+      <textarea id="maintText" placeholder="مثال: فيه صيانة قصيرة الحين، نرجع لك بعد شوي"></textarea>
+      <div class="count" id="maintCount"></div>
+    </section>
+  </main>
+</div>
+
+<div id="savebar" class="savebar hidden">
+  <div class="inner">
+    <div id="saveState" class="state">كل شي محفوظ</div>
+    <button id="saveBtn" class="gold">حفظ</button>
+  </div>
+</div>
+
+<script>
+"use strict";
+const OWNER = "wu3x", REPO = "rouh-iptv-releases", PATH = "announcement.json", BRANCH = "main";
+const API = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/" + PATH;
+const TOKEN_KEY = "rouh-control-token";
+const CHAR_LIMIT = 280;
+
+let token = localStorage.getItem(TOKEN_KEY) || "";
+let fileSha = null;        // sha الحالي للملف على GitHub
+let original = {};         // محتوى الملف كما وصل، لحفظ الحقول غير المعروفة
+let messages = [];         // [{text,color,background,size,shape,extra}]
+let loadedSnapshot = "";   // لمعرفة التغييرات غير المحفوظة
+let saving = false;
+
+const $ = id => document.getElementById(id);
+const statusEl = $("status");
+
+function showStatus(text, kind){
+  statusEl.textContent = text;
+  statusEl.className = "status show" + (kind ? " " + kind : "");
+}
+function showLoading(text){
+  statusEl.innerHTML = "";
+  const s = document.createElement("span"); s.className = "spinner";
+  statusEl.append(s, document.createTextNode(text));
+  statusEl.className = "status show";
+}
+function hideStatus(){ statusEl.className = "status"; }
+
+function b64ToText(b64){
+  const bin = atob(b64.replace(/\s/g, ""));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder("utf-8").decode(bytes);
+}
+function textToB64(text){
+  const bytes = new TextEncoder().encode(text);
+  let bin = "";
+  bytes.forEach(b => bin += String.fromCharCode(b));
+  return btoa(bin);
+}
+function headers(){
+  return {
+    "Authorization": "Bearer " + token,
+    "Accept": "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28"
+  };
+}
+
+/* ---------- بناء الحمولة مع الحفاظ على الحقول غير المعروفة ---------- */
+function buildPayload(){
+  const out = JSON.parse(JSON.stringify(original || {}));
+  out.active = $("activeToggle").checked;
+  out.messages = messages.map(m => {
+    const o = Object.assign({}, m.extra || {});
+    o.text = m.text;
+    if (m.color) o.color = m.color; else delete o.color;
+    if (m.background) o.background = m.background; else delete o.background;
+    if (m.size) o.size = m.size; else delete o.size;
+    if (m.shape) o.shape = m.shape; else delete o.shape;
+    return o;
+  });
+  out.text = messages.length ? messages[0].text : "";
+  const maintOn = $("maintToggle").checked;
+  const maintText = $("maintText").value;
+  if (maintOn || maintText.trim() || original.maintenance){
+    const prev = (original.maintenance && typeof original.maintenance === "object") ? original.maintenance : {};
+    out.maintenance = Object.assign({}, prev, {active: maintOn, text: maintText});
+  } else {
+    delete out.maintenance;
+  }
+  return out;
+}
+function snapshot(){ return JSON.stringify(buildPayload()); }
+function refreshDirty(){
+  const dirty = snapshot() !== loadedSnapshot;
+  const el = $("saveState");
+  el.textContent = dirty ? "فيه تغييرات ما انحفظت" : "كل شي محفوظ";
+  el.className = "state" + (dirty ? " dirty" : "");
+  $("saveBtn").disabled = saving || !dirty;
+}
+
+/* ---------- عرض الرسائل ---------- */
+const SIZE_PX = {small: "13px", medium: "15px", large: "18px"};
+const SHAPE_RADIUS = {rounded: "14px", capsule: "999px", square: "4px"};
+
+function renderMessages(){
+  const box = $("messages");
+  box.innerHTML = "";
+  if (!messages.length){
+    const p = document.createElement("p");
+    p.className = "hint"; p.textContent = "ما فيه رسائل الحين. أضف رسالة من الزر تحت.";
+    box.appendChild(p);
+  }
+  messages.forEach((m, i) => box.appendChild(messageCard(m, i)));
+  refreshDirty();
+}
+
+function messageCard(m, i){
+  const card = document.createElement("div"); card.className = "msg";
+
+  const head = document.createElement("div"); head.className = "msg-head";
+  const title = document.createElement("b"); title.textContent = "رسالة " + (i + 1);
+  const btns = document.createElement("div"); btns.className = "icon-btns";
+  const up = mkBtn("↑", () => move(i, -1)); up.disabled = i === 0; up.title = "رفع";
+  const down = mkBtn("↓", () => move(i, 1)); down.disabled = i === messages.length - 1; down.title = "تنزيل";
+  const del = mkBtn("حذف", () => { messages.splice(i, 1); renderMessages(); });
+  del.className = "danger";
+  btns.append(up, down, del);
+  head.append(title, btns);
+  card.appendChild(head);
+
+  const ta = document.createElement("textarea");
+  ta.value = m.text; ta.placeholder = "نص الرسالة";
+  const count = document.createElement("div"); count.className = "count";
+  const updateCount = () => {
+    const n = [...ta.value].length;
+    count.textContent = n + " حرف" + (n > CHAR_LIMIT ? " — التطبيق ممكن يقصّها بعد " + CHAR_LIMIT + " حرف تقريباً" : "");
+    count.className = "count" + (n > CHAR_LIMIT ? " warn" : "");
+  };
+  ta.addEventListener("input", () => { m.text = ta.value; updateCount(); updatePreview(); refreshDirty(); });
+  card.append(ta, count); updateCount();
+
+  const grid = document.createElement("div"); grid.className = "grid2";
+  grid.append(
+    colorField("لون النص", m.color, "#f5e7c1", v => { m.color = v; updatePreview(); refreshDirty(); }),
+    colorField("لون الخلفية", m.background, "#3a2f10", v => { m.background = v; updatePreview(); refreshDirty(); })
+  );
+  card.appendChild(grid);
+
+  const grid2 = document.createElement("div"); grid2.className = "grid2";
+  grid2.append(
+    selectField("الحجم", m.size, [["", "الافتراضي"], ["small", "صغير"], ["medium", "متوسط"], ["large", "كبير"]],
+      v => { m.size = v; updatePreview(); refreshDirty(); }),
+    selectField("الشكل", m.shape, [["", "الافتراضي"], ["rounded", "زوايا دائرية"], ["capsule", "كبسولة"], ["square", "مربع"]],
+      v => { m.shape = v; updatePreview(); refreshDirty(); })
+  );
+  card.appendChild(grid2);
+
+  const pw = document.createElement("div"); pw.className = "preview-wrap";
+  const pl = document.createElement("div"); pl.className = "preview-label"; pl.textContent = "معاينة";
+  const pv = document.createElement("div"); pv.className = "preview";
+  pw.append(pl, pv); card.appendChild(pw);
+
+  function updatePreview(){
+    pv.textContent = m.text || "نص الرسالة بيظهر هنا";
+    pv.style.color = validColor(m.color) ? m.color : "#f5e7c1";
+    pv.style.background = validColor(m.background) ? m.background : "rgba(212,175,55,.13)";
+    pv.style.fontSize = SIZE_PX[m.size] || "15px";
+    pv.style.borderRadius = SHAPE_RADIUS[m.shape] || "14px";
+  }
+  updatePreview();
+  return card;
+}
+function mkBtn(label, fn){
+  const b = document.createElement("button"); b.type = "button"; b.textContent = label;
+  b.addEventListener("click", fn); return b;
+}
+function move(i, d){
+  const j = i + d;
+  if (j < 0 || j >= messages.length) return;
+  [messages[i], messages[j]] = [messages[j], messages[i]];
+  renderMessages();
+}
+function validColor(v){ return /^#[0-9a-fA-F]{6}$/.test(v || ""); }
+function colorField(labelText, value, fallback, onChange){
+  const wrap = document.createElement("div");
+  const lab = document.createElement("label"); lab.textContent = labelText + " (اختياري)";
+  const row = document.createElement("div"); row.className = "color-row";
+  const picker = document.createElement("input"); picker.type = "color";
+  picker.value = validColor(value) ? value : fallback;
+  const text = document.createElement("input"); text.type = "text";
+  text.value = value || ""; text.placeholder = "الافتراضي"; text.dir = "ltr";
+  picker.addEventListener("input", () => { text.value = picker.value; onChange(picker.value); });
+  text.addEventListener("input", () => {
+    const v = text.value.trim();
+    if (validColor(v)) picker.value = v;
+    onChange(v);
+  });
+  row.append(picker, text); wrap.append(lab, row);
+  return wrap;
+}
+function selectField(labelText, value, options, onChange){
+  const wrap = document.createElement("div");
+  const lab = document.createElement("label"); lab.textContent = labelText;
+  const sel = document.createElement("select");
+  options.forEach(([v, t]) => {
+    const o = document.createElement("option"); o.value = v; o.textContent = t;
+    if (v === (value || "")) o.selected = true;
+    sel.appendChild(o);
+  });
+  sel.addEventListener("change", () => onChange(sel.value));
+  wrap.append(lab, sel);
+  return wrap;
+}
+
+/* ---------- القراءة من GitHub ---------- */
+async function load(){
+  showLoading("نجيب التنبيهات الحالية…");
+  let res;
+  try {
+    res = await fetch(API + "?ref=" + BRANCH + "&t=" + Date.now(), {headers: headers(), cache: "no-store"});
+  } catch (e) {
+    showStatus("ما قدرنا نتصل بـ GitHub. شيّك على اتصالك وحاول مرة ثانية.", "err");
+    return false;
+  }
+  if (res.status === 401 || res.status === 403){
+    showStatus("المفتاح ما اشتغل. تأكد إنه صحيح وصلاحيته على مستودع rouh-iptv-releases وفيه Contents قراءة وكتابة، ثم سجّل دخول من جديد.", "err");
+    showLogin();
+    return false;
+  }
+  if (!res.ok){
+    showStatus("صار خطأ بقراءة الملف (رمز " + res.status + "). حاول إعادة التحميل.", "err");
+    return false;
+  }
+  const data = await res.json();
+  fileSha = data.sha;
+  try {
+    original = JSON.parse(b64ToText(data.content || ""));
+  } catch (e) {
+    showStatus("ملف التنبيهات الحالي مو بصيغة سليمة، ما قدرنا نقراه.", "err");
+    return false;
+  }
+  $("activeToggle").checked = !!original.active;
+  const list = Array.isArray(original.messages) && original.messages.length
+    ? original.messages
+    : (original.text ? [{text: original.text}] : []);
+  messages = list.map(o => {
+    const extra = Object.assign({}, o);
+    ["text", "color", "background", "size", "shape"].forEach(k => delete extra[k]);
+    return {
+      text: typeof o.text === "string" ? o.text : "",
+      color: o.color || "", background: o.background || "",
+      size: o.size || "", shape: o.shape || "", extra
+    };
+  });
+  const maint = (original.maintenance && typeof original.maintenance === "object") ? original.maintenance : {};
+  $("maintToggle").checked = !!maint.active;
+  $("maintText").value = typeof maint.text === "string" ? maint.text : "";
+  updateMaintCount();
+  $("loginCard").classList.add("hidden");
+  $("main").classList.remove("hidden");
+  $("savebar").classList.remove("hidden");
+  renderMessages();
+  loadedSnapshot = snapshot();
+  refreshDirty();
+  hideStatus();
+  return true;
+}
+
+/* ---------- الحفظ ---------- */
+function validate(){
+  if ($("activeToggle").checked){
+    if (!messages.length) return "التنبيهات شغالة بس ما فيه أي رسالة. أضف رسالة أو قفّل التنبيهات.";
+    if (messages.some(m => !m.text.trim())) return "فيه رسالة فارغة. اكتب نصها أو احذفها قبل الحفظ.";
+  }
+  for (const m of messages){
+    if (m.color && !validColor(m.color)) return "لون نص مو صحيح: " + m.color + " — اكتبه بصيغة مثل #ffffff أو خلّه فاضي للافتراضي.";
+    if (m.background && !validColor(m.background)) return "لون خلفية مو صحيح: " + m.background + " — اكتبه بصيغة مثل #3a2f10 أو خلّه فاضي للافتراضي.";
+  }
+  if ($("maintToggle").checked && !$("maintText").value.trim())
+    return "إشعار الصيانة شغال بس نصه فاضي. اكتب النص أو قفّله.";
+  return null;
+}
+async function save(){
+  if (saving) return;
+  const err = validate();
+  if (err){ showStatus(err, "err"); window.scrollTo({top: 0, behavior: "smooth"}); return; }
+  const longOnes = messages.filter(m => [...m.text].length > CHAR_LIMIT).length;
+  if (longOnes && !confirm("فيه رسالة أطول من " + CHAR_LIMIT + " حرف، والتطبيق ممكن يقصّ آخرها. تحفظ على أي حال؟")) return;
+
+  saving = true; refreshDirty();
+  showLoading("نحفظ…");
+  const payload = buildPayload();
+  let res;
+  try {
+    res = await fetch(API, {
+      method: "PUT",
+      headers: Object.assign({"Content-Type": "application/json"}, headers()),
+      body: JSON.stringify({
+        message: "تحديث التنبيهات من مركز تحكم روح",
+        content: textToB64(JSON.stringify(payload, null, 2) + "\n"),
+        sha: fileSha,
+        branch: BRANCH
+      })
+    });
+  } catch (e) {
+    saving = false; refreshDirty();
+    showStatus("ما قدرنا نتصل بـ GitHub وقت الحفظ. تغييراتك باقية هنا، حاول مرة ثانية.", "err");
+    return;
+  }
+  saving = false;
+  if (res.status === 409 || res.status === 422){
+    refreshDirty();
+    showStatus("الملف تغيّر من مكان ثاني بعد ما فتحت الصفحة، فما انحفظ شي. اضغط «إعادة تحميل» وعدّل من جديد عشان ما يضيع تعديل غيرك.", "err");
+    window.scrollTo({top: 0, behavior: "smooth"});
+    return;
+  }
+  if (res.status === 401 || res.status === 403){
+    refreshDirty();
+    showStatus("المفتاح ما عنده صلاحية الحفظ. تأكد إن صلاحيته Contents قراءة وكتابة على مستودع rouh-iptv-releases.", "err");
+    return;
+  }
+  if (!res.ok){
+    refreshDirty();
+    showStatus("صار خطأ وقت الحفظ (رمز " + res.status + "). تغييراتك باقية هنا، حاول مرة ثانية.", "err");
+    return;
+  }
+  const data = await res.json();
+  if (data.content && data.content.sha) fileSha = data.content.sha;
+  original = payload;
+  loadedSnapshot = snapshot();
+  refreshDirty();
+  const time = new Date().toLocaleTimeString("ar-SA", {hour: "2-digit", minute: "2-digit"});
+  showStatus("انحفظت التنبيهات الساعة " + time + " ✓ بتوصل للمستخدمين عند إعادة فتح التطبيق.", "ok");
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+/* ---------- أحداث ---------- */
+function updateMaintCount(){
+  const n = [...$("maintText").value].length;
+  const el = $("maintCount");
+  el.textContent = n ? n + " حرف" + (n > CHAR_LIMIT ? " — التطبيق ممكن يقصّها بعد " + CHAR_LIMIT + " حرف تقريباً" : "") : "";
+  el.className = "count" + (n > CHAR_LIMIT ? " warn" : "");
+}
+function showLogin(){
+  $("main").classList.add("hidden");
+  $("savebar").classList.add("hidden");
+  $("loginCard").classList.remove("hidden");
+}
+$("loginBtn").addEventListener("click", async () => {
+  const v = $("tokenInput").value.trim();
+  if (!v){ showStatus("الصق المفتاح أول.", "err"); return; }
+  token = v;
+  if (await load()) localStorage.setItem(TOKEN_KEY, token);
+  else token = localStorage.getItem(TOKEN_KEY) || "";
+});
+$("logoutBtn").addEventListener("click", () => {
+  if (snapshot() !== loadedSnapshot && !confirm("فيه تغييرات ما انحفظت، بتضيع إذا طلعت. تطلع على أي حال؟")) return;
+  localStorage.removeItem(TOKEN_KEY); token = "";
+  $("tokenInput").value = "";
+  hideStatus(); showLogin();
+});
+$("reloadBtn").addEventListener("click", () => {
+  if (snapshot() !== loadedSnapshot && !confirm("فيه تغييرات ما انحفظت، بتضيع مع إعادة التحميل. تكمل؟")) return;
+  load();
+});
+$("addBtn").addEventListener("click", () => {
+  messages.push({text: "", color: "", background: "", size: "", shape: "", extra: {}});
+  renderMessages();
+  const tas = document.querySelectorAll("#messages textarea");
+  if (tas.length) tas[tas.length - 1].focus();
+});
+$("activeToggle").addEventListener("change", refreshDirty);
+$("maintToggle").addEventListener("change", refreshDirty);
+$("maintText").addEventListener("input", () => { updateMaintCount(); refreshDirty(); });
+$("saveBtn").addEventListener("click", save);
+window.addEventListener("beforeunload", e => {
+  if (token && snapshot() !== loadedSnapshot){ e.preventDefault(); e.returnValue = ""; }
+});
+
+if (token) load(); else showLogin();
+</script>
+</body>
+</html>
