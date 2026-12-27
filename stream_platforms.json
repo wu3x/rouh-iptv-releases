@@ -1,5 +1,5 @@
 {
-  "version": 92,
+  "version": 93,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -63,16 +63,19 @@
     {
       "id": "alooytv",
       "name": "الوي تي في",
-      "url": "https://alooytv.com",
+      "url": "https://al.alooytv18.xyz",
       "enabled": true,
-      "alternates": [],
+      "alternates": [
+        "https://alooytv.com"
+      ],
       "allowedDomains": [
         "alooytv.com",
         "w.ilooytv.xyz",
         "ilooytv.xyz",
         "al.alooytv18.xyz"
       ],
-      "category": "أجنبي"
+      "category": "أجنبي",
+      "adProfile": "strong"
     },
     {
       "id": "movs4u",
