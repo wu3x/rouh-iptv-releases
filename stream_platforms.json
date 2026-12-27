@@ -1,5 +1,5 @@
 {
-  "version": 102,
+  "version": 103,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -368,6 +368,16 @@
       "logoUrl": "https://diziluma.com/api/og"
     },
     {
+      "id": "site-my5a8ku7320",
+      "allowedDomains": [],
+      "name": "دراما كافية",
+      "url": "https://dramacafe-tv.forum",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "adProfile": "strong"
+    },
+    {
       "id": "site-my54zztq410",
       "allowedDomains": [],
       "name": "حكاية حب",
@@ -467,17 +477,6 @@
       "category": "تركي",
       "adBlock": true,
       "logoUrl": "https://kalmovis.com/upload/kall.png"
-    },
-    {
-      "id": "shoofvod",
-      "name": "شوف فود",
-      "url": "https://shoofvod.com/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "shoofvod.com"
-      ],
-      "category": "تركي"
     },
     {
       "id": "asia2tv",
@@ -860,6 +859,17 @@
       "adBlock": true
     },
     {
+      "id": "shoofvod",
+      "name": "شوف فود",
+      "url": "https://shoofvod.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "shoofvod.com"
+      ],
+      "category": "تركي"
+    },
+    {
       "id": "ahwaktv",
       "name": "اهواك",
       "url": "https://ahwaktv-official.cyou/",
@@ -883,16 +893,6 @@
         "toiall.com"
       ],
       "category": "تركي"
-    },
-    {
-      "id": "site-my5a8ku7320",
-      "allowedDomains": [],
-      "name": "دراما كافية",
-      "url": "https://dramacafe-tv.forum",
-      "enabled": true,
-      "alternates": [],
-      "category": "تركي",
-      "adProfile": "strong"
     }
   ]
 }
