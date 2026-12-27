@@ -97,6 +97,24 @@
   .hidden{display:none!important}
   .spinner{display:inline-block;width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-3px;margin-inline-end:7px}
   @keyframes spin{to{transform:rotate(360deg)}}
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+  .tabs button.on{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241b02;border-color:transparent}
+  .tabs button.dirty::after{content:" •"}
+  .site{padding:0;overflow:hidden}
+  .site-head{width:100%;display:flex;gap:10px;align-items:center;justify-content:space-between;text-align:right;background:none;border:none;border-radius:0;padding:14px 16px}
+  .site-head .info{min-width:0;flex:1}
+  .site-head .n{font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .site-head .u{font-size:12px;font-weight:400;color:var(--muted);direction:ltr;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .badge{font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--muted);white-space:nowrap}
+  .badge.warn{color:#e8b34b;border-color:rgba(232,179,75,.5)}
+  .site.off .n{opacity:.5}
+  .site-body{padding:0 16px 16px}
+  input[type=url]{width:100%;background:#0e0e14;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px;font-size:16px;font-family:inherit;outline:none;direction:ltr;text-align:left}
+  input[type=url]:focus,input[type=search]:focus{border-color:var(--gold)}
+  input[type=search]{width:100%;background:#0e0e14;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px;font-size:16px;font-family:inherit;outline:none}
+  .check{display:flex;gap:8px;align-items:center;color:var(--text);font-size:14px}
+  .check input{width:20px;height:20px;accent-color:var(--gold)}
+  .site-foot{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
 </style>
 </head>
 <body>
@@ -104,7 +122,7 @@
   <header>
     <div class="mark">✦</div>
     <h1>مركز تحكم روح</h1>
-    <p>التنبيهات وإشعار الصيانة</p>
+    <p>التنبيهات وإشعار الصيانة والمواقع</p>
   </header>
 
   <div id="status" class="status" role="status"></div>
@@ -136,6 +154,12 @@
       <button id="logoutBtn" class="danger">خروج ومسح المفتاح</button>
     </div>
 
+    <div class="tabs">
+      <button type="button" id="tabAnn" class="on">التنبيهات</button>
+      <button type="button" id="tabSites">المواقع</button>
+    </div>
+
+    <div id="annPanel">
     <section class="card">
       <div class="switch-row">
         <div>
@@ -169,6 +193,19 @@
       <textarea id="maintText" placeholder="مثال: فيه صيانة قصيرة الحين، نرجع لك بعد شوي"></textarea>
       <div class="count" id="maintCount"></div>
     </section>
+    </div>
+
+    <div id="sitesPanel" class="hidden">
+      <section class="card">
+        <button type="button" id="addSiteBtn" class="gold" style="width:100%">+ إضافة موقع</button>
+        <label for="siteSearch">بحث</label>
+        <input type="search" id="siteSearch" placeholder="اسم الموقع أو الرابط">
+        <label for="catFilter">القسم</label>
+        <select id="catFilter"></select>
+        <div class="count" id="siteCount"></div>
+      </section>
+      <div id="sites"></div>
+    </div>
   </main>
 </div>
 
@@ -258,7 +295,7 @@ function refreshDirty(){
   const el = $("saveState");
   el.textContent = dirty ? "فيه تغييرات ما انحفظت" : "كل شي محفوظ";
   el.className = "state" + (dirty ? " dirty" : "");
-  $("saveBtn").disabled = saving || !dirty;
+  updateBar();
 }
 
 /* ---------- عرض الرسائل ---------- */
@@ -426,6 +463,7 @@ async function load(){
   loadedSnapshot = snapshot();
   refreshDirty();
   hideStatus();
+  await loadSites();
   return true;
 }
 
@@ -517,13 +555,13 @@ $("loginBtn").addEventListener("click", async () => {
   else token = localStorage.getItem(TOKEN_KEY) || "";
 });
 $("logoutBtn").addEventListener("click", () => {
-  if (snapshot() !== loadedSnapshot && !confirm("فيه تغييرات ما انحفظت، بتضيع إذا طلعت. تطلع على أي حال؟")) return;
+  if ((snapshot() !== loadedSnapshot || sitesDirty()) && !confirm("فيه تغييرات ما انحفظت، بتضيع إذا طلعت. تطلع على أي حال؟")) return;
   localStorage.removeItem(TOKEN_KEY); token = "";
   $("tokenInput").value = "";
   hideStatus(); showLogin();
 });
 $("reloadBtn").addEventListener("click", () => {
-  if (snapshot() !== loadedSnapshot && !confirm("فيه تغييرات ما انحفظت، بتضيع مع إعادة التحميل. تكمل؟")) return;
+  if ((snapshot() !== loadedSnapshot || sitesDirty()) && !confirm("فيه تغييرات ما انحفظت، بتضيع مع إعادة التحميل. تكمل؟")) return;
   load();
 });
 $("addBtn").addEventListener("click", () => {
@@ -535,9 +573,273 @@ $("addBtn").addEventListener("click", () => {
 $("activeToggle").addEventListener("change", refreshDirty);
 $("maintToggle").addEventListener("change", refreshDirty);
 $("maintText").addEventListener("input", () => { updateMaintCount(); refreshDirty(); });
-$("saveBtn").addEventListener("click", save);
+$("saveBtn").addEventListener("click", () => tab === "sites" ? saveSites() : save());
 window.addEventListener("beforeunload", e => {
-  if (token && snapshot() !== loadedSnapshot){ e.preventDefault(); e.returnValue = ""; }
+  if (token && (snapshot() !== loadedSnapshot || sitesDirty())){ e.preventDefault(); e.returnValue = ""; }
+});
+
+/* ================= المواقع ================= */
+const SITES_PATH = "stream_platforms.json";
+const SITES_API = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/" + SITES_PATH;
+
+let tab = "ann";
+let sitesDoc = null;   // الملف كما هو محفوظ على GitHub
+let sitesSha = null;
+let sites = [];        // نسخة التعديل: [{key, orig, name, url, alt1, alt2, moreAlts, category, enabled, open}]
+let nextKey = 1;
+
+function toItem(p){
+  const alts = Array.isArray(p.alternates) ? p.alternates : [];
+  return {
+    key: nextKey++, orig: p, name: p.name || "", url: p.url || "",
+    alt1: alts[0] || "", alt2: alts[1] || "", moreAlts: alts.slice(2),
+    category: p.category || "", enabled: p.enabled !== false, open: false
+  };
+}
+function fixUrl(v){
+  v = (v || "").trim();
+  return v && !/^[a-z][a-z0-9+.-]*:\/\//i.test(v) ? "https://" + v : v;
+}
+function validUrl(v){
+  try { const u = new URL(v); return /^https?:$/.test(u.protocol) && u.hostname.includes(".") && !/\s/.test(v); }
+  catch (e) { return false; }
+}
+/* يرجّع بيانات الموقع بصيغة الملف، مع إبقاء كل الخانات الثانية مثل ما هي */
+function toPlatform(s){
+  const out = JSON.parse(JSON.stringify(s.orig || {id: "site-" + Date.now().toString(36) + s.key, allowedDomains: []}));
+  out.name = s.name.trim();
+  out.url = fixUrl(s.url);
+  out.enabled = s.enabled;
+  out.alternates = [s.alt1, s.alt2].concat(s.moreAlts).map(fixUrl).filter(Boolean);
+  out.category = s.category;
+  /* إذا الموقع عنده نطاقات مسموحة، نضيف نطاقات الروابط الجديدة عشان التطبيق ما يمنعها */
+  const before = s.orig ? [s.orig.url].concat(s.orig.alternates || []) : [];
+  if (Array.isArray(out.allowedDomains) && out.allowedDomains.length){
+    [out.url].concat(out.alternates).forEach(u => {
+      if (before.includes(u) || !validUrl(u)) return;
+      const host = new URL(u).hostname;
+      [host, host.replace(/^www\./, "")].forEach(h => { if (!out.allowedDomains.includes(h)) out.allowedDomains.push(h); });
+    });
+  }
+  return out;
+}
+function itemChanged(s){
+  if (!s.orig) return true;
+  return JSON.stringify(toItemData(s)) !== JSON.stringify(toItemData(toItem(s.orig)));
+}
+function toItemData(s){ return [s.name, s.url, s.alt1, s.alt2, s.category, s.enabled]; }
+function removedCount(){
+  if (!sitesDoc) return 0;
+  const kept = new Set(sites.map(s => s.orig));
+  return sitesDoc.platforms.filter(p => !kept.has(p)).length;
+}
+function sitesDirty(){ return !!sitesDoc && (removedCount() > 0 || sites.some(itemChanged)); }
+
+function updateBar(){
+  const annDirty = snapshot() !== loadedSnapshot, sDirty = sitesDirty();
+  $("tabAnn").classList.toggle("dirty", annDirty);
+  $("tabSites").classList.toggle("dirty", sDirty);
+  const dirty = tab === "sites" ? sDirty : annDirty;
+  const el = $("saveState");
+  el.textContent = dirty ? "فيه تغييرات ما انحفظت" : "كل شي محفوظ";
+  el.className = "state" + (dirty ? " dirty" : "");
+  $("saveBtn").disabled = saving || !dirty;
+}
+function setTab(t){
+  tab = t;
+  $("annPanel").classList.toggle("hidden", t !== "ann");
+  $("sitesPanel").classList.toggle("hidden", t !== "sites");
+  $("tabAnn").classList.toggle("on", t === "ann");
+  $("tabSites").classList.toggle("on", t === "sites");
+  hideStatus(); updateBar();
+}
+function categories(){
+  const list = sites.map(s => s.category).filter(Boolean);
+  return [...new Set(list)];
+}
+function fillCatFilter(){
+  const sel = $("catFilter"), cur = sel.value;
+  sel.innerHTML = "";
+  [["", "كل الأقسام"]].concat(categories().map(c => [c, c])).forEach(([v, t]) => sel.add(new Option(t, v)));
+  sel.value = categories().includes(cur) ? cur : "";
+}
+function renderSites(){
+  fillCatFilter();
+  const q = $("siteSearch").value.trim().toLowerCase(), cat = $("catFilter").value;
+  const fresh = sites.filter(s => !s.orig).reverse();
+  const shown = fresh.concat(sites.filter(s => s.orig &&
+    (!cat || s.category === cat) &&
+    (!q || (s.name + " " + s.url + " " + s.alt1 + " " + s.alt2).toLowerCase().includes(q))));
+  const box = $("sites");
+  box.innerHTML = "";
+  shown.forEach(s => box.appendChild(siteCard(s)));
+  const removed = removedCount();
+  $("siteCount").textContent = "المعروض " + shown.length + " من " + sites.length +
+    (removed ? " — محذوف " + removed + " (اضغط حفظ تحت لتأكيد الحذف)" : "");
+  updateBar();
+}
+function siteCard(s){
+  const card = document.createElement("div"); card.className = "card site";
+  const head = document.createElement("button"); head.type = "button"; head.className = "site-head";
+  const info = document.createElement("div"); info.className = "info";
+  const n = document.createElement("div"); n.className = "n";
+  const u = document.createElement("div"); u.className = "u";
+  info.append(n, u);
+  const badge = document.createElement("span");
+  head.append(info, badge);
+  const body = document.createElement("div"); body.className = "site-body" + (s.open ? "" : " hidden");
+  head.addEventListener("click", () => { s.open = !s.open; body.classList.toggle("hidden", !s.open); });
+
+  const saveOne = mkBtn("حفظ", () => saveSites(s));
+  saveOne.className = "gold";
+  function refresh(){
+    n.textContent = s.name || "موقع جديد";
+    u.textContent = s.url || "—";
+    const changed = itemChanged(s);
+    badge.textContent = !s.orig ? "جديد" : changed ? "ما انحفظ" : !s.enabled ? "مخفي" : s.category;
+    badge.className = "badge" + (changed ? " warn" : "");
+    badge.classList.toggle("hidden", !badge.textContent);
+    card.classList.toggle("off", !s.enabled);
+    saveOne.disabled = saving || !changed;
+  }
+  function field(label, prop, type, placeholder){
+    const lab = document.createElement("label"); lab.textContent = label;
+    const inp = document.createElement("input"); inp.type = type; inp.value = s[prop];
+    inp.placeholder = placeholder; inp.autocomplete = "off";
+    inp.addEventListener("input", () => { s[prop] = inp.value; refresh(); updateBar(); });
+    lab.appendChild(inp);
+    body.appendChild(lab);
+  }
+  field("الاسم", "name", "text", "اسم الموقع");
+  field("الرابط", "url", "url", "https://");
+  field("رابط احتياطي ١ (اختياري)", "alt1", "url", "https://");
+  field("رابط احتياطي ٢ (اختياري)", "alt2", "url", "https://");
+  if (s.moreAlts.length){
+    const p = document.createElement("div"); p.className = "count";
+    p.textContent = "وفيه " + s.moreAlts.length + " روابط احتياطية زيادة محفوظة مثل ما هي.";
+    body.appendChild(p);
+  }
+  body.appendChild(selectField("القسم", s.category, categories().map(c => [c, c]),
+    v => { s.category = v; refresh(); updateBar(); }));
+
+  const check = document.createElement("label"); check.className = "check";
+  const box = document.createElement("input"); box.type = "checkbox"; box.checked = s.enabled;
+  box.addEventListener("change", () => { s.enabled = box.checked; refresh(); updateBar(); });
+  check.append(box, document.createTextNode("ظاهر بالتطبيق"));
+  body.appendChild(check);
+
+  const foot = document.createElement("div"); foot.className = "site-foot";
+  const del = mkBtn("حذف الموقع", () => {
+    if (s.orig && !confirm("تحذف «" + (s.name || "الموقع") + "»؟ ما ينحذف من التطبيق إلا بعد ما تضغط حفظ تحت.")) return;
+    sites.splice(sites.indexOf(s), 1); renderSites();
+  });
+  del.className = "danger";
+  foot.append(del, saveOne);
+  body.appendChild(foot);
+  card.append(head, body);
+  refresh();
+  return card;
+}
+
+async function loadSites(){
+  sitesDoc = null; sites = []; sitesSha = null;
+  $("sites").innerHTML = ""; $("siteCount").textContent = "";
+  $("addSiteBtn").disabled = true;
+  try {
+    const res = await fetch(SITES_API + "?ref=" + BRANCH + "&t=" + Date.now(), {headers: headers(), cache: "no-store"});
+    if (!res.ok) throw new Error("رمز " + res.status);
+    const data = await res.json();
+    const doc = JSON.parse(b64ToText(data.content || ""));
+    if (!Array.isArray(doc.platforms)) throw new Error("صيغة الملف غير متوقعة");
+    sitesDoc = doc; sitesSha = data.sha;
+    sites = doc.platforms.map(toItem);
+    $("addSiteBtn").disabled = false;
+    renderSites();
+  } catch (e) {
+    showStatus("ما قدرنا نقرأ ملف المواقع (" + e.message + "). اضغط «إعادة تحميل».", "err");
+    updateBar();
+  }
+}
+
+function checkSite(s){
+  const label = "«" + (s.name.trim() || "موقع جديد") + "»: ";
+  if (!s.name.trim()) return label + "اكتب اسم الموقع.";
+  if (!s.url.trim()) return label + "اكتب الرابط.";
+  if ([s.url, s.alt1, s.alt2].some(v => v.trim() && !validUrl(fixUrl(v)))) return label + "فيه رابط مو صحيح.";
+  if (!s.category) return label + "اختر القسم.";
+  return null;
+}
+/* one = حفظ بطاقة وحدة، وبدونها = حفظ كل التغييرات */
+async function saveSites(one){
+  if (saving || !sitesDoc) return;
+  for (const s of (one ? [one] : sites.filter(itemChanged))){
+    const err = checkSite(s);
+    if (err){ showStatus(err, "err"); window.scrollTo({top: 0, behavior: "smooth"}); return; }
+  }
+  if (!one && removedCount() && !confirm("بينحذف " + removedCount() + " موقع. تأكد الحفظ؟")) return;
+
+  /* القائمة اللي بتنرفع، ومعها ربط كل بطاقة بنسختها المحفوظة */
+  const built = new Map();
+  const build = s => { const p = itemChanged(s) ? toPlatform(s) : s.orig; built.set(s, p); return p; };
+  let platforms;
+  if (one){
+    platforms = sitesDoc.platforms.slice();
+    const i = platforms.indexOf(one.orig);
+    if (i >= 0) platforms[i] = build(one); else platforms.push(build(one));
+  } else {
+    platforms = sites.map(build);
+  }
+  const d = new Date(), two = x => String(x).padStart(2, "0");
+  const next = Object.assign({}, sitesDoc, {
+    version: (Number(sitesDoc.version) || 0) + 1,
+    updatedAt: d.getFullYear() + "-" + two(d.getMonth() + 1) + "-" + two(d.getDate()),
+    platforms
+  });
+
+  saving = true; updateBar(); showLoading("نحفظ المواقع…");
+  let res, data;
+  try {
+    res = await fetch(SITES_API, {
+      method: "PUT",
+      headers: Object.assign({"Content-Type": "application/json"}, headers()),
+      body: JSON.stringify({
+        message: "تحديث المواقع من مركز تحكم روح",
+        content: textToB64(JSON.stringify(next, null, 2) + "\n"),
+        sha: sitesSha, branch: BRANCH
+      })
+    });
+    if (res.ok) data = await res.json();
+  } catch (e) { res = null; }
+  saving = false;
+  window.scrollTo({top: 0, behavior: "smooth"});
+  if (!res || !res.ok){
+    renderSites();
+    const code = res ? res.status : 0;
+    showStatus(code === 409 || code === 422 ? "ملف المواقع تغيّر من مكان ثاني، فما انحفظ شي. اضغط «إعادة تحميل» وعدّل من جديد."
+      : code === 401 || code === 403 ? "المفتاح ما عنده صلاحية الحفظ."
+      : "ما انحفظ" + (code ? " (رمز " + code + ")" : " بسبب الاتصال") + ". تغييراتك باقية هنا، حاول مرة ثانية.", "err");
+    return;
+  }
+  sitesDoc = next;
+  sitesSha = data && data.content ? data.content.sha : sitesSha;
+  built.forEach((p, s) => {
+    const fresh = toItem(p);
+    Object.assign(s, fresh, {key: s.key, open: one ? s.open : false});
+  });
+  renderSites();
+  showStatus("انحفظت المواقع ✓ (النسخة " + next.version + ")", "ok");
+}
+
+$("tabAnn").addEventListener("click", () => setTab("ann"));
+$("tabSites").addEventListener("click", () => setTab("sites"));
+$("siteSearch").addEventListener("input", renderSites);
+$("catFilter").addEventListener("change", renderSites);
+$("addSiteBtn").addEventListener("click", () => {
+  const s = toItem({});
+  s.orig = null; s.open = true; s.category = $("catFilter").value || categories()[0] || "";
+  sites.push(s); renderSites();
+  const inp = document.querySelector("#sites input");
+  if (inp) inp.focus();
 });
 
 if (token) load(); else showLogin();
