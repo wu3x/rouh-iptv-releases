@@ -1,5 +1,5 @@
 {
-  "version": 105,
+  "version": 106,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -913,6 +913,15 @@
       "alternates": [],
       "category": "أجنبي",
       "adProfile": "strong"
+    },
+    {
+      "id": "site-my5aewae4625",
+      "allowedDomains": [],
+      "name": "ايجي ديد",
+      "url": "https://egydeead.live",
+      "enabled": true,
+      "alternates": [],
+      "category": "أجنبي"
     }
   ]
 }
