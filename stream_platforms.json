@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -120,7 +120,8 @@
       ],
       "allowedDomains": [],
       "category": "أجنبي",
-      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png"
+      "logoUrl": "https://akwams.my/wp-content/themes/akwam/essets/img/social_logo.png",
+      "adProfile": "max"
     },
     {
       "id": "arjoani",
