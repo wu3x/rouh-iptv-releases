@@ -1,5 +1,5 @@
 {
-  "version": 103,
+  "version": 104,
   "updatedAt": "2026-12-27",
   "platforms": [
     {
@@ -893,6 +893,16 @@
         "toiall.com"
       ],
       "category": "تركي"
+    },
+    {
+      "id": "site-my5aa2qo2222",
+      "allowedDomains": [],
+      "name": "برستيج",
+      "url": "https://brstejj.forum/home04",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "adProfile": "strong"
     }
   ]
 }
