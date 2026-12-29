@@ -52,7 +52,7 @@
 
 ## 🎬 من داخل التطبيق
 
-<img src="docs/readme-cards.svg" width="640" alt="بطاقات المواقع داخل تطبيق روح"/>
+<img src="docs/app-preview.GIF" width="640" alt="معاينة تطبيق روح"/>
 
 </div>
 
