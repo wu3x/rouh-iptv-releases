@@ -1,5 +1,5 @@
 {
-  "version": 111,
+  "version": 112,
   "updatedAt": "2026-12-29",
   "platforms": [
     {
@@ -949,6 +949,16 @@
       "allowedDomains": [],
       "name": "قصة عشق..موقع بديل3",
       "url": "https://eshq.lol",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "adProfile": "strong"
+    },
+    {
+      "id": "site-my89pdow355",
+      "allowedDomains": [],
+      "name": "قرمزي..موقع بديل",
+      "url": "https://kormzy.com",
       "enabled": true,
       "alternates": [],
       "category": "تركي",
