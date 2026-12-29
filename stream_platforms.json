@@ -1,5 +1,5 @@
 {
-  "version": 113,
+  "version": 114,
   "updatedAt": "2026-12-29",
   "platforms": [
     {
@@ -972,6 +972,16 @@
       "enabled": true,
       "alternates": [],
       "category": "تركي"
+    },
+    {
+      "id": "site-my89vsoh5410",
+      "allowedDomains": [],
+      "name": "قرمزي..موقع بديل3",
+      "url": "https://w1.kirmz.buzz",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "adProfile": "strong"
     }
   ]
 }
