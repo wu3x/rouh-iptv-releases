@@ -26,6 +26,16 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 header strong{letter-spacing:2px;font-weight:900}
 .instagram-icon{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#d8bd7a0d;color:var(--gold);text-decoration:none;font-size:12px;direction:ltr;transition:background .2s,border-color .2s}
 .instagram-icon:hover{background:#d8bd7a1f;border-color:var(--gold)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.lang-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#d8bd7a0d;color:var(--gold);font:inherit;font-size:13px;font-weight:700;line-height:1.4;cursor:pointer}
+.lang-btn:hover{background:#d8bd7a1f;border-color:var(--gold)}
+html[dir=ltr] .install-btn{left:auto;right:24px}
+html[dir=ltr] .install-hint{left:auto;right:24px}
+html[dir=ltr] .release{direction:ltr}
+html[dir=ltr] .install-list h3{direction:ltr!important;text-align:left}
+html[dir=ltr] dialog.ios-guide .close{float:right}
+@media(max-width:760px){html[dir=ltr] .install-btn{right:18px}html[dir=ltr] .install-hint{right:18px}}
+
 .hero{position:relative;text-align:center;padding:58px 0 38px;isolation:isolate}
 .hero:before{content:"";position:absolute;inset:-40px 10% auto;height:320px;background:radial-gradient(ellipse at 50% 40%,#d8bd7a33,transparent 65%);filter:blur(10px);z-index:-1;animation:breathe 6s ease-in-out infinite}
 @keyframes breathe{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
@@ -126,7 +136,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:4px}
 <main>
 <header>
 <strong dir="ltr">ROUH IPTV</strong>
-<a class="instagram-icon" href="https://www.instagram.com/wu3x/" aria-label="Instagram @wu3x"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span dir="ltr">@wu3x</span></a>
+<div class="header-actions"><button class="lang-btn" type="button" id="langBtn" aria-label="Switch to English"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg><span id="langBtnLabel">EN</span></button><a class="instagram-icon" href="https://www.instagram.com/wu3x/" aria-label="Instagram @wu3x"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span dir="ltr">@wu3x</span></a></div>
 </header>
 
 <section class="hero">
@@ -301,19 +311,16 @@ play();
 })();
 (()=>{ /* الإصدارات تلقائياً من مستودع الإصدارات — إن تعذرت القراءة يبقى التحميل شغالاً */
 const fmtSize=b=>b>=1048576?(b/1048576).toFixed(1)+' MB':Math.max(1,Math.round(b/1024))+' KB';
-const fmtDate=s=>{try{return new Intl.DateTimeFormat('ar-SA-u-ca-gregory',{day:'numeric',month:'long',year:'numeric'}).format(new Date(s))}catch(e){return ''}};
+const fmtDate=s=>{try{return new Intl.DateTimeFormat(document.documentElement.lang==='en'?'en-GB':'ar-SA-u-ca-gregory',{day:'numeric',month:'long',year:'numeric'}).format(new Date(s))}catch(e){return ''}};
+window.__renderReleases=()=>{document.querySelectorAll('[data-release]').forEach(el=>{const r=el._rel;if(!r)return;const en=document.documentElement.lang==='en';const parts=[];if(r.v)parts.push((en?'Version ':'الإصدار ')+'<bdi>'+r.v+'</bdi>');if(r.size)parts.push('<bdi>'+fmtSize(r.size)+'</bdi>');const d=r.date?fmtDate(r.date):'';if(d)parts.push((en?'Updated ':'حُدّث ')+d);if(parts.length){el.innerHTML=parts.join(' · ');el.hidden=false}})};
 document.querySelectorAll('[data-release]').forEach(el=>{
   fetch('https://api.github.com/repos/wu3x/rouh-iptv-releases/releases/tags/'+el.dataset.release,{headers:{Accept:'application/vnd.github+json'}})
   .then(r=>{if(!r.ok)throw 0;return r.json()})
   .then(rel=>{
     const asset=(rel.assets||[]).find(a=>a.name===el.dataset.asset)||(rel.assets||[])[0];
     const m=((rel.name||'')+' '+(rel.tag_name||'')).match(/(\d+\.\d+\.\d+)/);
-    const parts=[];
-    if(m)parts.push('الإصدار <bdi>'+m[1]+'</bdi>');
-    if(asset&&asset.size)parts.push('<bdi>'+fmtSize(asset.size)+'</bdi>');
-    const d=asset&&asset.updated_at?fmtDate(asset.updated_at):'';
-    if(d)parts.push('حُدّث '+d);
-    if(parts.length){el.innerHTML=parts.join(' · ');el.hidden=false}
+    el._rel={v:m?m[1]:'',size:asset?asset.size:0,date:asset?asset.updated_at:''};
+    window.__renderReleases();
   })
   .catch(()=>{});
 });
@@ -340,6 +347,106 @@ if(!d||!b)return;
 b.addEventListener('click',()=>{if(d.showModal)d.showModal();else d.setAttribute('open','')});
 c.addEventListener('click',()=>d.close());
 d.addEventListener('click',e=>{const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()});
+})();
+
+(() => { /* تبديل اللغة عربي / English */
+const EN = {
+"ROUH IPTV | تحميل التطبيق":"ROUH IPTV | Download the app",
+"ROUH Stream — جميع مواقع الأفلام والمسلسلات والمباريات في مكان واحد، بحجب إعلانات لكل موقع ومشغّل روح. حمّل نسخة الآيفون أو الأندرويد أو الويندوز.":"ROUH Stream — every movie, series and match site in one place, with per-site ad blocking and the ROUH player. Download for iPhone, Android or Windows.",
+"ROUH IPTV — روحٌ صُنعت لتُشاهد":"ROUH IPTV — a soul made to be watched",
+"جميع مواقع الأفلام والمسلسلات.. بدون إعلانات. حمّل التطبيق للآيفون والأندرويد والويندوز.":"Every movie and series site.. with no ads. Download the app for iPhone, Android and Windows.",
+"جميع مواقع الأفلام والمسلسلات.. بدون إعلانات":"Every movie and series site.. with no ads",
+"قوائم المواقع":"Site categories",
+"أجنبي":"Foreign","تركي":"Turkish","آسيوي":"Asian","أنمي":"Anime","مباريات":"Matches",
+"بطاقات مواقع داخل التطبيق":"Site cards inside the app",
+"اكتشف النسخ":"Explore the versions",
+"حمّل النسخة المناسبة لجهازك":"Download the version for your device",
+"شرح التثبيت":"How to install",
+"اضغط هنا عشان تشوف الشرح ↑":"Tap here to see the guide ↑",
+"جاهزة للتثبيت · APK":"Ready to install · APK",
+"تحميل نسخة الأندرويد ↓":"Download for Android ↓",
+"لازم يكون عندك متجر بلس عشان تقدر تثبته · IPA":"You need a Plus store to install it · IPA",
+"تحميل نسخة الآيفون ↓":"Download for iPhone ↓",
+"نسخة تجريبية · EXE":"Beta version · EXE",
+"تحميل نسخة الويندوز ↓":"Download for Windows ↓",
+"باقي فيه اغلاط بس على الاقل حاولت":"It still has some bugs, but at least I tried",
+"لتصفح المواقع فقط، بدون مشغل IPTV.":"For browsing sites only, with no IPTV player.",
+"مزايا التطبيق":"App features",
+"أفلام · مسلسلات · مباريات":"Movies · Series · Matches",
+"تجربة ترفيهية في مكان واحد، بقوائم مرتبة: أجنبي، تركي، آسيوي، أنمي، مباريات — والمواقع تتحدث من نفسها بدون تحديث التطبيق.":"Your entertainment in one place, neatly organised: Foreign, Turkish, Asian, Anime and Matches — and the site list updates itself, no app update needed.",
+"حجب إعلانات لكل موقع":"Ad blocking for every site",
+"كل موقع له مستوى حجبه الخاص، فالإعلانات تنحجب بدون ما يرفض الموقع دخولك.":"Each site gets its own level of blocking, so ads are stopped without the site refusing to let you in.",
+"مشغّل روح":"The ROUH player",
+"إذا مشغّل الموقع مليان إعلانات، شغّل الفلم بمشغّل التطبيق نفسه بضغطة وحدة.":"If a site's player is full of ads, play the film in the app's own player with a single tap.",
+"مشغّلهم فيه إعلانات.. بس ولا يهمك اضغط هنا بيشتغل":"Their player has ads.. no worries, tap here and it plays",
+"قوائمك مرتبة":"Your lists, organised",
+"خمس قوائم جنب بعض، نجمة لمفضلتك تثبّت موقعك فوق، وتلميحات تساعدك وقت الحاجة.":"Five categories side by side, a star to pin your favourites on top, and helpful hints when you need them.",
+"ليش سوّينا ROUH؟":"Why did we build ROUH?",
+"صممنا هذا التطبيق لأننا ندري إنك داخل تشوف مسلسلك، مو داخل تقفل ٣٠ إعلان، وتتعرف على مطلقة من منطقتك، وتفوز بآيفون وهمي.":"We built this app because we know you came to watch your show — not to close 30 ads, meet a divorced woman from your area, and win a fake iPhone.",
+"وقتك للمشاهدة، مو للإعلانات.":"Your time is for watching, not for ads.",
+"معلومات التثبيت":"Installation info",
+"بعد تحميل التطبيق، افتح ملف APK.":"After downloading the app, open the APK file.",
+"إذا طلب منك الجهاز الإذن، اذهب إلى الإعدادات وفعّل خيار التثبيت من مصادر غير معروفة للتطبيق الذي فتحت الملف منه.":"If your device asks for permission, go to Settings and allow installing from unknown sources for the app you opened the file with.",
+"ارجع إلى الملف واضغط تثبيت. يمكنك إلغاء الإذن بعد الانتهاء.":"Go back to the file and tap Install. You can turn the permission off again when you're done.",
+"حمّل ملف التطبيق وافتحه.":"Download the app file and open it.",
+"لأن النسخة تجريبية وغير موقعة بشهادة ويندوز، قد يظهر تحذير SmartScreen.":"Because this is a beta version without a Windows signing certificate, a SmartScreen warning may appear.",
+"بعد التأكد من مصدر الملف، اضغط «مزيد من المعلومات»، ثم «التشغيل على أي حال» وأكمل التثبيت.":"Once you've confirmed where the file came from, click “More info”, then “Run anyway”, and finish the installation.",
+"روحٌ صُنعت لتُشاهد ·":"A soul made to be watched ·",
+"إخلاء المسؤولية":"Disclaimer",
+"تطبيق «روح» مجرد واجهة عرض وتنقّل، ولا يستضيف أو يخزّن أو يرفع أي محتوى مرئي على خوادمه الخاصة، ولا يملك حقوق الأفلام والمسلسلات المعروضة من خلاله. جميع المواقع التي تظهر داخل التطبيق مواقع خارجية مستقلة تمامًا عن التطبيق وإدارته، وتقع مسؤولية محتواها وسياساتها على أصحاب تلك المواقع وحدهم.":"ROUH is simply a viewing and browsing interface. It does not host, store or upload any video content on its own servers, and it holds no rights to the films and series shown through it. Every site that appears inside the app is a completely independent external website, and responsibility for its content and policies rests solely with that site's owners.",
+"ونؤكد احترامنا الكامل لحقوق الملكية الفكرية وحقوق النشر لأصحاب المحتوى. وفي حال اعتقد أي صاحب حق أن محتوى ما ينتهك حقوقه، فيمكنه التواصل معنا لتقديم طلب مراجعة، وسنقوم بدراسة الطلب واتخاذ الإجراء المناسب في أسرع وقت ممكن.":"We fully respect the intellectual property and copyright of content owners. If any rights holder believes that some content infringes their rights, they may contact us to request a review, and we will examine the request and take the appropriate action as soon as possible.",
+"شرح تثبيت الآيفون":"iPhone installation guide",
+"إغلاق":"Close",
+"عندك متجر بلس؟":"Got a Plus store?",
+"حمّل ملف التطبيق واحفظه في الملفات.":"Download the app file and save it in Files.",
+"افتح متجر البلس اللي عندك، واختر خيار توقيع تطبيق جديد.":"Open your Plus store and choose the option to sign a new app.",
+"اختر ملف IPA اللي حملته من تطبيق الملفات، ثم أكمل التوقيع والتثبيت حسب تعليمات المتجر.":"Pick the IPA file you downloaded from the Files app, then complete the signing and installation following the store's instructions.",
+"ما عندك متجر بلس؟ ثبّته مجاناً بـ":"No Plus store? Install it for free with",
+"حمل":"Download",
+"على الكمبيوتر وثبته":"on your computer and install it",
+"ليه يحتاج كمبيوتر؟ لأنه هو نفسه برا متجر آبل، فأول مرة الكمبيوتر يثبّته على جوالك، وبعدها كل شي من الجوال.":"Why a computer? Because it lives outside Apple's App Store, so the computer installs it on your phone the first time — after that, everything happens on the phone.",
+"من الكمبيوتر ادخل موقع":"On your computer, open the official",
+"الرسمي وحمّل برنامج التثبيت":"website and download the installer",
+"وصّل جوالك بالكمبيوتر وثبّت":"Connect your phone to the computer and install",
+"عليه":"on it",
+"افتح":"Open",
+"بجوالك وسجّل بحساب آبل حقك":"on your phone and sign in with your Apple account",
+"من جوالك حمّل ملف روح من زر التحميل فوق واحفظه بالملفات، ثم افتحه بـ":"On your phone, download the ROUH file from the download button above, save it in Files, then open it with",
+"، وبيتثبّت عندك":", and it will install on your phone",
+"التثبيت المجاني مدته 7 أيام وتجدده بعدها من الجوال كل اسبوع \"صح انه تعب بس عاد وش نسوي\"":"The free installation lasts 7 days, then you renew it from your phone every week. “Yes, it's a hassle — but what can we do?”",
+"شرح تثبيت الأندرويد":"Android installation guide",
+"ثبّته خطوة بخطوة":"Install it step by step",
+"حمّل ملف الأندرويد من زر التحميل فوق.":"Download the Android file from the download button above.",
+"افتح الملف اللي حمّلته واضغط «تثبيت».":"Open the file you downloaded and tap “Install”.",
+"إذا طلب منك الجهاز الإذن، اذهب إلى الإعدادات وفعّل خيار التثبيت من مصادر غير معروفة للتطبيق اللي فتحت الملف منه.":"If your device asks for permission, go to Settings and allow installing from unknown sources for the app you opened the file with.",
+"ارجع إلى الملف واضغط تثبيت. يمكنك إلغاء الإذن بعد الانتهاء.":"Go back to the file and tap Install. You can turn the permission off again when you're done.",
+"قد يوصلك تنبيه أن التطبيق ضار، اضغط «المزيد من المعلومات» ثم «التثبيت على أي حال»، وبيتثبّت عندك.":"You may get a warning that the app is harmful — tap “More details”, then “Install anyway”, and it will install.",
+"شرح تثبيت الويندوز":"Windows installation guide",
+"حمّل ملف التثبيت من زر التحميل فوق، ثم افتحه.":"Download the installer from the download button above, then open it.",
+"إذا ظهر لك تحذير حماية ويندوز، اضغط «مزيد من المعلومات».":"If the Windows protection warning appears, click “More info”.",
+"بعدها اضغط «التشغيل على أي حال»، وأكمل التثبيت للنهاية.":"Then click “Run anyway” and complete the installation."
+};
+const btn=document.getElementById('langBtn'),label=document.getElementById('langBtnLabel');
+if(!btn)return;
+const nodes=[],attrs=[];
+const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+let n;while(n=walker.nextNode()){const t=n.nodeValue.trim();if(EN[t])nodes.push([n,n.nodeValue]);}
+document.querySelectorAll('[aria-label],[alt],[content]').forEach(el=>{
+  ['aria-label','alt','content'].forEach(a=>{const v=el.getAttribute(a);if(v&&(EN[v.trim()]||(a==='alt'&&/[\u0600-\u06FF]/.test(v))))attrs.push([el,a,v]);});
+});
+const titleEl=document.querySelector('title'),titleAr=titleEl?titleEl.textContent:'';
+let en=false;
+btn.addEventListener('click',()=>{
+  en=!en;
+  document.documentElement.lang=en?'en':'ar';
+  document.documentElement.dir=en?'ltr':'rtl';
+  nodes.forEach(([node,ar])=>{node.nodeValue=en?ar.replace(ar.trim(),EN[ar.trim()]):ar;});
+  attrs.forEach(([el,a,ar])=>{el.setAttribute(a,en?(EN[ar.trim()]||'Site card in the app'):ar);});
+  if(titleEl)titleEl.textContent=en?EN[titleAr.trim()]:titleAr;
+  label.textContent=en?'عربي':'EN';
+  btn.setAttribute('aria-label',en?'التبديل إلى العربية':'Switch to English');
+  if(window.__renderReleases)window.__renderReleases();
+});
 })();
 </script>
 </body>
