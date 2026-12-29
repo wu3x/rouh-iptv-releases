@@ -1,5 +1,5 @@
 {
-  "version": 112,
+  "version": 113,
   "updatedAt": "2026-12-29",
   "platforms": [
     {
@@ -963,6 +963,15 @@
       "alternates": [],
       "category": "تركي",
       "adProfile": "strong"
+    },
+    {
+      "id": "site-my89qbt62788",
+      "allowedDomains": [],
+      "name": "قرمزي..موقع بديل2",
+      "url": "https://kirmzi.tv",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي"
     }
   ]
 }
