@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0F,100:4A3608&height=210&section=header&text=ROUH%20IPTV&fontSize=66&fontColor=E8C877&fontAlignY=36&desc=%D8%B1%D9%88%D8%AD%D9%8C%20%D8%B5%D9%8F%D9%86%D8%B9%D8%AA%20%D9%84%D8%AA%D9%8F%D8%B4%D8%A7%D9%87%D8%AF&descSize=22&descAlignY=60" width="100%" alt="ROUH IPTV — روحٌ صُنعت لتُشاهد"/>
 
-### مشغّل IPTV · ومشغّل لجميع مواقع الأفلام والمسلسلات بدون إعلانات
+### جميع مواقع الأفلام والمسلسلات بدون إعلانات، مع مشغّل IPTV مدمج
 
 <img src="docs/menus.svg" width="720" alt="أجنبي · تركي · آسيوي · أنمي · مباريات"/>
 
@@ -75,7 +75,7 @@
 
 ## 🇬🇧 English
 
-### An IPTV player · and a player for all movie and series sites, without ads
+### All movie and series sites, ad-free, with a built-in IPTV player
 
 <img src="https://img.shields.io/badge/Foreign-0B0B0F?style=for-the-badge&labelColor=0B0B0F&color=E8C877" alt="Foreign" height="36"/>
 &nbsp;
