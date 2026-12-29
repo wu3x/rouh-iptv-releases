@@ -4,17 +4,7 @@
 
 ### مشغّل IPTV · ومشغّل لجميع مواقع الأفلام والمسلسلات بدون إعلانات
 
-<img src="https://img.shields.io/badge/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-0B0B0F?style=for-the-badge&labelColor=0B0B0F&color=E8C877" alt="أجنبي"/>
-<img src="https://img.shields.io/badge/%D8%AA%D8%B1%D9%83%D9%8A-0B0B0F?style=for-the-badge&labelColor=0B0B0F&color=E8C877" alt="تركي"/>
-<img src="https://img.shields.io/badge/%D8%A2%D8%B3%D9%8A%D9%88%D9%8A-0B0B0F?style=for-the-badge&labelColor=0B0B0F&color=E8C877" alt="آسيوي"/>
-<img src="https://img.shields.io/badge/%D8%A3%D9%86%D9%85%D9%8A-0B0B0F?style=for-the-badge&labelColor=0B0B0F&color=E8C877" alt="أنمي"/>
-<img src="https://img.shields.io/badge/%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-0B0B0F?style=for-the-badge&labelColor=0B0B0F&color=E8C877" alt="مباريات"/>
-
-<br/><br/>
-
-<a href="https://wu3x.github.io/rouh-iptv-releases/">
-  <img src="https://img.shields.io/badge/%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%AA%D8%AD%D9%85%D9%8A%D9%84-%E2%9C%A8-0B0B0F?style=for-the-badge&labelColor=0B0B0F&color=E8C877" alt="موقع التحميل" height="46"/>
-</a>
+<img src="docs/menus.svg" width="720" alt="أجنبي · تركي · آسيوي · أنمي · مباريات"/>
 
 </div>
 
@@ -24,25 +14,17 @@
 
 ## ⬇️ التحميل
 
-<a href="https://github.com/wu3x/rouh-iptv-releases/releases/download/ios-latest/ROUH-IPTV-iOS-unsigned.ipa">
-  <img src="https://img.shields.io/badge/%D8%A2%D9%8A%D9%81%D9%88%D9%86-IPA-0B0B0F?style=for-the-badge&logo=apple&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="تحميل نسخة الآيفون" height="48"/>
-</a>
+<img src="https://img.shields.io/badge/Apple-0B0B0F?style=for-the-badge&logo=apple&logoColor=E8C877" alt="Apple" height="40"/>
 &nbsp;
-<a href="https://github.com/wu3x/rouh-iptv-releases/releases/download/android-latest/ROUH-IPTV-Android.apk">
-  <img src="https://img.shields.io/badge/%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-APK-0B0B0F?style=for-the-badge&logo=android&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="تحميل نسخة الأندرويد" height="48"/>
-</a>
+<img src="https://img.shields.io/badge/Samsung-0B0B0F?style=for-the-badge&logo=samsung&logoColor=E8C877" alt="Samsung" height="40"/>
 &nbsp;
-<a href="https://github.com/wu3x/rouh-iptv-releases/releases/download/windows-latest/ROUH-IPTV-Windows-Setup.exe">
-  <img src="https://img.shields.io/badge/%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2-EXE-0B0B0F?style=for-the-badge&logo=windows&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="تحميل نسخة الويندوز" height="48"/>
+<img src="https://img.shields.io/badge/Windows-0B0B0F?style=for-the-badge&logo=windows&logoColor=E8C877" alt="Windows" height="40"/>
+
+<br/>
+
+<a href="https://wu3x.github.io/rouh-iptv-releases">
+  <img src="https://img.shields.io/badge/DOWNLOAD-E8C877?style=for-the-badge&logo=download&logoColor=0B0B0F&labelColor=E8C877&color=E8C877" alt="DOWNLOAD" height="64"/>
 </a>
-
-| النظام | الملف | ملاحظة |
-|:--:|:--:|:--:|
-| 🍎 آيفون | `ROUH-IPTV-iOS-unsigned.ipa` | لازم يكون عندك متجر بلس عشان تقدر تثبته |
-| 🤖 أندرويد | `ROUH-IPTV-Android.apk` | ثبّته مباشرة |
-| 🪟 ويندوز | `ROUH-IPTV-Windows-Setup.exe` | إذا طلع تحذير: «مزيد من المعلومات» ثم «التشغيل على أي حال» |
-
-شرح التثبيت خطوة بخطوة موجود في **[موقع التحميل](https://wu3x.github.io/rouh-iptv-releases/)** ✨
 
 </div>
 
