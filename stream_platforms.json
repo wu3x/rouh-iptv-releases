@@ -1,5 +1,5 @@
 {
-  "version": 110,
+  "version": 111,
   "updatedAt": "2026-12-29",
   "platforms": [
     {
@@ -939,6 +939,16 @@
       "allowedDomains": [],
       "name": "قصة عشق..موقع بديل2",
       "url": "https://www.qisat.tv/",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "adProfile": "strong"
+    },
+    {
+      "id": "site-my89dqxn4922",
+      "allowedDomains": [],
+      "name": "قصة عشق..موقع بديل3",
+      "url": "https://eshq.lol",
       "enabled": true,
       "alternates": [],
       "category": "تركي",
