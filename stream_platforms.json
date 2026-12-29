@@ -1,5 +1,5 @@
 {
-  "version": 109,
+  "version": 110,
   "updatedAt": "2026-12-29",
   "platforms": [
     {
@@ -929,6 +929,16 @@
       "allowedDomains": [],
       "name": "قصة عشق..موقع بديل1",
       "url": "https://3shq.net",
+      "enabled": true,
+      "alternates": [],
+      "category": "تركي",
+      "adProfile": "strong"
+    },
+    {
+      "id": "site-my89ce4b2929",
+      "allowedDomains": [],
+      "name": "قصة عشق..موقع بديل2",
+      "url": "https://www.qisat.tv/",
       "enabled": true,
       "alternates": [],
       "category": "تركي",
