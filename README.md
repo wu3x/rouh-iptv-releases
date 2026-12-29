@@ -16,9 +16,9 @@
 
 <img src="https://img.shields.io/badge/Apple-0B0B0F?style=for-the-badge&logo=apple&logoColor=E8C877" alt="Apple" height="40"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Samsung-0B0B0F?style=for-the-badge&logo=samsung&logoColor=E8C877" alt="Samsung" height="40"/>
+<img src="https://img.shields.io/badge/Android-0B0B0F?style=for-the-badge&logo=android&logoColor=E8C877" alt="Android" height="40"/>
 &nbsp;
-<img src="https://img.shields.io/badge/Windows-0B0B0F?style=for-the-badge&logo=windows&logoColor=E8C877" alt="Windows" height="40"/>
+<img src="https://img.shields.io/badge/Windows-0B0B0F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0U4Qzg3NyIgZD0iTTMgNS41IDEwLjUgNC40djcuMUgzek0xMiA0LjIgMjEgM3Y4LjVoLTl6TTMgMTNoNy41djcuMUwzIDE5ek0xMiAxM2g5djguNWwtOS0xLjJ6Ii8%2BPC9zdmc%2B" alt="Windows" height="40"/>
 
 <br/>
 
