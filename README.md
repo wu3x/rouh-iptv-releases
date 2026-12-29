@@ -40,19 +40,20 @@
 
 ---
 
-## ✨ أشياء تقدر تسويها بالتطبيق
+## مميزات التطبيق
 
-- ⚽️ **مباريات اليوم وغدًا** — مواعيد ونتائج مباشرة وقنوات، وبث بضغطة زر، وتتحدث من نفسها أول بأول
-- 🛡️ **حجب إعلانات عميق** — وحماية لخصوصيتك، ومنع المواقع من تتبعك وتحديد موقعك
-- 🎬 **تصغير الفيديو** — كمّل مشاهدتك بزاوية الشاشة وانت تتصفح جوالك
-- ⭐ **المفضلة والتثبيت والإخفاء** — رتّب مواقعك على ذوقك
-- ➕ **أضف موقعك الخاص** — عندك موقع وما لقيته عندنا؟ من الإعدادات تقدر تضيف أي موقع تبيه، وبيشمله حجب الإعلانات، وبيظهر عندك أنت بس 😎
-- 🌙 **وضع ليلي وحجم خط** — يخلي القوائم داكنه عشان لا تعورك عيونك ❤️
-- 🔄 **قائمة مواقع تتحدث من نفسها** — بدون ما تحدّث التطبيق
+- **66 موقعاً للمسلسلات والأفلام** — يشمل مواقع المسلسلات والأفلام بدون إعلانات وبشكل مجاني، مرتبة في خمس قوائم: أجنبي، تركي، آسيوي، أنمي، ومباريات
+- **حجب إعلانات عميق وخصوصية** — حماية لخصوصيتك، ومنع المواقع من تتبعك وتحديد موقعك
+- **مباريات اليوم وغداً بنتائج مباشرة** — مواعيد ونتائج مباشرة وقنوات، وبث بضغطة زر، وتتحدث من نفسها أول بأول
+- **تصغير الفيديو** — كمّل مشاهدتك بزاوية الشاشة وانت تتصفح جوالك
+- **المفضلة والتثبيت والإخفاء** — رتّب مواقعك على ذوقك
+- **أضف موقعك الخاص** — عندك موقع وما لقيته عندنا؟ من الإعدادات تقدر تضيف أي موقع تبيه، وبيشمله حجب الإعلانات، وبيظهر عندك أنت بس
+- **وضع ليلي وحجم خط** — يخلي القوائم داكنه عشان لا تعورك عيونك
+- **قائمة مواقع تتحدث من نفسها** — بدون ما تحدّث التطبيق
 
 <div align="center">
 
-**اذا عجبك التطبيق علم خويك.. واذا ما عجبك علمنا** 😎
+**اذا عجبك التطبيق علم خويك.. واذا ما عجبك علمنا**
 
 <a href="https://www.instagram.com/wu3x/">
   <img src="https://img.shields.io/badge/%D8%AD%D8%B3%D8%A7%D8%A8%D9%86%D8%A7%20%D8%A7%D9%86%D8%B3%D8%AA%D8%A7-wu3x-0B0B0F?style=for-the-badge&logo=instagram&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="حسابنا انستا" height="40"/>
@@ -120,19 +121,20 @@
 
 ---
 
-## ✨ Things You Can Do in the App
+## App Features
 
-- ⚽️ **Today's and tomorrow's matches** — schedules, live scores and channels, with streaming at the tap of a button, updating on their own
-- 🛡️ **Deep ad blocking** — and protection for your privacy, stopping sites from tracking you and locating you
-- 🎬 **Picture-in-picture video** — keep watching in the corner of your screen while you browse your phone
-- ⭐ **Favourites, pinning and hiding** — arrange your sites your way
-- ➕ **Add your own site** — have a site you couldn't find with us? From Settings you can add any site you like, ad blocking will cover it, and it will show for you only 😎
-- 🌙 **Night mode and font size** — keeps the menus dark so they don't hurt your eyes ❤️
-- 🔄 **A site list that updates itself** — without updating the app
+- **66 series and movie sites** — includes series and movie sites without ads and completely free, organised into five menus: Foreign, Turkish, Asian, Anime, and Matches
+- **Deep ad blocking and privacy** — protection for your privacy, stopping sites from tracking you and locating you
+- **Today's and tomorrow's matches with live scores** — schedules, live scores and channels, with streaming at the tap of a button, updating on their own
+- **Picture-in-picture video** — keep watching in the corner of your screen while you browse your phone
+- **Favourites, pinning and hiding** — arrange your sites your way
+- **Add your own site** — have a site you couldn't find with us? From Settings you can add any site you like, ad blocking will cover it, and it will show for you only
+- **Night mode and font size** — keeps the menus dark so they don't hurt your eyes
+- **A site list that updates itself** — without updating the app
 
 <div align="center">
 
-**If you like the app, tell your friend.. and if you don't, tell us** 😎
+**If you like the app, tell your friend.. and if you don't, tell us**
 
 <a href="https://www.instagram.com/wu3x/">
   <img src="https://img.shields.io/badge/Our%20Instagram-wu3x-0B0B0F?style=for-the-badge&logo=instagram&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="Our Instagram" height="40"/>
