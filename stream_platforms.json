@@ -1,6 +1,6 @@
 {
-  "version": 114,
-  "updatedAt": "2026-12-29",
+  "version": 115,
+  "updatedAt": "2026-12-30",
   "platforms": [
     {
       "id": "platform-1",
@@ -324,10 +324,10 @@
     {
       "id": "alooytv",
       "name": "الوي تي في",
-      "url": "https://alooytv.com",
+      "url": "https://al.alooytv18.xyz",
       "enabled": true,
       "alternates": [
-        "https://al.alooytv18.xyz"
+        "https://alooytv.com/"
       ],
       "allowedDomains": [
         "alooytv.com",
