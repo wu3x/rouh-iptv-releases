@@ -61,11 +61,37 @@
 
 ```mermaid
 flowchart TD
-    DL["موقع التحميل"] --> APP["تطبيق روح<br/>آيفون · أندرويد · ويندوز"]
-    CFG["ملفات الإعدادات البعيدة<br/>قائمة المواقع والتنبيهات"] --> APP
-    APP --> CORE["طبقة الحماية والمشغّل<br/>حجب الإعلانات والتتبع · مشغّل IPTV مدمج"]
+    subgraph L1["طبقة التوزيع"]
+        direction LR
+        DL["موقع التحميل<br/>واجهة رسمية واحدة"]
+        REL["إصدارات GitHub<br/>آيفون · أندرويد · ويندوز"]
+    end
+    subgraph L2["طبقة الإعدادات البعيدة"]
+        direction LR
+        CFG["قائمة المواقع<br/>تحديث دون إصدار جديد"]
+        ANN["التنبيهات<br/>رسائل تصل عند فتح التطبيق"]
+    end
+    subgraph L3["طبقة التطبيق"]
+        APP["تطبيق روح<br/>تجربة موحدة على كل منصة"]
+    end
+    subgraph L4["طبقة الحماية والتشغيل"]
+        direction LR
+        SHIELD["حجب الإعلانات والتتبع<br/>حماية داخل عارض المواقع"]
+        PLAYER["مشغّل IPTV مدمج<br/>تشغيل وتصغير للفيديو"]
+    end
+    DL -->|"توجيه للتحميل"| REL
+    REL -->|"تثبيت وتحديث"| APP
+    CFG -->|"مزامنة عند الفتح"| APP
+    ANN -->|"مزامنة عند الفتح"| APP
+    APP --> SHIELD
+    APP --> PLAYER
     classDef gold fill:#0B0B0F,stroke:#E8C877,color:#E8C877,stroke-width:2px
-    class DL,APP,CFG,CORE gold
+    class DL,REL,CFG,ANN,APP,SHIELD,PLAYER gold
+    style L1 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    style L2 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    style L3 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    style L4 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    linkStyle default stroke:#E8C877,stroke-width:2px
 ```
 
 ---
@@ -149,11 +175,37 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    DL["Download site"] --> APP["ROUH app<br/>iPhone · Android · Windows"]
-    CFG["Remote configuration files<br/>Site list and announcements"] --> APP
-    APP --> CORE["Protection layer and player<br/>Ad and tracking blocking · Built-in IPTV player"]
+    subgraph L1["Distribution layer"]
+        direction LR
+        DL["Download site<br/>One official front door"]
+        REL["GitHub releases<br/>iPhone · Android · Windows"]
+    end
+    subgraph L2["Remote configuration layer"]
+        direction LR
+        CFG["Site list<br/>Updated without a new release"]
+        ANN["Announcements<br/>Delivered when the app opens"]
+    end
+    subgraph L3["Application layer"]
+        APP["ROUH app<br/>One experience on every platform"]
+    end
+    subgraph L4["Protection and playback layer"]
+        direction LR
+        SHIELD["Ad and tracking blocking<br/>Protection inside the site viewer"]
+        PLAYER["Built-in IPTV player<br/>Playback with picture-in-picture"]
+    end
+    DL -->|"Directs to downloads"| REL
+    REL -->|"Install and update"| APP
+    CFG -->|"Synced on launch"| APP
+    ANN -->|"Synced on launch"| APP
+    APP --> SHIELD
+    APP --> PLAYER
     classDef gold fill:#0B0B0F,stroke:#E8C877,color:#E8C877,stroke-width:2px
-    class DL,APP,CFG,CORE gold
+    class DL,REL,CFG,ANN,APP,SHIELD,PLAYER gold
+    style L1 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    style L2 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    style L3 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    style L4 fill:#141008,stroke:#8A6D2F,color:#E8C877
+    linkStyle default stroke:#E8C877,stroke-width:2px
 ```
 
 ---
