@@ -63,6 +63,15 @@
 
 ---
 
+## البنية المعمارية
+
+- **ثلاث نسخ أصلية** — آيفون وأندرويد وويندوز، بواجهة موحدة وتجربة متسقة على كل منصة
+- **إعدادات بعيدة** — قائمة المواقع والتنبيهات تُحدّث من ملفات خارجية، فتصل التعديلات للمستخدمين دون تحديث التطبيق
+- **طبقة حماية ومشغّل مدمج** — حجب إعلانات ومنع تتبع داخل عارض المواقع، مع مشغّل IPTV مدمج وتصغير للفيديو
+- **بدون خوادم بث** — لا استضافة ولا تخزين لأي محتوى، والتحميل والتحديث عبر إصدارات GitHub وموقع تحميل ثابت
+
+---
+
 ## إخلاء المسؤولية
 
 تطبيق «روح» مجرد واجهة عرض وتنقّل، ولا يستضيف أو يخزّن أو يرفع أي محتوى مرئي على خوادمه الخاصة، ولا يملك حقوق الأفلام والمسلسلات المعروضة من خلاله. جميع المواقع التي تظهر داخل التطبيق مواقع خارجية مستقلة تمامًا عن التطبيق وإدارته، وتقع مسؤولية محتواها وسياساتها على أصحاب تلك المواقع وحدهم.
@@ -141,6 +150,15 @@
 </a>
 
 </div>
+
+---
+
+## Architecture
+
+- **Three native builds** — iPhone, Android and Windows, with one consistent interface and experience on every platform
+- **Remote configuration** — the site list and announcements update from external files, so changes reach users without an app update
+- **Protection layer and built-in player** — ad blocking and tracking prevention inside the site viewer, with a built-in IPTV player and picture-in-picture video
+- **No streaming servers** — no content is hosted or stored, and downloads and updates run through GitHub releases and a static download site
 
 ---
 
