@@ -53,10 +53,8 @@
 
 <div align="center">
 
-**اذا عجبك التطبيق علم خويك.. واذا ما عجبك علمنا**
-
 <a href="https://www.instagram.com/wu3x/">
-  <img src="https://img.shields.io/badge/%D8%AD%D8%B3%D8%A7%D8%A8%D9%86%D8%A7%20%D8%A7%D9%86%D8%B3%D8%AA%D8%A7-wu3x-0B0B0F?style=for-the-badge&logo=instagram&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="حسابنا انستا" height="40"/>
+  <img src="https://img.shields.io/badge/Instagram-WU3X-0B0B0F?style=for-the-badge&logo=instagram&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="Instagram WU3X" height="40"/>
 </a>
 
 </div>
@@ -147,10 +145,8 @@ flowchart TD
 
 <div align="center">
 
-**If you like the app, tell your friend.. and if you don't, tell us**
-
 <a href="https://www.instagram.com/wu3x/">
-  <img src="https://img.shields.io/badge/Our%20Instagram-wu3x-0B0B0F?style=for-the-badge&logo=instagram&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="Our Instagram" height="40"/>
+  <img src="https://img.shields.io/badge/Instagram-WU3X-0B0B0F?style=for-the-badge&logo=instagram&logoColor=E8C877&labelColor=0B0B0F&color=E8C877" alt="Instagram WU3X" height="40"/>
 </a>
 
 </div>
