@@ -65,10 +65,14 @@
 
 ## البنية المعمارية
 
-- **ثلاث نسخ أصلية** — آيفون وأندرويد وويندوز، بواجهة موحدة وتجربة متسقة على كل منصة
-- **إعدادات بعيدة** — قائمة المواقع والتنبيهات تُحدّث من ملفات خارجية، فتصل التعديلات للمستخدمين دون تحديث التطبيق
-- **طبقة حماية ومشغّل مدمج** — حجب إعلانات ومنع تتبع داخل عارض المواقع، مع مشغّل IPTV مدمج وتصغير للفيديو
-- **بدون خوادم بث** — لا استضافة ولا تخزين لأي محتوى، والتحميل والتحديث عبر إصدارات GitHub وموقع تحميل ثابت
+```mermaid
+flowchart TD
+    DL["موقع التحميل"] --> APP["تطبيق روح<br/>آيفون · أندرويد · ويندوز"]
+    CFG["ملفات الإعدادات البعيدة<br/>قائمة المواقع والتنبيهات"] --> APP
+    APP --> CORE["طبقة الحماية والمشغّل<br/>حجب الإعلانات والتتبع · مشغّل IPTV مدمج"]
+    classDef gold fill:#0B0B0F,stroke:#E8C877,color:#E8C877,stroke-width:2px
+    class DL,APP,CFG,CORE gold
+```
 
 ---
 
@@ -155,10 +159,14 @@
 
 ## Architecture
 
-- **Three native builds** — iPhone, Android and Windows, with one consistent interface and experience on every platform
-- **Remote configuration** — the site list and announcements update from external files, so changes reach users without an app update
-- **Protection layer and built-in player** — ad blocking and tracking prevention inside the site viewer, with a built-in IPTV player and picture-in-picture video
-- **No streaming servers** — no content is hosted or stored, and downloads and updates run through GitHub releases and a static download site
+```mermaid
+flowchart TD
+    DL["Download site"] --> APP["ROUH app<br/>iPhone · Android · Windows"]
+    CFG["Remote configuration files<br/>Site list and announcements"] --> APP
+    APP --> CORE["Protection layer and player<br/>Ad and tracking blocking · Built-in IPTV player"]
+    classDef gold fill:#0B0B0F,stroke:#E8C877,color:#E8C877,stroke-width:2px
+    class DL,APP,CFG,CORE gold
+```
 
 ---
 
