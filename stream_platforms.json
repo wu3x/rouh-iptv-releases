@@ -1,5 +1,5 @@
 {
-  "version": 116,
+  "version": 117,
   "updatedAt": "2026-12-31",
   "platforms": [
     {
@@ -982,6 +982,15 @@
       "alternates": [],
       "category": "تركي",
       "adProfile": "strong"
+    },
+    {
+      "id": "site-mybl8tju495",
+      "allowedDomains": [],
+      "name": "ماي سيد",
+      "url": "https://myseed1.boats/main",
+      "enabled": true,
+      "alternates": [],
+      "category": "أجنبي"
     }
   ]
 }
