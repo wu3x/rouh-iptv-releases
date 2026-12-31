@@ -1,5 +1,5 @@
 {
-  "version": 117,
+  "version": 118,
   "updatedAt": "2026-12-31",
   "platforms": [
     {
@@ -50,10 +50,10 @@
       "logoUrl": "https://tetrotv.watch/icons/apple-touch-180.png"
     },
     {
-      "id": "site-my5aewae4625",
+      "id": "site-mybl8tju495",
       "allowedDomains": [],
-      "name": "ايجي ديد",
-      "url": "https://egydeead.live",
+      "name": "ماي سيد",
+      "url": "https://myseed1.boats/main",
       "enabled": true,
       "alternates": [],
       "category": "أجنبي"
@@ -102,6 +102,18 @@
       "alternates": [],
       "category": "أجنبي",
       "adProfile": "strong"
+    },
+    {
+      "id": "shahid4u",
+      "name": "شاهد فور يو",
+      "url": "https://shahid4u.bid",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [],
+      "category": "أجنبي",
+      "adBlock": true,
+      "adProfile": "max",
+      "useOwnPlayer": true
     },
     {
       "id": "platform-5",
@@ -153,16 +165,13 @@
       "adBlock": true
     },
     {
-      "id": "shahid4u",
-      "name": "شاهد فور يو",
-      "url": "https://shahid4u.bid",
+      "id": "site-my5aewae4625",
+      "allowedDomains": [],
+      "name": "ايجي ديد",
+      "url": "https://egydeead.live",
       "enabled": true,
       "alternates": [],
-      "allowedDomains": [],
-      "category": "أجنبي",
-      "adBlock": true,
-      "adProfile": "max",
-      "useOwnPlayer": true
+      "category": "أجنبي"
     },
     {
       "id": "platform-4",
@@ -296,18 +305,6 @@
         "لا ينبغي أن تتوقف الأفلام الرائعة",
         "حمل التطبيق واستمتع بجودة"
       ]
-    },
-    {
-      "id": "filcima",
-      "name": "في السيما",
-      "url": "https://filcima.com/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "filcima.com"
-      ],
-      "category": "أجنبي",
-      "useOwnPlayer": true
     },
     {
       "id": "qrmzi",
@@ -901,6 +898,18 @@
       "category": "تركي"
     },
     {
+      "id": "filcima",
+      "name": "في السيما",
+      "url": "https://filcima.com/",
+      "enabled": true,
+      "alternates": [],
+      "allowedDomains": [
+        "filcima.com"
+      ],
+      "category": "أجنبي",
+      "useOwnPlayer": true
+    },
+    {
       "id": "ostora",
       "name": "الاسطورة",
       "url": "https://www.ostora.vip/",
@@ -912,17 +921,6 @@
       ],
       "category": "أجنبي",
       "useOwnPlayer": true
-    },
-    {
-      "id": "mayegy",
-      "name": "ماي ايجي",
-      "url": "https://mayegy.co/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "mayegy.co"
-      ],
-      "category": "أجنبي"
     },
     {
       "id": "site-my89as7r340",
@@ -984,12 +982,14 @@
       "adProfile": "strong"
     },
     {
-      "id": "site-mybl8tju495",
-      "allowedDomains": [],
-      "name": "ماي سيد",
-      "url": "https://myseed1.boats/main",
+      "id": "mayegy",
+      "name": "ماي ايجي",
+      "url": "https://mayegy.co/",
       "enabled": true,
       "alternates": [],
+      "allowedDomains": [
+        "mayegy.co"
+      ],
       "category": "أجنبي"
     }
   ]
