@@ -1,6 +1,6 @@
 {
-  "version": 115,
-  "updatedAt": "2026-12-30",
+  "version": 116,
+  "updatedAt": "2026-12-31",
   "platforms": [
     {
       "id": "platform-1",
@@ -210,7 +210,7 @@
       "id": "arabseed",
       "name": "عرب سيد",
       "url": "https://myseed.sbs/",
-      "enabled": true,
+      "enabled": false,
       "alternates": [
         "https://asdshow3.arabseed.show"
       ],
