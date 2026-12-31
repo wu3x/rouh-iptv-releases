@@ -1,5 +1,5 @@
 {
-  "version": 118,
+  "version": 119,
   "updatedAt": "2026-12-31",
   "platforms": [
     {
@@ -50,12 +50,15 @@
       "logoUrl": "https://tetrotv.watch/icons/apple-touch-180.png"
     },
     {
-      "id": "site-mybl8tju495",
-      "allowedDomains": [],
-      "name": "ماي سيد",
-      "url": "https://myseed1.boats/main",
+      "id": "movs4u",
+      "name": "فوفيرز 4 يو",
+      "url": "https://www.movs4u.info/",
       "enabled": true,
       "alternates": [],
+      "allowedDomains": [
+        "movs4u.info",
+        "www.movs4u.info"
+      ],
       "category": "أجنبي"
     },
     {
@@ -78,18 +81,6 @@
       "alternates": [],
       "allowedDomains": [
         "moviztime.one"
-      ],
-      "category": "أجنبي"
-    },
-    {
-      "id": "movs4u",
-      "name": "فوفيرز 4 يو",
-      "url": "https://www.movs4u.info/",
-      "enabled": true,
-      "alternates": [],
-      "allowedDomains": [
-        "movs4u.info",
-        "www.movs4u.info"
       ],
       "category": "أجنبي"
     },
@@ -163,6 +154,15 @@
       "allowedDomains": [],
       "category": "أجنبي",
       "adBlock": true
+    },
+    {
+      "id": "site-mybl8tju495",
+      "allowedDomains": [],
+      "name": "ماي سيد",
+      "url": "https://myseed1.boats/main",
+      "enabled": true,
+      "alternates": [],
+      "category": "أجنبي"
     },
     {
       "id": "site-my5aewae4625",
